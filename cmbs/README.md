@@ -91,7 +91,10 @@ advanced, which is the order the pooling and servicing agreement sets. An
 extended loan pays a 1% workout fee on every payment from its original maturity.
 A loan already in default when a projection starts carries in what the trustee
 reports for it: advances outstanding, interest withheld so far, the appraisal
-reduction in force and the fees already charged. `refinance_test` builds outcomes loan by loan from underwritten cash flow,
+reduction in force and the fees already charged. Where a scenario is run at a
+prepayment speed, as for the interest-only classes, the speed applies only to
+loans the scenario leaves alone: a loan that is to default or be extended does
+not prepay first, and a defeased loan does not prepay. `refinance_test` builds outcomes loan by loan from underwritten cash flow,
 a debt yield hurdle and a liquidation cap rate; `uniform_default` applies the
 same default share to every loan.
 
@@ -123,14 +126,18 @@ same default share to every loan.
   cash flows prices are quoted on, every loan paying as scheduled
   (`project(..., as_quoted=True)`); the yield a class then earns is worked out
   scenario by scenario. A class valued above 1,000 basis points is priced for a
-  loss and its last price is carried instead.
+  loss and its last price is carried instead. An interest-only class valued at
+  more than it would be paid at the quoting speed is given no price or yield at
+  all. The Treasury curve includes bills, so a class with months to run is set
+  against a bill and not the one-year note.
 - **Views.** Fixed rules, in `review.RULES` and `review.RECOMMENDATIONS`. The
   credit view comes from the scenarios. The chance that a class defaults comes
   from the record of rated classes (`record.py`): the share of classes with its
   rating that defaulted within ten years, averaged over windows starting 2005 to
   2015, or within three years where the loans mostly fall due within three.
   A class that is owed interest, or whose credit support has fallen below its
-  level at issue, is given no figure from the record. Expected loss is the
+  level at issue, is given no figure from the record. `review.use_on_later_windows`
+  repeats the tests on the ten-year windows that start after 2008. Expected loss is the
   chance times what the class loses in the worst-vintage scenarios. A class is a
   Buy only if it passes the three tests in `capital.py`.
 

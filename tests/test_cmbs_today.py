@@ -107,6 +107,13 @@ def test_fund_valuations_become_spreads():
     assert when == date(2026, 12, 24) and curve[10] == pytest.approx(0.0504)
 
 
+def test_the_treasury_curve_includes_bills():
+    curve, when = today.treasury_curve(date(2026, 12, 30))
+    assert when == date(2026, 12, 24) and curve[0.25] == pytest.approx(0.0446) and curve[0.5] == pytest.approx(0.0466) and curve[1.0] == pytest.approx(0.0477)
+    # a class with four months to run is set against a bill, not the one-year note
+    assert curve[0.25] < today.interpolate(curve, 0.34) < curve[0.5] < curve[1.0]
+
+
 def test_a_defective_monthly_filing_is_passed_over():
     # the trust's loan-level filing for May 2026 holds 13 loans and July's carries another pool's notes: neither adds up to the certificates
     for month in ("2026-05", "2026-07"):
@@ -186,6 +193,23 @@ def test_review_of_the_deal(built):
     # how far income must fall before a loss rises with seniority
     falls = c.loc[["J-RR", "C", "A-S", "A-5"], "income_fall_before_loss_pct"].astype(float)
     assert falls.is_monotonic_increasing and c.loc["K-RR", "income_fall_before_loss_pct"] == 0.0
+
+
+def test_the_calls_on_the_thin_classes_do_not_rest_on_the_crisis_years(built):
+    """Four of the record's eleven ten-year windows start in 2005 to 2008. On the other seven, Classes B and C still fail."""
+    later = {n: rv.use_on_later_windows(built, n) for n in ("A-S", "B", "C")}
+    c = built.classes
+    assert later["B"].chance < 0.4 * c.loc["B", "chance_pct"] and later["C"].chance < 0.6 * c.loc["C", "chance_pct"]
+    assert c.loc["B", "margin_over_hurdle_bp"] < later["B"].margin < -50 and c.loc["C", "margin_over_hurdle_bp"] < later["C"].margin < -50
+    assert not built.hurdles.passes(later["B"]) and not built.hurdles.passes(later["C"]) and built.hurdles.passes(later["A-S"])
+
+
+def test_interest_only_classes_feel_the_stress(built):
+    """A loan the scenario has failing at maturity does not repay early, so the interest-only classes' yields move with the scenario."""
+    for name in ("X-A", "X-B"):
+        assert built.yields.loc[name].round(2).nunique() >= 6
+    # later repayment pays an interest-only class for longer; early liquidation cuts it off
+    assert built.yields.loc["X-A", "Income 30% lower"] > built.yields.loc["X-A", rv.BASE] > built.yields.loc["X-A", "Worst vintage, early"]
 
 
 def test_saved_review_matches_the_rules():

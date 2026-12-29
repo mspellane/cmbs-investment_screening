@@ -95,5 +95,34 @@
   "spread_bp": 157.1046295629186,
   "margin_over_hurdle_bp": -187.34844283537018
  },
- "statement_gap": 0.0800000000745058
+ "statement_gap": 0.0800000000745058,
+ "later_windows": {
+  "A-S": {
+   "chance_pct": 0.34714285714285714,
+   "expected_loss_bp": 0.18807772760332767,
+   "hurdle_bp": 74.96246650979512,
+   "margin_bp": 36.442163053123494,
+   "passes": true
+  },
+  "B": {
+   "chance_pct": 2.512857142857143,
+   "expected_loss_bp": 25.128571428571426,
+   "hurdle_bp": 227.32591293264383,
+   "margin_bp": -110.9704811261341,
+   "passes": false
+  },
+  "C": {
+   "chance_pct": 5.3999999999999995,
+   "expected_loss_bp": 54.0,
+   "hurdle_bp": 310.7548231848493,
+   "margin_bp": -78.00756164055869,
+   "passes": false
+  }
+ },
+ "aa_step": {
+  "extra_defaults_all": 7.329999999999998,
+  "extra_defaults_later": 2.165714285714286,
+  "deals_latest_year": 89,
+  "deals_all_years": 225
+ }
 }

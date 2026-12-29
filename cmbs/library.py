@@ -327,11 +327,12 @@ def workouts(key: str, haircut: float = 0.10) -> pd.DataFrame:
                      "balance": float(row.beginning_balance), "appraisal": float(row.appraised_value), "trust_share": trust_share, "proceeds": float(row.gross_proceeds),
                      "costs_reported": float(row.fees_advances_expenses), "costs_engine": float(row.gross_proceeds - given["recovered"]),
                      "advances_reported": float(before["cumulative_advances"] + before["servicer_advances"]), "advances_engine": float(given["advances_at_liquidation"]),
+                     "tax_and_insurance_advances_reported": float(before["servicer_advances"]),
                      "withheld_reported": float(before["cumulative_aser"]), "withheld_engine": float(given["interest_withheld"]),
                      "loss_reported": float(row.realized_loss), "loss_after_adjustments": float(row.loss_with_adjustment), "loss_engine": float(given["loss"]),
                      "proceeds_rule": by_rule, "loss_rule": float(run(by_rule)["loss"])})
     columns = ["loan_id", "name", "sold", "first_missed", "months", "balance", "appraisal", "trust_share", "proceeds", "costs_reported", "costs_engine", "advances_reported",
-               "advances_engine", "withheld_reported", "withheld_engine", "loss_reported", "loss_after_adjustments", "loss_engine", "proceeds_rule", "loss_rule"]
+               "advances_engine", "tax_and_insurance_advances_reported", "withheld_reported", "withheld_engine", "loss_reported", "loss_after_adjustments", "loss_engine", "proceeds_rule", "loss_rule"]
     return pd.DataFrame(rows, columns=columns).set_index("loan_id")
 
 

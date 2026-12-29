@@ -22,7 +22,7 @@ STEP_B, STEP_AS = "AA over junior AAA", "Junior AAA over the last senior class"
 A_S_LOSS_BEFORE = (0.9, 2.9)        # % of Class A-S written off in the two worst-vintage scenarios before appraisal reductions were modelled
 
 EXTRA_CSS = """
-html { font-size: 8.6pt; line-height: 1.4; }
+html { font-size: 8.5pt; line-height: 1.37; }
 h1 { font-size: 16pt; margin: 2pt 0 3pt; }
 .subtitle { font-size: 9.5pt; margin: 0 0 5pt; }
 h2 { font-size: 10.4pt; margin: 8pt 0 4pt; padding-bottom: 2pt; }
@@ -46,6 +46,7 @@ def build() -> str:
     by_year = pd.read_csv(MARKET / "class_gaps_by_year.csv")
     year = int(by_year["year"].max())
     now = by_year[by_year["year"] == year].set_index("step")["median_gap_bp"]
+    deals_now = by_year[by_year["year"] == year].set_index("step")["deals"]
     gaps = pd.DataFrame(market["gaps"]).set_index("step")
     c = pd.read_csv(REVIEW / "bnk47_classes.csv").set_index("class")
     losses = pd.read_csv(REVIEW / "bnk47_class_losses.csv", index_col=0)
@@ -54,12 +55,17 @@ def build() -> str:
     d = pd.read_csv(REVIEW / "bnk9_classes.csv").set_index("class")
 
     extra = mean("AA-") - mean("AAA")                                            # points more defaults over ten years
+    extra_later = float(cmbs.loc["AA-", after_crisis].mean() - cmbs.loc["AAA", after_crisis].mean())   # the same on the start years after 2008
     keeps = lambda paid: 100.0 * paid * 10.0 / (100.0 * extra)                   # loss on default at which ten years of the extra spread are used up
+    twin_later = str((companies.loc[rec.ORDER[:16], after_crisis].mean(axis=1) - cmbs.loc["AA-", after_crisis].mean()).abs().idxmin())
     twin = {r: rec.corporate_twin(record, mean(r)) for r in ("AA-", "A")}
     corporate_at_7 = market["corporate_spread_7y_bp"]
     levels = pd.read_csv(MARKET / "spread_levels_by_year.csv").set_index("year").loc[year]
     share = 100.0 * levels["B"] / corporate_at_7["BB"]
     assert twin["AA-"] == "BB" and 40 < share < 65 and three.loc["A"].idxmax() == three.columns.max()
+    assert keeps(now[STEP_B]) < 100.0 < 10.0 * now[STEP_B] / extra_later and twin_later == "BB+"
+    later = checks["later_windows"]
+    assert not later["B"]["passes"] and not later["C"]["passes"] and later["A-S"]["passes"]
     assert list(c.loc[["A-5", "A-S", "B", "C"], "recommendation"]) == ["Neutral", "Buy", "Not recommended", "Not recommended"]
     as_now = float(losses.loc["A-S", ["Worst vintage", "Worst vintage, early"]].max())
     both = (checks["checks"], older["checks"])
@@ -82,7 +88,8 @@ def build() -> str:
     add = h.append
     add(f"<!doctype html><html><head><meta charset='utf-8'><style>{CSS}{EXTRA_CSS}</style></head><body>")
     add('<div class="kicker">Research summary &nbsp;·&nbsp; Conduit CMBS</div>')
-    add("<h1>A rating on a CMBS class has meant far more risk than the same rating on a company, and the middle of the stack is paid about half as much for it.</h1>")
+    add("<h1>CMBS ratings have carried far more risk than the same ratings on companies. Whether the middle of the stack is paid for it depends on a repeat of "
+        "2005 to 2008.</h1>")
     add(f"<p class='subtitle'>What eleven years of SEC-filed rating records and {market['class_months']:,} fund valuations of {market['deals']} conduit deals say, and what "
         f"follows for two deals.</p>")
 
@@ -91,13 +98,14 @@ def build() -> str:
         f"<li><b>The record.</b> Over ten-year windows starting 2005 to 2015, {mean('AA-'):.0f}% of AA- CMBS classes and {mean('A'):.0f}% of single-A classes defaulted. For "
         f"companies with those ratings the figures are {mean('AA-', companies):.1f}% and {mean('A', companies):.1f}%. The CMBS classes have the record of companies rated "
         f"{twin['AA-']} and {twin['A']}.</li>"
-        f"<li><b>It is not only 2008.</b> In the seven start years after it, {cmbs.loc['AA-', after_crisis].mean():.1f}% and {cmbs.loc['A', after_crisis].mean():.1f}% defaulted. "
-        f"The latest three-year window, 2022 to 2025, is the worst of eleven for single-A classes: {three.loc['A'].max():.1f}%.</li>"
-        f"<li><b>The market pays least for the first step into that risk.</b> Across {gaps.loc[STEP_B, 'deals']:.0f} deals, the AA class pays a median {now[STEP_B]:.0f} basis points "
-        f"more than the junior AAA class in {year}, for {extra:.0f} points more defaults. That covers the extra losses only if a default costs less than "
-        f"{keeps(now[STEP_B]):.0f}% of the class, and these classes are thin.</li>"
-        f"<li><b>Against companies, about half.</b> An AA conduit class pays {levels['B']:.0f} basis points over Treasuries in {year}; BB corporate bonds of that life pay about "
-        f"{corporate_at_7['BB']:.0f}.</li>"
+        f"<li><b>It is not only 2008.</b> In the seven start years after it, {cmbs.loc['AA-', after_crisis].mean():.1f}% and {cmbs.loc['A', after_crisis].mean():.1f}% defaulted: "
+        f"lower, and still far above companies.</li>"
+        f"<li><b>With the crisis years in the record, the first step down is not paid for.</b> The AA class pays a median {now[STEP_B]:.0f} basis points more than the junior "
+        f"AAA class in {year} ({deals_now[STEP_B]:.0f} deals; {gaps.loc[STEP_B, 'median']:.0f} across {gaps.loc[STEP_B, 'deals']:.0f} deals since 2019), for {extra:.1f} points "
+        f"more defaults. That covers the extra losses only if a default costs less than {keeps(now[STEP_B]):.0f}% of the class, and these classes are thin. Its record is that "
+        f"of BB companies, whose bonds pay about {corporate_at_7['BB']:.0f} over Treasuries against its {levels['B']:.0f}.</li>"
+        f"<li><b>Without them, it is.</b> On the seven later start years the AA class defaulted {extra_later:.1f} points more often than AAA, which {now[STEP_B]:.0f} basis points "
+        f"a year covers even if every default takes the whole class, and its record is that of companies rated {twin_later}.</li>"
         f"<li><b>The junior AAA class is the better-paid step.</b> It pays {now[STEP_AS]:.0f} basis points more than the last senior class, and in the record AAA classes "
         f"defaulted {mean('AAA'):.1f}% of the time.</li></ul>")
     add("</div><div>")
@@ -127,21 +135,20 @@ def build() -> str:
     add(f"<ul><li><b>Buy the junior AAA class.</b> It yields {100 * (c.loc['A-S', 'yield_pct'] - c.loc['A-5', 'yield_pct']):.0f} basis points more than the senior class and keeps its margin "
         f"unless a default costs more than {c.loc['A-S', 'spare_loss_pct']:.0f}% of its principal. In a repeat of the worst vintage it loses {as_now:.1f}%.</li>"
         f"<li><b>Leave the two classes below it.</b> Each is under 5% of the pool, so a loss that reaches it takes all of it. Class B would be paid for its risk only if a default "
-        f"cost less than {c.loc['B', 'spare_loss_pct']:.0f}% of its principal, and Class C less than {c.loc['C', 'spare_loss_pct']:.0f}%.</li>"
+        f"cost less than {c.loc['B', 'spare_loss_pct']:.0f}% of its principal, and Class C less than {c.loc['C', 'spare_loss_pct']:.0f}%. Leaving out the crisis years they "
+        f"still fall {-later['B']['margin_bp']:.0f} and {-later['C']['margin_bp']:.0f} basis points short.</li>"
         f"<li><b>The older deal shows where that ends.</b> It has written {mm(older['written_off'])} off its lowest class. Its senior and junior AAA classes still lose nothing "
-        f"in any scenario and are Buys at {d.loc['A-4', 'spread_bp']:.0f} and {d.loc['A-S', 'spread_bp']:.0f} basis points over Treasuries. Its BBB- class is valued by a fund at "
-        f"{older['class_d_mark']:.0f} cents on the dollar and is whole only if one office building fetches {100 * office['floor']['D'] / office['appraisal']:.0f}% of its last "
-        f"appraisal.</li></ul>")
+        f"in any scenario and are Buys at {d.loc['A-4', 'spread_bp']:.0f} and {d.loc['A-S', 'spread_bp']:.0f} basis points over Treasuries. Its BBB- class, valued at "
+        f"{older['class_d_mark']:.0f} cents on the dollar, is whole only if one office building fetches {100 * office['floor']['D'] / office['appraisal']:.0f}% of its appraisal.</li></ul>")
 
     add("<h2>What was tested and changed</h2><ul>"
-        "<li><b>Scenario probabilities.</b> The first version weighted its scenarios by placeholder probabilities. They were dropped, and the chance of default now comes from "
-        "the record.</li>"
-        f"<li><b>Appraisal reductions.</b> The first version advanced interest in full on a defaulted loan. Modelling the cut-back that the servicing agreement requires raised "
-        f"Class A-S's loss in a repeat of the worst vintage from {A_S_LOSS_BEFORE[0]:.1f}% to {A_S_LOSS_BEFORE[1]:.1f}% of principal to {as_now:.1f}%.</li>"
+        "<li><b>The headline.</b> An earlier version said the middle of the stack is paid about half as much for its risk. That holds only with 2005 to 2008 in the "
+        "record, and the summary now says so.</li>"
+        f"<li><b>Appraisal reductions.</b> Modelling the cut-back in advances that the servicing agreement requires raised Class A-S's loss in a repeat of the worst vintage "
+        f"from at most {A_S_LOSS_BEFORE[1]:.1f}% of principal to {as_now:.1f}%.</li>"
         f"<li><b>Real losses.</b> The newer deal has had none, so the engine was run against the older deal's. Given only the dates and sale proceeds of its two "
         f"liquidations, it puts the principal lost at {mm(park['loss_engine'])} and {mm(orland['loss_engine'])}; the trustee reported {mm(park['loss_reported'])} and "
-        f"{mm(orland['loss_reported'])}. The statements showed three things it had wrong, now fixed: fees repaid to the trust at a sale, balances written back after a "
-        f"recovery, and withheld interest counted in an appraisal reduction.</li></ul>")
+        f"{mm(orland['loss_reported'])}.</li></ul>")
     add("<p class='small'><b>Limits.</b> The record covers every CMBS class S&amp;P rated, of every type and age, in overlapping windows, and gives how often classes defaulted, "
         "not how much they lost. Prices are fund valuations, mostly from pricing services, not trades. Two "
         "transactions on one shelf are modelled, and the engine has been run against two real liquidations. Analysis of public data, not investment advice.</p>")

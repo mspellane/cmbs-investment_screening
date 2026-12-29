@@ -20,6 +20,10 @@ A loan already in default when the projection starts carries in what the
 trustee reports for it: advances outstanding, interest already withheld, the
 appraisal reduction in force and the fees already charged.
 
+Where a prepayment speed is given, it applies only to loans the scenario leaves
+alone: one that is to default or be extended does not prepay first, and neither
+does a defeased loan.
+
 Simplifications: no nonrecoverability determinations before liquidation, and
 no servicing advances for taxes, insurance or property protection beyond those
 carried in.
@@ -202,6 +206,10 @@ def project_pool_credit(
     protected = tape[f"protected_payments_{convention.lower()}"].to_numpy(int)[rows] if convention != "CPR" else np.zeros(n, int)
     first_prepay = protected - tape["seasoning"].to_numpy(int)[rows]
     smm = 1.0 - (1.0 - cpr) ** (1.0 / 12.0)
+    # Voluntary prepayment is for loans free to choose it. A loan the scenario has failing or being extended is not
+    # repaying early, and a defeased loan has swapped its property for securities that pay to maturity.
+    defeased = tape["defeased"].fillna(False).to_numpy(bool)[rows] if "defeased" in tape else np.zeros(n, bool)
+    may_prepay = np.array([not (o.defaults or o.extension_months > 0) for o in spec]) & ~defeased
 
     n_periods = int(max(maturity_payment.max(), (default_k[defaults] + lag[defaults] + 1).max() if defaults.any() else 0))
     due_months = [add_months(first_due[0], first_due[1], k) for k in range(n_periods)]
@@ -255,7 +263,7 @@ def project_pool_credit(
         at_maturity = payment_number >= maturity_payment
         scheduled = np.where(performing & at_maturity, balance, amort)
         after = balance - scheduled
-        prepaid = np.where(performing & (k >= first_prepay) & ~at_maturity, after * smm, 0.0)
+        prepaid = np.where(performing & may_prepay & (k >= first_prepay) & ~at_maturity, after * smm, 0.0)
 
         # While in default the scheduled interest and amortization are advanced. Once an appraisal is in, the
         # interest advance is cut by the share of the balance that the property, at the advance rate, does not cover.

@@ -129,6 +129,7 @@ def project_pool(
     # Payments already made count toward the protected period.
     protected = tape[f"protected_payments_{convention.lower()}"].to_numpy(int) if convention != "CPR" else np.zeros(n_loans, int)
     first_prepay_period = protected - tape["seasoning"].to_numpy(int) + (0 if prepay_on_first_open_date else 1)
+    defeased = tape["defeased"].fillna(False).to_numpy(bool) if "defeased" in tape else np.zeros(n_loans, bool)   # a defeased loan pays to maturity
     smm = 1.0 - (1.0 - cpr) ** (1.0 / 12.0)
 
     shape = (n_loans, n_periods)
@@ -165,7 +166,7 @@ def project_pool(
         sched[:, k] = np.where(at_maturity, balance, amort)
 
         after_sched = balance - sched[:, k]
-        can_prepay = (k >= first_prepay_period) & ~at_maturity
+        can_prepay = (k >= first_prepay_period) & ~at_maturity & ~defeased
         prepay[:, k] = np.where(can_prepay, after_sched * smm, 0.0)
         balance = after_sched - prepay[:, k]
         end[:, k] = balance

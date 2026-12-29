@@ -224,7 +224,7 @@ def test_review_of_the_older_deal(built):
     c = built.classes
     assert built.reference == "A-4" and built.record_years == 3 and "A-1" not in c.index           # paid-off classes are left out
     assert list(c.loc[["A-SB", "A-4", "A-S", "D"], "recommendation"]) == ["Buy", "Buy", "Buy", "Avoid"]
-    assert (c.loc[["B", "C", "E", "F", "G", "X-B", "X-D"], "recommendation"] == "Review only").all() and c.loc["X-A", "recommendation"] == "Neutral"
+    assert (c.loc[["B", "C", "E", "F", "G", "X-B", "X-D", "X-A"], "recommendation"] == "Review only").all()
     assert list(c.loc[["A-SB", "A-4", "A-S", "B"], "view"]) == ["Very strong"] * 4 and (c.loc[["C", "D", "E", "F", "G"], "view"] == "Weak").all()
     # a class that is owed interest, or has lost credit support, is given no figure from the record
     assert not c.loc[["E", "F", "G"], "rating_stands"].any() and c.loc[["A-4", "A-S", "B", "C", "D"], "rating_stands"].all()
@@ -232,6 +232,8 @@ def test_review_of_the_older_deal(built):
     # a class valued for a loss keeps its last price; the others keep their spread
     assert c.loc["D", "price_carried"] and c.loc["D", "price"] == c.loc["D", "mark_price"] and not c.loc["A-4", "price_carried"]
     assert 60 < c.loc["A-4", "spread_bp"] < c.loc["A-S", "spread_bp"] < 300 and c.loc["A-S", "good_use"] and not c.loc["D", "good_use"]
+    # a Weak class is an Avoid whatever it pays, and is not put through the tests of use of capital
+    assert pd.isna(c.loc["D", "hurdle_bp"]) and c.loc["D", "recommendation"] == "Avoid"
     # with no further defaults the only loss is on the hotel, and it finishes Class G
     events = built.events[rv.BASE]
     assert list(events["loan_id"]) == [8] and built.losses.loc["G", rv.BASE] == pytest.approx(100.0) and built.losses.loc["F", rv.BASE] < rv.NO_LOSS
@@ -250,3 +252,31 @@ def test_what_the_office_building_must_fetch(position):
     floor = {n: rv.proceeds_before_loss(position, 1, n) for n in ("B", "C", "D", "E")}
     assert floor["B"] is None                                                        # safe even if the building fetches nothing
     assert floor["C"] < 0.3 * appraisal and 0.9 * appraisal < floor["D"] < appraisal < floor["E"]
+
+
+def test_an_interest_only_valuation_that_cannot_be_read_as_a_yield(built):
+    """Class X-A has a year left. Funds value it at more than it would be paid if every loan repaid on the first day it
+    may, which is how interest-only classes are quoted, so no spread, price or yield is read from the valuation."""
+    row = built.classes.loc["X-A"]
+    assert row["price_basis"] == "unread" and pd.isna(row["price"]) and pd.isna(row["yield_pct"]) and row["mark_spread_bp"] < 0
+    assert row["mark_yield_quoted_pct"] < 0 < row["mark_yield_no_prepayment_pct"] and row["recommendation"] == "Review only"
+    assert "X-A" not in built.yields.index
+
+
+def test_funds_that_share_a_price_are_one_valuation():
+    marks = today.fund_marks(KEY)
+    assert marks.loc["A-4", "funds"] == 14 and marks.loc["A-4", "distinct_prices"] == 4 and marks.loc["X-A", "distinct_prices"] == 1
+
+
+def test_a_defeased_loan_does_not_prepay(position):
+    """At the speed interest-only classes are quoted at, every loan free to repay does so on the first day it may. A defeased loan is not free to."""
+    pool, _ = today.project(position, cpr=1.0, convention="CPY", as_quoted=True)
+    tape = position.tape.set_index("loan_id")
+    defeased = tape.index[tape["defeased"]]
+    assert len(defeased) == 6
+    from cmbs.loans import project_pool
+    plain = project_pool(position.tape, position.start, cpr=1.0, convention="CPY")
+    rows = [list(plain.loan_ids).index(i) for i in defeased]
+    assert plain.prepayment[rows].sum() == 0.0 and plain.prepayment.sum() > 0.0
+    last = [int(tape.loc[i, "rem_term"]) - 1 for i in defeased]
+    assert all(plain.scheduled_principal[r, k] > 0.0 for r, k in zip(rows, last))               # each repays at its maturity

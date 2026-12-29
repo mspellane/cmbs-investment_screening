@@ -58,6 +58,8 @@ class Page:
         self.senior_label = join(named) if len(named) <= 2 else f"{named[0]} to {named[-1]}"
         self.subordinate = [n for n in self.deal.subordinate if n in self.c.index]
         self.priced = [n for n in self.order if self.c.loc[n, "price"] == self.c.loc[n, "price"]]
+        self.valued = [n for n in self.order if self.c.loc[n, "price_basis"] == self.c.loc[n, "price_basis"]]
+        self.unread = [n for n in self.valued if self.c.loc[n, "price_basis"] == "unread"]
         self.tested = [n for n in self.priced if self.c.loc[n, "hurdle_bp"] == self.c.loc[n, "hurdle_bp"]]
         self.need = r.hurdles.points["margin_needed_bp"]
         self.years, self.years_word = r.record_years, WORDS[r.record_years]
@@ -144,11 +146,12 @@ class Page:
         rows, tags = [], []
         for n in self.order:
             row = c.loc[n]
-            has = n in self.priced
+            has, unread = n in self.priced, n in self.unread
             worst = "n/a" if row["kind"] != "principal" else loss_cell(float(r.losses.loc[n, list(rv.WORST)].max()))
             mark = "" if not has else "*" if row["price_basis"] == "neighbours" else "†" if row["price_carried"] else ""
             rows.append([f"<b>{n}</b>", esc(ratings(row["ratings"])), f"{row['balance'] / 1e6:,.1f}", f"{row['life_years']:.1f}" if row["life_years"] == row["life_years"] else "n/a",
-                         f"{row['price']:.2f}{mark}" if has else "n/a", f"{row['yield_pct']:.2f}%" if has else "n/a", f"{row['spread_bp']:,.0f}" if has else "n/a",
+                         f"{row['price']:.2f}{mark}" if has else f"{row['mark_price']:.2f}‡" if unread else "n/a", f"{row['yield_pct']:.2f}%" if has else "n/m" if unread else "n/a",
+                         f"{row['spread_bp']:,.0f}" if has else "n/m" if unread else "n/a",
                          "n/a" if row["chance_pct"] != row["chance_pct"] or not row["rating_stands"] else f"{row['chance_pct']:.1f}%", worst, esc(row["view"]),
                          chip(row["recommendation"])])
             tags.append("" if row["offered"] else "muted")
@@ -162,6 +165,8 @@ class Page:
             marks.append("*No fund reports the class: priced at the spread of the senior classes around it.")
         if c["price_carried"].fillna(False).astype(bool).any():
             marks.append("†Valued by its fund for a loss: the last valuation is carried at an unchanged price.")
+        if self.unread:
+            marks.append("‡The funds' valuation, which cannot be read as a yield (n/m: not meaningful): see the class.")
         self.add(f"<p class='note'>Balances are after the {self.report} distribution; {join(notional)} {'are' if len(notional) > 1 else 'is'} notional. Yield and spread over "
                  f"Treasuries are with no further defaults. Prices carry each class's latest fund valuation to today at an unchanged spread. {' '.join(marks)} "
                  f"Defaulted in {self.years_word} years: S&amp;P-rated CMBS classes with the class's lowest rating at issue, averaged over windows starting {self.starts[0]} to "
@@ -310,18 +315,19 @@ class Page:
         c = self.c
         self.paragraph(intro)
         rows = []
-        for n in self.priced:
+        for n in self.valued:
             row = c.loc[n]
-            funds = row["price_basis"] == "funds"
-            mark = "" if funds and not row["price_carried"] else "†" if funds else "*"
+            funds, unread = row["price_basis"] in ("funds", "unread"), row["price_basis"] == "unread"
+            mark = "*" if not funds else "†" if row["price_carried"] == True else ""                      # noqa: E712 (the column holds NaN where no price is read)
             rows.append([f"<b>{n}</b>", f"{row['mark_price']:.2f}" if funds else "none", month(row["mark_date"]) if funds else "", f"{row['funds']:.0f}" if funds else "0",
-                         f"{row['mark_spread_bp']:,.0f}", f"{row['life_years']:.1f}", f"{row['treasury_pct']:.2f}%", f"<b>{row['price']:.2f}</b>{mark}",
-                         f"<b>{row['yield_pct']:.2f}%</b>", f"{row['spread_bp']:,.0f}"])
-        self.add(table(["Class", "Fund<br>valuation", "As of", "Funds", "Spread at the<br>valuation (bp)", "Average life<br>today (years)", "Treasury<br>yield",
-                        "Indicative<br>price", "Yield with no<br>further defaults", "Spread<br>(bp)"], rows, "lrlrrrrrrr", tight=True))
-        self.add(f"<p class='note'>Fund valuation: the median price across the funds reporting the class in its latest month. Spread at the valuation: read from that price on the "
-                 f"cash flows prices are quoted on, every loan paying as scheduled, and applied on the same footing to today's Treasury curve. Yield and spread: what the "
-                 f"indicative price then earns in the scenario with no further defaults. Interest-only classes are quoted at 100% CPY. {note_extra}</p>")
+                         f"{row['distinct_prices']:.0f}" if funds else "", "n/m" if unread else f"{row['mark_spread_bp']:,.0f}", f"{row['life_years']:.1f}", f"{row['treasury_pct']:.2f}%",
+                         "n/m" if unread else f"<b>{row['price']:.2f}</b>{mark}", "n/m" if unread else f"<b>{row['yield_pct']:.2f}%</b>", "n/m" if unread else f"{row['spread_bp']:,.0f}"])
+        self.add(table(["Class", "Fund<br>valuation", "As of", "Funds", "Distinct<br>prices", "Spread at the<br>valuation (bp)", "Average life<br>today (years)", "Treasury<br>yield",
+                        "Indicative<br>price", "Yield with no<br>further defaults", "Spread<br>(bp)"], rows, "lrlrrrrrrrr", tight=True))
+        self.add(f"<p class='note'>Fund valuation: the median price across the funds reporting the class in its latest month. Distinct prices: funds that share a pricing service "
+                 f"report the same price, so this, not the number of funds, is how many valuations there are. Spread at the valuation: read from that price on the cash flows "
+                 f"prices are quoted on, every loan paying as scheduled, and applied on the same footing to today's Treasury curve. Yield and spread: what the indicative price "
+                 f"then earns in the scenario with no further defaults. Interest-only classes are quoted at 100% CPY. n/m: not meaningful. {note_extra}</p>")
 
     def yields(self, note: str) -> None:
         r = self.r
@@ -336,10 +342,11 @@ class Page:
         self.add("<h3>What the market pays to move down the stack</h3>")
         self.paragraph(f"The same fund reports cover {market['classes']:,} classes of {market['deals']} conduit deals since {market['first'][:4]}. For each deal and month, the "
                        f"table takes the gap in spread between two of its classes.")
-        rows = [[f"<b>{esc(step)}</b>", f"{self.own_steps[n]:.0f}" if n in self.own_steps else "not valued", f"{now.loc[step, 'median_gap_bp']:.0f}", f"{every.loc[step, 'median']:.0f}",
-                 f"{every.loc[step, 'low']:.0f} to {every.loc[step, 'high']:.0f}", f"{every.loc[step, 'deals']:.0f}"] for n, step in STEPS.items()]
-        self.add(table(["Step", "This deal<br>(bp)", f"All deals, {self.market_year}<br>median (bp)", f"All deals, {market['first'][:4]} to {market['last'][:4]}<br>median (bp)",
-                        "Middle half<br>(bp)", "Deals"], rows, "lrrrrr", tight=True))
+        rows = [[f"<b>{esc(step)}</b>", f"{self.own_steps[n]:.0f}" if n in self.own_steps else "not valued", f"{now.loc[step, 'median_gap_bp']:.0f}", f"{now.loc[step, 'deals']:.0f}",
+                 f"{every.loc[step, 'median']:.0f}", f"{every.loc[step, 'low']:.0f} to {every.loc[step, 'high']:.0f}", f"{every.loc[step, 'deals']:.0f}"] for n, step in STEPS.items()]
+        span = f"{market['first'][:4]} to {market['last'][:4]}"
+        self.add(table(["Step", "This deal<br>(bp)", f"All deals, {self.market_year}<br>median (bp)", f"Deals<br>in {self.market_year}", f"All deals, {span}<br>median (bp)",
+                        "Middle half<br>(bp)", f"Deals,<br>{span}"], rows, "lrrrrrr", tight=True))
         self.add(f"<p class='note'>From {market['class_months']:,} monthly valuations. A step is measured only where funds value both classes of a deal in the same month. {note}</p>")
 
     def capital(self) -> None:
@@ -369,7 +376,8 @@ class Page:
                  f"{points['corporate_spread_bp']['BBB']['value']:.0f}, {points['corporate_spread_bp']['BB']['value']:.0f} and {points['corporate_spread_bp']['B']['value']:.0f} "
                  f"(ICE BofA, late 2026). A margin of {self.need:.0f} is needed. <b>Loss on default that keeps the margin:</b> how much the class could lose when it defaults and "
                  f"still clear the bar. <b>Bad case:</b> the average loss in the worst one outcome in twenty. <b>Financing:</b> SOFR of {points['sofr_pct']['value']:.2f}% plus an "
-                 f"assumed {points['repo_spread_over_sofr_bp']['investment grade']:.0f} basis points. {rv.STANDING}</p>")
+                 f"assumed {points['repo_spread_over_sofr_bp']['investment grade']:.0f} basis points. {rv.STANDING} A class whose credit view is Weak is not put through the "
+                 f"tests: it is an Avoid whatever it pays.</p>")
 
     def against_reference(self) -> None:
         r, c, ref = self.r, self.c, self.r.reference
@@ -397,11 +405,12 @@ class Page:
         head = (f'<div class="review"><div class="review-head"><div class="title">{title}<small>{about}</small></div>'
                 f'<div>{chip(first["recommendation"])}</div></div>')
         if len(names) == 1:
-            has = names[0] in self.priced
+            has, unread = names[0] in self.priced, names[0] in self.unread
             head += facts_strip([("Balance", money(first["balance"])), ("Rate", f"{first['coupon_pct']:.2f}%"),
                                  ("Average life", f"{first['life_years']:.1f} years" if first["life_years"] == first["life_years"] else "n/a"),
-                                 ("Indicative price", f"{first['price']:.2f}" if has else "n/a"), ("Yield", f"{first['yield_pct']:.2f}%" if has else "n/a"),
-                                 ("Spread to Treasuries", f"{first['spread_bp']:,.0f} bp" if has else "n/a")])
+                                 ("Fund valuation", f"{first['mark_price']:.2f}") if unread else ("Indicative price", f"{first['price']:.2f}" if has else "n/a"),
+                                 ("Yield", f"{first['yield_pct']:.2f}%" if has else "not meaningful" if unread else "n/a"),
+                                 ("Spread to Treasuries", f"{first['spread_bp']:,.0f} bp" if has else "not meaningful" if unread else "n/a")])
         self.add(head + '<div class="review-text">' + "".join(f"<p>{p}</p>" for p in paragraphs) + "</div></div>")
 
     # ----------------------------------------------------------------------------------------------------------- appendices

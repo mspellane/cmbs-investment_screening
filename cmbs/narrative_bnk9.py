@@ -7,7 +7,7 @@ from __future__ import annotations
 
 import pandas as pd
 
-from . import analytics, library, review as rv, today
+from . import library, review as rv, today
 from .credit import LoanOutcome
 from .report import esc, join, money, month, table
 from .review_page import STEPS, Page, loss_cell, when
@@ -32,7 +32,8 @@ def write(p: Page) -> None:
     office, hotel = loans.loc[OFFICE], loans.loc[HOTEL]
     assert seniors == ["A-4", "A-SB"] and r.reference == "A-4" and p.years == 3
     assert list(c.loc[["A-SB", "A-4", "A-S", "D"], "recommendation"]) == ["Buy", "Buy", "Buy", "Avoid"]
-    assert list(c.loc[["B", "C", "E", "F", "G"], "recommendation"]) == ["Review only"] * 5 and c.loc["X-A", "recommendation"] == "Neutral"
+    assert list(c.loc[["B", "C", "E", "F", "G"], "recommendation"]) == ["Review only"] * 5
+    assert c.loc["X-A", "recommendation"] == "Review only" and c.loc["X-A", "price_basis"] == "unread" and p.unread == ["X-A"]
     assert list(c.loc[["A-SB", "A-4", "A-S", "B"], "view"]) == ["Very strong"] * 4 and list(c.loc[["C", "D", "E", "F", "G"], "view"]) == ["Weak"] * 5
     assert not c.loc[["E", "F", "G"], "rating_stands"].any() and c.loc[["A-SB", "A-4", "A-S", "B", "C", "D"], "rating_stands"].all()
     assert [o.loan_id for o in pos.known] == [HOTEL] and office["status_code"] == "0" and office["modified"] and office["value_now"] < office["balance"]
@@ -48,13 +49,25 @@ def write(p: Page) -> None:
     sold = int(len(w))
     written_off = checks["history_losses"]                       # off the certificates in the statements on file
     trust_loss = written_off / (1.0 - deal.retained_share)
+    # most of it on the two liquidations; the rest is an advance the servicer declared unrecoverable and took out of principal
+    liquidation_loss = float(w["loss_after_adjustments"].sum())
+    _, funds_history, _ = library.history(key)
+    advance_loss = float(funds_history["Non-Recoverable Advances"].sum())
+    assert abs(liquidation_loss + advance_loss - trust_loss) < 5.0 and advance_loss > 500_000.0
+    advance_month = funds_history.index[funds_history["Non-Recoverable Advances"] > 0][0]
     owed = {n: float(c.loc[n, "interest_owed"]) for n in ("E", "F", "G")}
     wall = loans[loans["maturity"] <= "2027-12-31"]
     y = lambda n: c.loc[n, "yield_pct"]
     gap = lambda a, b: 100.0 * (y(a) - y(b))
     usual_as = float(p.market_now.loc[STEPS["A-S"], "median_gap_bp"])
     own_as = p.own_steps["A-S"]
-    assert own_as > usual_as and (c.loc[["A-SB", "A-S", "D"], "funds"] == 1).all()
+    assert own_as > usual_as and (c.loc[["A-SB", "A-S", "D"], "funds"] == 1).all() and c.loc["A-4", "distinct_prices"] < c.loc["A-4", "funds"]
+    # Class B at the market's usual step over A-S: would it pass the three tests?
+    usual_b = float(p.market_now.loc[STEPS["B"], "median_gap_bp"])
+    b_spread = c.loc["A-S", "spread_bp"] + usual_b
+    b_usual = r.hurdles.use(b_spread, c.loc["B", "treasury_pct"] + b_spread / 100.0, c.loc["B", "life_years"], c.loc["B", "chance_pct"],
+                            float(r.losses.loc["B", list(rv.WORST)].mean()), True)
+    assert r.hurdles.passes(b_usual)
 
     # what each class needs the office building to fetch, and what three values of it would do
     floor = {n: rv.proceeds_before_loss(pos, OFFICE, n) for n in ("C", "D", "E", "F")}
@@ -75,20 +88,18 @@ def write(p: Page) -> None:
                office={"name": office["name"], "balance": float(office["balance"]), "appraisal": float(office["value_now"]), "share_pct": float(office["share_pct"]),
                        "floor": {n: float(v) for n, v in floor.items()}}, class_d_mark=float(c.loc["D", "mark_price"]))
 
-    # the interest-only class if no loan repays before its maturity
-    _, slow = today.project(pos, settlement=r.settlement, cpr=0.0)
-    xa_slow = 100.0 * analytics.bond_equivalent_yield(slow, "X-A", float(c.loc["X-A", "price"]))
-    xa_fast = float(r.yields.loc["X-A", rv.BASE])
-    assert xa_fast < 0.0 and xa_slow > 100.0
+    # the interest-only class at its valuation: at the speed such classes are quoted at, and if no loan repays before its maturity
+    xa_fast, xa_slow = float(c.loc["X-A", "mark_yield_quoted_pct"]), float(c.loc["X-A", "mark_yield_no_prepayment_pct"])
+    assert xa_fast < 0.0 < xa_slow
 
     # ---- front page
     p.open("Conduit CMBS, a year from its loans' maturity")
     p.lead(f"Three classes are recommended. Classes A-SB and A-4, the senior classes still outstanding, are repaid within a year, lose nothing in any scenario and pay "
-           f"{c.loc['A-4', 'margin_over_hurdle_bp']:.0f} basis points more than high-grade corporate bonds. Class A-S yields {y('A-S'):.2f}%, {gap('A-S', 'A-4'):.0f} basis "
+           f"{c.loc['A-SB', 'margin_over_hurdle_bp']:.0f} and {c.loc['A-4', 'margin_over_hurdle_bp']:.0f} basis points more than high-grade corporate bonds. Class A-S yields {y('A-S'):.2f}%, {gap('A-S', 'A-4'):.0f} basis "
            f"points more than A-4, and also loses nothing in any scenario; its risk is being repaid late. Class D should be avoided. A fund values it at "
            f"{c.loc['D', 'mark_price']:.0f} cents on the dollar, and it loses principal unless one office building, {esc(office['name'])}, fetches at least "
-           f"{100 * floor['D'] / office['value_now']:.0f}% of its last appraisal. The trust has already written {m(written_off)} off Class G in two liquidations, and the "
-           f"model reproduces every month of it.")
+           f"{100 * floor['D'] / office['value_now']:.0f}% of its last appraisal. The trust has already written {m(written_off)} off Class G, almost all of it in two "
+           f"liquidations, and the model reproduces every month of it.")
     p.recommendations("The sponsors hold 5% of every class as one retained interest, which is not shown.")
     p.conclusions([
         ("The model is checked against real losses.",
@@ -110,12 +121,14 @@ def write(p: Page) -> None:
          f"{100 * orland['proceeds'] / orland['appraisal']:.0f}%, and advances and costs took {100 * park['costs_reported'] / park['proceeds']:.0f}% and "
          f"{100 * orland['costs_reported'] / orland['proceeds']:.0f}% of the proceeds before any principal was repaid."),
         ("Value.",
-         f"Class A-S pays {own_as:.0f} basis points more than A-4, where the market's median step from the last senior class to junior AAA is {usual_as:.0f} in {p.market_year}. "
+         f"Class A-S's spread is {own_as:.0f} basis points wider than A-4's, where the market's median step from the last senior class to junior AAA is {usual_as:.0f} in "
+         f"{p.market_year}. "
          f"With {c.loc['A-S', 'support_pct']:.0f}% of the pool beneath it the extra is pay for a late repayment, not for a loss: if loans extend, its yield falls to "
          f"{r.yields.loc['A-S'].min():.2f}%."),
         ("Prices.",
-         f"They are fund valuations, not trades, five to seven months old. A-4 is valued by {c.loc['A-4', 'funds']:.0f} funds; A-SB, A-S and D by one each, A-S on a holding of "
-         f"$100,000. Classes B, C, E, F and G are valued by none. A dealer's quote should replace them before any trade."),
+         f"They are fund valuations, not trades, five to seven months old. A-4 is valued by {c.loc['A-4', 'funds']:.0f} funds reporting "
+         f"{c.loc['A-4', 'distinct_prices']:.0f} distinct prices; A-SB, A-S and D by one fund each, A-S on a holding of ${c.loc['A-S', 'face_held']:,.0f}. Class X-A's valuation "
+         f"cannot be read as a yield. Classes B, C, E, F and G are valued by none. A dealer's quote should replace them before any trade."),
     ])
     p.notice()
 
@@ -124,7 +137,8 @@ def write(p: Page) -> None:
     paid_off = [n for n in deal.senior_principal if n not in c.index]
     p.paragraph(f"The trust issued {money(original_pool)} of certificates in December 2017 against {len(at_cutoff)} fixed-rate commercial mortgage loans; the sponsors kept 5% of "
                 f"every class. After {checks['months_since_cutoff']} distributions the pool stands at {money(pos.pool_balance)}. {gone} loans are gone: {gone - sold} repaid and "
-                f"{sold} were liquidated at a loss. Classes {join(paid_off)} have been repaid in full. The trust has lost {m(trust_loss)} of principal, all of it borne by "
+                f"{sold} were liquidated at a loss. Classes {join(paid_off)} have been repaid in full. The trust has lost {m(trust_loss)} of principal, {m(liquidation_loss)} on the two "
+                f"liquidations and {m(advance_loss)} on an advance the servicer wrote off in {month(advance_month + '-01')}, all of it borne by "
                 f"Class G and the sponsors' share, and Classes E, F and G are owed ${sum(owed.values()) / 1e6:,.1f}m of interest that special servicing fees, appraisal "
                 f"reductions and interest on advances have kept from them.")
     p.class_table(f"Ratings are Fitch, KBRA and Moody's as expected at issue. Classes {p.senior_label} share losses equally once the classes below them are exhausted, so they "
@@ -161,7 +175,7 @@ def write(p: Page) -> None:
                 f"months after a default; on Orland Square the servicer advanced in full for almost two years, so more had to be repaid out of the sale and less interest was "
                 f"withheld on the way. Principal lost and interest withheld together, the engine is {100 * (total(park, 'engine') / total(park, 'reported') - 1):+.0f}% and "
                 f"{100 * (total(orland, 'engine') / total(orland, 'reported') - 1):+.0f}% from the trustee. It also leaves out advances for property taxes and insurance, which "
-                f"were {m(orland['advances_reported'] - 1908383.18)} on Orland Square.")
+                f"were {m(orland['tax_and_insurance_advances_reported'])} on Orland Square.")
     p.paragraph(f"The appraisal rule did worse than the engine. It would have overstated Park Square's loss by {m(park['loss_rule'] - park['loss_reported'])} and understated "
                 f"Orland Square's by {m(orland['loss_reported'] - orland['loss_rule'])}. That is why the review does not rest the junior classes on one appraisal: Section "
                 f"{p.sections + 1} shows what each class needs the largest troubled property to fetch.")
@@ -205,7 +219,8 @@ def write(p: Page) -> None:
     # ---- 5. the record
     p.section("How often classes like these have defaulted", keep=True)
     p.record("The window is three years, not ten, because the loans fall due within it: what happens to these classes will be settled by then.")
-    p.paragraph(f"Over three-year windows {t.loc['AAA', 'mean']:.1f}% of AAA classes and {t.loc['BBB-', 'mean']:.1f}% of BBB- classes defaulted. Those figures describe classes "
+    p.paragraph(f"Over three-year windows {t.loc['AAA', 'mean']:.1f}% of AAA classes and {t.loc['BBB-', 'mean']:.1f}% of BBB- classes defaulted. The windows start between "
+                f"{p.starts[0]} and {p.starts[1]}, so none of them holds an episode like 2008: these are the default rates of years without a crisis. They also describe classes "
                 f"that still hold the rating. Classes E, F and G are owed interest, and E and F have less credit support than at issue, so the review gives them no figure from "
                 f"the record. Class D keeps its rating at issue on both counts, which shows the limit of the rule: its fund values it at {c.loc['D', 'mark_price']:.0f}, and the "
                 f"scenarios, not the record, are what mark it Weak. Current ratings are not in the public filings the review draws on.")
@@ -215,10 +230,11 @@ def write(p: Page) -> None:
     p.valuation(f"Registered funds report the value of each holding to the SEC. Each class's latest valuation is turned into a spread over Treasuries on its own date, using the "
                 f"model's cash flows as the deal then stood, and that spread is applied to the Treasury curve of {r.curve_date.day} {r.curve_date:%B %Y}.",
                 f"†Class D is valued for a loss, at a spread of {c.loc['D', 'mark_spread_bp']:,.0f} basis points; a spread carried forward would lift its price by the mere "
-                f"passing of time, so the valuation itself is carried.")
+                f"passing of time, so the valuation itself is carried. Class X-A is valued at {c.loc['X-A', 'mark_price']:.2f}% of its notional amount, more than it would "
+                f"be paid at 100% CPY: read that way the valuation is a yield of {xa_fast:.0f}%, and if no loan repays before maturity, {xa_slow:.0f}%. Neither is a price to "
+                f"trade on, so none is shown.")
     p.yields(f"Classes bought below par lose yield when they are repaid later: A-S falls from {r.yields.loc['A-S', rv.BASE]:.2f}% to {r.yields.loc['A-S'].min():.2f}% when its "
-             f"life stretches from {r.lives.loc['A-S', rv.BASE]:.1f} to {r.lives.loc['A-S'].max():.1f} years. Class X-A is quoted as if every loan repaid on the first day it "
-             f"may, and on that footing returns less than its price; if none repays before maturity it returns well over twice it.")
+             f"life stretches from {r.lives.loc['A-S', rv.BASE]:.1f} to {r.lives.loc['A-S'].max():.1f} years.")
     p.market_steps(f"Class A-S of this deal is valued {own_as:.0f} basis points over A-4, against {usual_as:.0f} across the market this year: the market asks more than usual to "
                    f"hold junior AAA paper behind this pool.")
     p.capital()
@@ -236,10 +252,10 @@ def write(p: Page) -> None:
         f"One fund values it, and the amount outstanding is small."])
     p.block(["A-4"], "Class A-4", [
         senior_credit + f" It is {100 * c.loc['A-4', 'balance'] / pos.pool_balance / (1 - deal.retained_share):.0f}% of the certificates outstanding, and "
-        f"{c.loc['A-4', 'funds']:.0f} funds reported a valuation of it in its latest month.",
+        f"{c.loc['A-4', 'funds']:.0f} funds reported a valuation of it in its latest month, at {c.loc['A-4', 'distinct_prices']:.0f} distinct prices.",
         f"<span class='label'>What repays it.</span> The loans falling due between {when(c.loc['A-4', 'window'], last=False)} and {when(c.loc['A-4', 'window'])}: {wall['share_pct'].sum():.0f}% of the pool matures "
         f"by December 2027 against the {100 * (c.loc['A-4', 'balance'] + c.loc['A-SB', 'balance']) / (1 - deal.retained_share) / pos.pool_balance:.0f}% the senior classes "
-        f"need. The sale of Park Square repaid {m(42_370_156.09)} of the class this month. If income were 30% lower and loans were extended, its life would move from "
+        f"need. The class was repaid {m(float(pos.classes.loc['A-4', 'principal_distribution']))} this month, nearly all of it from the sale of Park Square. If income were 30% lower and loans were extended, its life would move from "
         f"{life('A-4', rv.BASE):.1f} to {r.lives.loc['A-4'].max():.1f} years and its yield from {y('A-4'):.2f}% to {r.yields.loc['A-4'].min():.2f}%.",
         f"<span class='label'>Recommendation.</span> Buy, as a short holding. It yields {y('A-4'):.2f}%, {c.loc['A-4', 'spread_bp']:.0f} basis points over Treasuries and "
         f"{c.loc['A-4', 'margin_over_hurdle_bp']:.0f} more than high-grade corporate bonds, and {c.loc['A-4', 'carry_bp']:.0f} more than it is assumed to cost to finance."])
@@ -251,14 +267,14 @@ def write(p: Page) -> None:
         f"extensions it waits behind A-4: its life runs to {r.lives.loc['A-S'].max():.1f} years in the harshest scenario and, bought at {c.loc['A-S', 'price']:.2f}, its yield "
         f"falls to {r.yields.loc['A-S'].min():.2f}%.",
         f"<span class='label'>Recommendation.</span> Buy. It yields {y('A-S'):.2f}%, {gap('A-S', 'A-4'):.0f} basis points more than A-4, and passes all three tests with "
-        f"{c.loc['A-S', 'margin_over_hurdle_bp']:.0f} basis points over high-grade corporate bonds. The valuation rests on one fund's holding of $100,000, so the price needs "
+        f"{c.loc['A-S', 'margin_over_hurdle_bp']:.0f} basis points over high-grade corporate bonds. The valuation rests on one fund's holding of ${c.loc['A-S', 'face_held']:,.0f}, so the price needs "
         f"confirming more than any other in this review."])
     p.block(["B"], "Class B", [
         f"<span class='label'>Credit.</span> {c.loc['B', 'support_pct']:.1f}% of the pool stands beneath it, up from {c.loc['B', 'support_original_pct']:.1f}% at issue, and it "
         f"loses nothing in any scenario. Income would have to fall {c.loc['B', 'income_fall_before_loss_pct']:.0f}% from today before it lost a dollar. Its life runs from "
         f"{life('B', rv.BASE):.1f} years to {r.lives.loc['B'].max():.1f} if loans extend.",
         f"<span class='label'>Recommendation.</span> Review only: no fund reports a valuation, so there is no price to test. On credit it stands with A-S. At the market's usual "
-        f"step of {p.market_now.loc[STEPS['B'], 'median_gap_bp']:.0f} basis points over A-S it would be worth a bid; a quote is needed."])
+        f"step of {usual_b:.0f} basis points over A-S it would pass all three tests of use of capital; a quote is needed."])
     p.block(["C"], "Class C", [
         f"<span class='label'>Credit.</span> {c.loc['C', 'support_pct']:.1f}% of the pool stands beneath it. It loses nothing on today's income, but "
         f"{loss_cell(float(r.losses.loc['C', 'Income 15% lower']))} with income 15% lower and {loss_cell(float(r.losses.loc['C', 'Income 30% lower']))} with income 30% lower. "
@@ -283,9 +299,12 @@ def write(p: Page) -> None:
     others = [n for n in p.order if c.loc[n, "kind"] != "principal" and n != "X-A"]
     p.block(["X-A"], "Class X-A", [
         f"<span class='label'>What it is.</span> An interest-only class on the senior certificates, in its last months: it is paid "
-        f"{c.loc['X-A', 'coupon_pct']:.2f}% a year on a notional amount that ends when A-4 is repaid. At the 100% CPY at which interest-only classes are quoted, every loan "
-        f"repays on the first day it may without penalty, and the class returns less than its price. If no loan repays before maturity it returns well over twice its price.",
-        f"<span class='label'>Recommendation.</span> Neutral. Its value turns on a few months of repayment timing that the model has no basis to call."], about="Interest only")
+        f"{c.loc['X-A', 'coupon_pct']:.2f}% a year on a notional amount that ends when A-4 is repaid. Interest-only classes are quoted at 100% CPY, as if every loan repaid on the first "
+        f"day it may without penalty. With years to run that hardly matters. With one year left it decides the answer: {c.loc['X-A', 'funds']:.0f} funds value the class at "
+        f"{c.loc['X-A', 'mark_price']:.2f}% of its notional amount, all at one price, which is a yield of {xa_fast:.0f}% at that speed and {xa_slow:.0f}% if no loan repays "
+        f"before maturity.",
+        f"<span class='label'>Recommendation.</span> Review only. The valuation cannot be read as a yield, so there is no price to test: its value turns on a few months of "
+        f"repayment timing that the model has no basis to call."], about="Interest only")
     p.block(others, f"Classes {join(others)}", [
         f"<span class='label'>Review only.</span> No fund reports a valuation of these interest-only classes. X-B is paid on Classes A-S, B and C; the others on Classes D to G, "
         f"and stop being paid as those are written off."], about="Interest only")
@@ -342,5 +361,8 @@ def write(p: Page) -> None:
           "clean-up call; Class R.</li>"
           "<li><span class='label'>Property income.</span> It is taken as reported, annualised from part-year statements, and compared with underwriting without adjustment for "
           "leases signed but not yet paying. A 7.5% yield on depressed income values an emptying building low and a re-leasing one too low.</li>"
-          "<li><span class='label'>Prices are valuations.</span> Mostly from pricing services, not trades, and five to seven months old. Three rest on a single holding.</li>"
+          "<li><span class='label'>Prices are valuations.</span> Mostly from pricing services, not trades, and five to seven months old. Three rest on a single holding, and "
+          "funds that share a pricing service count as one valuation, not several.</li>"
+          f"<li><span class='label'>The three-year record has no crisis in it.</span> Its windows start between {p.starts[0]} and {p.starts[1]}. The ten-year record, which "
+          f"includes 2005 to 2008, is several times worse for every rating.</li>"
           "<li><span class='label'>Statements before September 2021</span> are in a layout the reader does not take; the replay starts there.</li></ul>")

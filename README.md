@@ -11,12 +11,13 @@ This is an analytical exercise on public data. It is not investment advice. A co
 
 ## Main result
 
-**A rating on a CMBS class has meant far more risk than the same rating on a company, and the middle of the stack is paid about half as much for it.**
+**A rating on a CMBS class has meant far more risk than the same rating on a company. Whether the middle of the stack is paid for it depends on whether the next ten years include an episode like 2005 to 2008.**
 
 - **The record.** Over ten-year windows starting 2005 to 2015, 8.4% of AA- CMBS classes and 11.3% of single-A classes defaulted. For companies with those ratings the figures are 0.0% and 0.3%. The CMBS classes have the record of companies rated BB and BB-.
-- **It is not only 2008.** In the seven start years after it, 2.5% and 5.4% defaulted.
-- **The market pays least for the first step into that risk.** Across 225 conduit deals the AA class pays a median 46 basis points more than the junior AAA class in 2026, for 7.3 points more defaults. That covers the extra losses only if a default costs less than 62% of the class, and these classes are thin.
-- **Against companies, about half.** An AA conduit class pays 139 basis points over Treasuries in 2026. BB corporate bonds of the same life pay about 258.
+- **It is not only 2008.** In the seven start years after it, 2.5% and 5.4% defaulted: lower, and still far above companies.
+- **With the crisis years in the record, the first step down is not paid for.** In 2026 the AA class pays a median 46 basis points more than the junior AAA class, across 89 deals (67 basis points across 225 deals since 2019), for 7.3 points more defaults over ten years. That covers the extra losses only if a default costs less than 62% of the class, and these classes are thin. An AA conduit class pays 139 basis points over Treasuries; BB corporate bonds of the same life pay about 258.
+- **Without them, it is.** On the seven later start years the AA class defaulted 2.2 points more often than AAA, and 46 basis points a year covers that even if every default takes the whole class. Its record on those years is that of companies rated BB+, not BB.
+- **The reviews' calls do not depend on which record is used.** Classes B and C of the 2024 deal fail the tests of use of capital on the full record by 228 and 149 basis points, and on the later years alone by 111 and 78, because a loss that reaches either class takes all of it.
 
 The record is S&P's own, filed with the SEC each year. The prices are 96,084 monthly valuations of 3,071 classes of 602 conduit deals that registered funds reported to the SEC, which are valuations and not trades.
 
@@ -53,7 +54,7 @@ As of 28 December 2026, from each deal's latest trustee report, under seven scen
 
 | Class | Credit view | Recommendation | Why |
 |---|---|---|---|
-| A-1, A-2 | Very strong | Buy | No loss in any scenario; pay 22 to 34 bp more than high-grade corporate bonds |
+| A-1, A-2 | Very strong | Buy | No loss in any scenario; pay 22 to 40 bp more than high-grade corporate bonds |
 | A-5 | Very strong | Neutral | No loss in any scenario; pays what high-grade corporate bonds pay |
 | A-S | Strong | Buy | 42 bp more than A-5. Loses 5.6% of principal in a repeat of the worst vintage; pays 36 bp more than corporate bonds with the same expected loss |
 | B | Adequate | Not recommended | Written off in a repeat of the worst vintage. Expected loss of 84 bp a year against a spread of 116 |
@@ -68,13 +69,13 @@ As of 28 December 2026, from each deal's latest trustee report, under seven scen
 
 | Class | Credit view | Recommendation | Why |
 |---|---|---|---|
-| A-SB, A-4 | Very strong | Buy | Repaid within a year; no loss in any scenario; pay 35 to 38 bp more than high-grade corporate bonds |
+| A-SB, A-4 | Very strong | Buy | Repaid within a year; no loss in any scenario; pay 32 to 38 bp more than high-grade corporate bonds |
 | A-S | Very strong | Buy | 184 bp over Treasuries, 101 more than A-4, and no loss in any scenario. The risk is late repayment: its yield falls from 6.6% to 4.8% if loans extend. Valued by one fund |
 | B | Very strong | Review only | No loss in any scenario, but no fund reports a valuation |
 | C | Weak | Review only | Loses principal with income 15% lower; no fund valuation |
 | D | Weak | Avoid | Valued at 64 cents on the dollar. Whole only if one office building fetches 94% of its last appraisal |
 | E, F, G | Weak | Review only | Owed interest; G has lost $21.6m; E and F need that building to fetch more than its appraisal |
-| X-A | Interest only | Neutral | In its last months; its value turns on when loans repay |
+| X-A | Interest only | Review only | In its last months. The funds' valuation is more than the class is paid at the speed interest-only classes are quoted at, so it cannot be read as a yield |
 
 The junior classes turn on one loan. Duane Morris Plaza ($105.3m, 15% of the pool) is paying, with its maturity extended to November 2029, but the building earns 75% less than underwritten and was last appraised at $70.9m. At that appraisal less 10%, Classes E, F and G are lost and Class D loses 6%.
 
@@ -92,7 +93,7 @@ The junior classes turn on one loan. Duane Morris Plaza ($105.3m, 15% of the poo
 
 ```bash
 pip install -r requirements.txt
-python -m pytest -q                  # 103 tests, about half a minute, no network needed
+python -m pytest -q                  # 110 tests, about half a minute, no network needed
 python run_cmbs_tieout.py bnk9       # a deal against its prospectus, every trustee statement on file, and its liquidations (bnk47 or bnk9)
 python run_cmbs_market_panel.py      # what the market pays to move down the stack, from the saved panel
 python run_cmbs_review.py bnk9       # a deal today: tables in outputs/cmbs_review/ and the PDF in reports/ (bnk47 or bnk9)
@@ -151,8 +152,9 @@ SEC_USER_AGENT="<your name and email>" python run_cmbs_history.py bnk9 --downloa
 - Two transactions on one shelf are modelled. The model refuses deal structures it has not been verified for.
 - The engine has been run against two real liquidations. It was within 4% of the principal lost on one and 17% low on the other; advances for taxes and insurance, and the timing of the servicer's appraisals, are the main gaps.
 - The record is one agency's, for every CMBS class it rated, in overlapping windows. It gives how often classes defaulted, not how much they lost; that comes from the model. It is read at a class's rating at issue: current ratings are not in the filings used. In the older deal a class that is owed interest, or has lost credit support, is given no figure from the record.
+- Four of the eleven ten-year windows start in 2005 to 2008, and the pricing conclusions for the AA class turn on them. The three-year windows used for the older deal start between 2012 and 2022 and hold no crisis at all.
 - The scenarios are not forecasts, and no probability is attached to any one of them.
-- Prices are fund valuations, not trades, several months old. Several classes are valued by one fund each.
+- Prices are fund valuations, not trades, several months old. Several classes are valued by one fund each, and funds that share a pricing service report one price: the 14 funds valuing the older deal's largest class report four.
 - The public record has gaps: two of the newer deal's monthly loan-level filings are defective and are passed over, and the older deal's statements before September 2021 are in a layout the reader does not take.
 - The rate at which the certificates can be financed is an assumption.
 - Not modelled: nonrecoverability determinations, new advances for taxes and insurance, yield maintenance, the clean-up call. `cmbs/README.md` has the full list.

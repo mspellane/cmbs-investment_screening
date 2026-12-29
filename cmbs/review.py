@@ -35,6 +35,7 @@ NO_LOSS = 0.05          # % of principal treated as no loss
 MARGIN_BP = 10.0        # a class must pay this much more than corporate bonds with the same expected loss
 SHORT_WINDOW = 3        # years: the record's window for a deal whose loans mostly fall due within it; ten years otherwise
 DISTRESSED_BP = 1000.0  # a class valued at a spread above this is priced for a loss: its last price is carried, not its spread
+LATER_START = 2009      # the first start year of the ten-year windows that leave out the 2005 to 2008 crisis years
 HQM = library.SAMPLES / "rates_direct"
 
 RULES = [
@@ -50,7 +51,8 @@ RECOMMENDATIONS = [
     ("Neutral", "Very strong or Strong, but one of the three tests fails: safe enough to hold, and paying no more than the same risk pays elsewhere. "
                 "Interest-only classes are Neutral unless they pay more than high-grade corporate bonds and keep a yield above Treasuries in every scenario."),
     ("Not recommended", "Adequate, and one of the three tests fails."),
-    ("Review only", "No registered fund reports a valuation of the class, or the class is retained under the risk retention rules and is not for sale."),
+    ("Review only", "No registered fund reports a valuation of the class, or its valuation cannot be read as a yield, or the class is retained under the risk "
+                    "retention rules and is not for sale."),
 ]
 STANDING = ("The record is read at a class's lowest rating at issue. A class that is owed interest, or whose credit support has fallen below its level at "
             "issue, is no longer what that rating described: it is given no figure from the record and cannot pass the tests of use of capital.")
@@ -290,12 +292,19 @@ def build(key: str, as_of: date, settle_days: int = 2) -> Review:
         # the rating at issue still describes the class if it is owed no interest and its support has not fallen
         row["rating_stands"] = owed < 1.0 and (spec.kind == "notional" or support >= support_original - 0.005)
         if name in marks.index:
-            row |= {"price_basis": "funds", "funds": int(marks.loc[name, "funds"]), "mark_date": marks.loc[name, "mark_date"], "mark_price": float(marks.loc[name, "mark_price"]),
-                    "mark_spread_bp": float(marks.loc[name, "spread_bp"])}
+            mark = marks.loc[name]
+            row |= {"price_basis": "funds", "funds": int(mark["funds"]), "distinct_prices": int(mark["distinct_prices"]), "face_held": float(mark["face_held"]),
+                    "mark_date": mark["mark_date"], "mark_price": float(mark["mark_price"]), "mark_spread_bp": float(mark["spread_bp"])}
+            if spec.kind == "notional":
+                row |= {"mark_yield_quoted_pct": 100.0 * float(mark["yield_at_mark"]), "mark_yield_no_prepayment_pct": 100.0 * float(mark["yield_at_mark_no_prepayment"])}
+                if row["mark_spread_bp"] < 0.0:
+                    # the funds value the class at more than it would receive at the quoting speed: the convention does not
+                    # describe how it is valued, so no spread, price or yield is read from it
+                    row["price_basis"] = "unread"
         elif spec.pricing_bucket.startswith("AAA") and row["offered"] and len(senior_marks):
             # no fund holds it: indicative only, at the spread of the senior classes around it
             row |= {"price_basis": "neighbours", "funds": 0, "mark_spread_bp": float(np.interp(tenor, senior_marks["tenor_at_mark"], senior_marks["spread_bp"]))}
-        if "mark_spread_bp" in row:
+        if "mark_spread_bp" in row and row["price_basis"] != "unread":
             row["price_carried"] = row["mark_spread_bp"] > DISTRESSED_BP
             if row["price_carried"]:
                 row["price"] = row["mark_price"]
@@ -336,7 +345,7 @@ def build(key: str, as_of: date, settle_days: int = 2) -> Review:
             found |= {"chance_pct": past.mean, "chance_low_pct": past.low, "chance_high_pct": past.high, "chance_worst_start": past.worst_start,
                       "corporate_twin": rec.corporate_twin(record, past.mean, years)}
         good = False
-        if row["kind"] == "principal" and name in prices and letter is not None and row["rating_stands"]:
+        if row["kind"] == "principal" and name in prices and letter is not None and row["rating_stands"] and row["view"] != "Weak":
             given_default = float(losses.loc[name, list(WORST)].mean())          # what the class loses when the pool loses what the worst vintage lost
             use = hurdles.use(row["spread_bp"], row["yield_pct"], row["life_years"], found["chance_pct"], given_default, letter in investment_grade)
             good = hurdles.passes(use)
@@ -354,6 +363,17 @@ def build(key: str, as_of: date, settle_days: int = 2) -> Review:
     return Review(key=key, position=position, reference=reference, record_years=years, as_of=as_of, settlement=settlement, curve=curve, curve_date=curve_date, scenarios=says,
                   pools=pd.DataFrame(pool_rows).set_index("scenario"), events=events, runs=runs, classes=classes, losses=losses, yields=yields, lives=lives, breakeven=breakeven,
                   record=record, hurdles=hurdles, hurdle_month=hurdle_month, hurdle_points=points)
+
+
+def use_on_later_windows(review: Review, name: str) -> capital.Use:
+    """The three tests for a class with the record read only on the ten-year windows that start after the 2005 to 2008
+    crisis years, for classes and for companies alike."""
+    record = review.record
+    later = record[(record["years"] != capital.WINDOW) | (record["start"] >= LATER_START)]
+    row = review.classes.loc[name]
+    chance = float(rec.by_start(later, "cmbs").loc[row["rating"]].mean())
+    investment_grade = row["rating"] in rec.ORDER[:rec.ORDER.index("BBB-") + 1]
+    return capital.Hurdles(later).use(row["spread_bp"], row["yield_pct"], row["life_years"], chance, row["loss_if_default_pct"], investment_grade)
 
 
 def flags(loans: pd.DataFrame) -> pd.Series:

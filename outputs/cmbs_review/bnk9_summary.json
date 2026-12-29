@@ -12,7 +12,7 @@
  "recommendations": {
   "A-SB": "Buy",
   "A-4": "Buy",
-  "X-A": "Neutral",
+  "X-A": "Review only",
   "X-B": "Review only",
   "A-S": "Buy",
   "B": "Review only",
@@ -44,7 +44,7 @@
   "G": "Weak"
  },
  "own_steps_bp": {
-  "A-S": 100.63002970126968
+  "A-S": 100.63002970371303
  },
  "market_steps_bp": {
   "A-S": 40.3,

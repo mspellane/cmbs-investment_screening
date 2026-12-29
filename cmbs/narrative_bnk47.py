@@ -7,7 +7,7 @@ from __future__ import annotations
 import pandas as pd
 
 from . import review as rv
-from .report import esc, join, money, month
+from .report import esc, join, money, month, table
 from .review_page import MARKET, STEPS, Page, loss_cell, pct
 
 FOOTER = "BANK 2024-BNK47 · Investment review · Not investment advice"
@@ -51,7 +51,20 @@ def write(p: Page) -> None:
     assert not r.hurdles.passes(b_usual)
     gaps = checks["history_gap"]
     statement_gap = max(gaps["interest"], gaps["principal"], gaps["shortfall"], gaps["end_balance"])
-    p.remember(class_b_at_usual_step={"spread_bp": b_spread, "margin_over_hurdle_bp": b_usual.margin}, statement_gap=statement_gap)
+    # the same three tests with the record read only on the start years after the 2005 to 2008 crisis
+    later = {n: rv.use_on_later_windows(r, n) for n in ("A-S", "B", "C")}
+    assert r.hurdles.passes(later["A-S"]) and not r.hurdles.passes(later["B"]) and not r.hurdles.passes(later["C"])
+    assert later["B"].margin < 0 and later["C"].margin < 0 and not later["B"].covered and not later["C"].covered
+    after = [year for year in p.record_all.columns if year >= rv.LATER_START]
+    extra_all = float(p.record_all.loc["AA-"].mean() - p.record_all.loc["AAA"].mean())
+    extra_later = float(p.record_all.loc["AA-", after].mean() - p.record_all.loc["AAA", after].mean())
+    assert 10.0 * usual_b / extra_all < 100.0 < 10.0 * usual_b / extra_later          # the step's pay runs out on the full record, and never on the later years
+    deals_now, deals_all = int(now.loc[STEPS["B"], "deals"]), int(every.loc[STEPS["B"], "deals"])
+    usual_b_all = float(every.loc[STEPS["B"], "median"])
+    p.remember(class_b_at_usual_step={"spread_bp": b_spread, "margin_over_hurdle_bp": b_usual.margin}, statement_gap=statement_gap,
+               later_windows={n: {"chance_pct": u.chance, "expected_loss_bp": u.expected_loss, "hurdle_bp": u.hurdle, "margin_bp": u.margin, "passes": bool(r.hurdles.passes(u))}
+                              for n, u in later.items()},
+               aa_step={"extra_defaults_all": extra_all, "extra_defaults_later": extra_later, "deals_latest_year": deals_now, "deals_all_years": deals_all})
 
     # ---- front page
     p.open()
@@ -62,30 +75,31 @@ def write(p: Page) -> None:
            f"in any scenario but pays no more than high-grade corporate bonds. Classes B and C are not recommended. Classes with their ratings defaulted "
            f"{c.loc['B', 'chance_pct']:.0f}% and {c.loc['C', 'chance_pct']:.0f}% of the time within ten years, as often as companies rated {c.loc['B', 'corporate_twin']} and "
            f"{c.loc['C', 'corporate_twin']}, and they pay {-c.loc['B', 'margin_over_hurdle_bp']:.0f} and {-c.loc['C', 'margin_over_hurdle_bp']:.0f} basis points less than "
-           f"corporate bonds with the same expected loss. The pool is performing: {current} of {len(loans)} loans are current and no principal has been lost.")
+           f"corporate bonds with the same expected loss ({-later['B'].margin:.0f} and {-later['C'].margin:.0f} on the record without 2005 to 2008). The pool is performing: {current} of {len(loans)} loans are current and no principal has been lost.")
     p.recommendations("Classes D-RR to K-RR are retained.")
     p.conclusions([
         ("The model is checked against the documents.",
          f"It reproduces all {checks['decrement_cells']} cells of the prospectus decrement tables, each of the {checks['history_months']} monthly trustee statements since issue to "
          f"within ${statement_gap:.2f} on any class, and every loan's balance {checks['months_since_cutoff']} months after the cut-off date to within "
-         f"${checks['loan_balance_gap_largest']:.2f}. Its handling of losses is checked against an older deal that has had them, BANK 2017-BNK9."),
+         f"${checks['loan_balance_gap_largest']:.2f}. Its handling of losses is checked against BANK 2017-BNK9, which has had them."),
         ("The pool.",
          f"One loan of {money(s33['balance'])} ({esc(s33['name'])}) has been with the special servicer since {month(s33['special_servicing_since'])}; its property was appraised at "
          f"{money(s33['value_now'])} in {month(s33['value_now_date'])}, above the debt. The loan to watch is {esc(watch['name'])}: {money(watch['balance'])}, "
          f"{watch['property_type'].lower()}, maturing {month(watch['maturity'])}, with income covering {watch['dscr_now']:.2f} times its debt service against "
-         f"{watch['dscr_underwritten']:.2f} at underwriting. It supplies {a2_share:.0f}% of what repays Class A-2. The senior classes lose nothing in any scenario; the harshest "
-         f"loses {p.worst_loss:.1f}% of the pool against {c.loc['A-5', 'support_pct']:.1f}% beneath them."),
+         f"{watch['dscr_underwritten']:.2f} at underwriting. It supplies {a2_share:.0f}% of what repays Class A-2."),
         ("The record.",
          f"Ratings on CMBS classes have meant more risk than the same ratings on companies. Over ten-year windows starting {p.starts[0]} to {p.starts[1]}, "
          f"{t.loc['AA-', 'mean']:.0f}% of AA- classes and {t.loc['A', 'mean']:.0f}% of single-A classes defaulted, against {t.loc['AA-', 'corporate']:.1f}% and "
-         f"{t.loc['A', 'corporate']:.1f}% of companies with those ratings."),
+         f"{t.loc['A', 'corporate']:.1f}% of companies with those ratings. Leaving out the four windows that start in 2005 to 2008, the figures are "
+         f"{p.record_all.loc['AA-', after].mean():.1f}% and {p.record_all.loc['A', after].mean():.1f}%."),
         ("Value.",
          f"After expected losses, A-S pays {c.loc['A-S', 'margin_over_hurdle_bp']:.0f} basis points more than corporate bonds with the same expected loss, and keeps a margin "
          f"unless a default costs more than {c.loc['A-S', 'spare_loss_pct']:.0f}% of its principal. Class B is paid for its risk only if a default costs less than "
          f"{c.loc['B', 'spare_loss_pct']:.0f}% of its principal, and Class C less than {c.loc['C', 'spare_loss_pct']:.0f}%."),
         ("The market.",
-         f"Across {p.market['deals']} conduit deals, the step from junior AAA to AA has paid a median {usual_b:.0f} basis points in {p.market_year}. That is the worst-paid step "
-         f"in the stack: the AA class has defaulted {t.loc['AA-', 'mean'] / t.loc['AAA', 'mean']:.0f} times as often."),
+         f"The step from junior AAA to AA paid a median {usual_b:.0f} basis points in {p.market_year}, across {deals_now} deals ({usual_b_all:.0f} across {deals_all} since "
+         f"{p.market['first'][:4]}). On the full record that is the worst-paid step in the stack: the pay is used up if a default costs {10 * usual_b / extra_all:.0f}% of the "
+         f"class. On the start years after 2008 it covers even a total loss."),
         ("Prices.",
          "They are fund valuations, not trades, several months old. Classes A-S, B and C are each valued by one fund. A dealer's quote should replace them before any trade."),
     ])
@@ -132,11 +146,19 @@ def write(p: Page) -> None:
     p.valuation(f"Registered funds report the value of each holding to the SEC. Each class's latest valuation is turned into a spread over Treasuries on its own date, using the "
                 f"model's cash flows, and that spread is applied to the Treasury curve of {r.curve_date.day} {r.curve_date:%B %Y}. Treasury yields have risen since the valuations, "
                 f"so prices today are lower than the funds reported.")
-    p.yields("Classes above par gain yield when they are repaid later, which is why A-2 and A-3 earn more under stress. Interest-only classes lose income when loans are "
-             "liquidated early.")
+    p.yields("Classes above par gain yield when they are repaid later, which is why A-2 and A-3 earn more under stress. Interest-only classes earn more when loans run past "
+             "their maturity, and less when loans are liquidated early.")
     p.market_steps(f"Class B of this deal is valued {own['B']:.0f} basis points over A-S by its one fund, against {usual_b:.0f} across the market this year. At {usual_b:.0f} it "
                    f"would still pay {-b_usual.margin:.0f} basis points less than corporate bonds with the same expected loss.")
     p.capital()
+    p.add("<h3>The same tests without the crisis years</h3>")
+    rows = [[f"<b>{n}</b>", f"{c.loc[n, 'chance_pct']:.1f}%", f"{c.loc[n, 'margin_over_hurdle_bp']:+.0f}", f"{u.chance:.1f}%", "under 1" if u.expected_loss < 1 else f"{u.expected_loss:.0f}",
+             f"{esc(u.equivalent)}, {u.hurdle:.0f}", f"{u.margin:+.0f}", f"<b>{'Yes' if r.hurdles.passes(u) else 'No'}</b>"] for n, u in later.items()]
+    p.add(table(["Class", "Defaulted in ten years,<br>all eleven start years", "Margin<br>(bp)", f"Defaulted in ten years,<br>start years {after[0]} to {after[-1]}",
+                 "Expected loss<br>a year (bp)", "Corporate bonds with that<br>expected loss, and their spread", "Margin<br>(bp)", "Good use<br>of capital"], rows, "lrrrrlrl", tight=True))
+    p.add(f"<p class='note'>Four of the record's eleven ten-year windows start in 2005 to 2008. Leaving them out, for classes and for companies alike, lowers every default "
+          f"rate. Classes B and C still fail: a loss that reaches either takes all of it, so each would lose far more in a bad case than it earns, and each still pays less "
+          f"than corporate bonds with the same expected loss.</p>")
     p.against_reference()
 
     # ---- 6. review by class
@@ -167,12 +189,12 @@ def write(p: Page) -> None:
         f"{life('A-SB', rv.BASE):.1f} years in almost every scenario."])
     p.block(["A-5"], "Class A-5", [
         senior_credit + f" It is {100 * c.loc['A-5', 'balance'] / sum(c.loc[n, 'balance'] for n in seniors):.0f}% of the senior certificates, and {c.loc['A-5', 'funds']:.0f} "
-        f"funds reported a valuation of it in its latest month.",
+        f"funds reported a valuation of it in its latest month, at {c.loc['A-5', 'distinct_prices']:.0f} distinct prices.",
         f"<span class='label'>Recommendation.</span> Neutral. Its spread of {c.loc['A-5', 'spread_bp']:.0f} basis points is {abs(c.loc['A-5', 'margin_over_hurdle_bp']):.0f} "
         f"{'below' if c.loc['A-5', 'margin_over_hurdle_bp'] < 0 else 'above'} that of corporate bonds rated single-A or better at the same life, short of the {need:.0f} needed. "
         f"It is safe, and it is priced as safe. A-S pays {gap('A-S', 'A-5'):.0f} basis points more."])
-    io = lambda n: (f"Class {n} yields {r.yields.loc[n, rv.BASE]:.2f}% at the 100% CPY at which interest-only classes are quoted, and "
-                    f"{r.yields.loc[n, list(rv.WORST)].min():.2f}% in the harsher worst-vintage scenario.")
+    io = lambda n: (f"Class {n} yields {r.yields.loc[n, rv.BASE]:.2f}% at the 100% CPY at which interest-only classes are quoted, and between "
+                    f"{r.yields.loc[n].min():.2f}% and {r.yields.loc[n].max():.2f}% across the scenarios.")
     p.block(["X-A", "X-B"], "Classes X-A and X-B", [
         f"<span class='label'>What they are.</span> Interest-only classes: they receive the difference between the pool's rate and the rates of the classes they reference, and "
         f"no principal. Their value depends on how long the loans stay outstanding. {io('X-A')} {io('X-B')}",
@@ -216,7 +238,6 @@ def write(p: Page) -> None:
     rows = [["Certificate summary in the prospectus", "Initial rates, weighted average lives and principal windows of every class", "All match as printed"]] + p.check_rows() + [
         ["Prices at issue", "Published yields at published prices, eight classes", "Match to four decimals"],
         ["Market panel", "Spread of the last senior class of new ten-year deals in 2024 against this deal's own pricing", f"{market_level(2024):.0f} against 95 basis points"]]
-    from .report import table
     p.add(table(["Checked against", "What is compared", "Result"], rows, "lll"))
     p.paragraph("Run <b>python run_cmbs_tieout.py bnk47</b> and <b>python -m pytest</b> to repeat every check. This deal has had no liquidation. The engine's handling of defaults, "
                 "appraisal reductions, liquidations and losses is replayed against BANK 2017-BNK9, which has had two: see that deal's review.", "note")

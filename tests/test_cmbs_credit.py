@@ -136,6 +136,19 @@ def test_gross_severity_deducts_fees_advances_and_advance_interest(deal_and_tape
     assert float(pool.loans["advances_at_liquidation"].sum()) == pytest.approx(advances + advance_interest, rel=1e-9)
 
 
+def test_a_loan_that_is_to_fail_or_be_extended_does_not_prepay_first(deal_and_tape):
+    """At 100% CPY every loan repays on the first day it may. One the scenario has failing at maturity, or being extended, is not doing that."""
+    deal, tape = deal_and_tape
+    free = project_pool_credit(tape, deal.first_due, [], cpr=1.0, convention="CPY")
+    failing = project_pool_credit(tape, deal.first_due, [LoanOutcome(loan_id=1, default_at_maturity=True, lag_months=12, severity=0.3)], cpr=1.0, convention="CPY")
+    extended = project_pool_credit(tape, deal.first_due, [LoanOutcome(loan_id=1, extension_months=24)], cpr=1.0, convention="CPY")
+    loan = failing.loans.set_index("loan_id").loc[1]
+    assert loan["default_balance"] == pytest.approx(100_000_000.0) and loan["loss"] == pytest.approx(30_000_000.0)      # it reached its maturity, and defaulted
+    assert free.loans["default_balance"].sum() == 0.0 and len(free.due_months) < len(failing.due_months) < len(extended.due_months) + 13
+    maturity = int(tape.set_index("loan_id").loc[1, "rem_term"])
+    assert extended.pool_end_balance[maturity + 22] == pytest.approx(100_000_000.0)             # still outstanding near the end of its extension
+
+
 def test_unrecovered_advances_are_charged_to_the_rest_of_the_pool(deal_and_tape):
     deal, tape = deal_and_tape
     outcome = LoanOutcome(loan_id=1, default_period=10, lag_months=36, severity=1.0, severity_basis="gross")

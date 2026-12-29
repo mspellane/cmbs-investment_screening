@@ -6,11 +6,11 @@ This note sets out the evidence behind the investment review of BANK 2024-BNK47:
 
 - **A rating on a CMBS class has meant far more risk than the same rating on a company.** Over ten-year windows starting 2005 to 2015, 8.4% of AA- CMBS classes and 11.3% of single-A classes defaulted. For companies with those ratings the figures are 0.0% and 0.3%. The CMBS classes have the record of companies rated BB and BB-.
 - **It is not only the 2008 crisis.** In the seven start years after it, 2.5% of AA- classes and 5.4% of single-A classes defaulted. The latest three-year window, 2022 to 2025, is the worst of eleven for single-A classes, at 9.4%.
-- **The market pays least for the first step into that risk.** Across 225 conduit deals, the AA class pays a median 46 basis points more than the junior AAA class in 2026, for 7.3 points more defaults over ten years. That covers the extra losses only if a default costs less than 62% of the class.
-- **Against companies, the middle of the stack is paid about half.** An AA conduit class pays 139 basis points over Treasuries in 2026. BB corporate bonds of the same life pay about 258.
+- **With the crisis years in the record, the first step down is not paid for.** In 2026 the AA class pays a median 46 basis points more than the junior AAA class, across 89 deals (67 basis points across 225 deals since 2019), for 7.3 points more defaults over ten years. That covers the extra losses only if a default costs less than 62% of the class. An AA conduit class pays 139 basis points over Treasuries; BB corporate bonds of the same life pay about 258.
+- **Without them, it is.** On the seven start years after 2008 the AA class defaulted 2.2 points more often than AAA, which 46 basis points a year covers even if every default takes the whole class, and its record is that of companies rated BB+. Section 3 sets the two side by side.
 - **The junior AAA class is the better-paid step.** It pays 40 basis points more than the last senior class. In the record 1.1% of AAA classes defaulted within ten years.
 
-The first two rest on a rating agency's own filings with the SEC. The last three rest on fund valuations, which are not trades, and on a model's view of how much a class loses when it defaults.
+The first two rest on a rating agency's own filings with the SEC. The others rest on fund valuations, which are not trades, and on a model's view of how much a class loses when it defaults.
 
 ## The data
 
@@ -72,12 +72,14 @@ As a check on the method, BANK 2024-BNK47 priced its last senior class at 95 bas
 
 The gap between two classes of the same deal in the same month does not depend on how long the classes run, because they repay together. Median gap, in basis points:
 
-| Step | 2019 to 2026 | Middle half | 2026 | Bonds near par | Deals |
-|---|---|---|---|---|---|
-| Junior AAA over the last senior class | 47 | 33 to 74 | 40 | 40 | 372 |
-| AA over junior AAA | 67 | 35 to 125 | 46 | 44 | 225 |
-| Single-A over junior AAA | 177 | 94 to 317 | 108 | 90 | 248 |
-| Single-A over AA | 123 | 64 to 216 | 85 | 67 | 260 |
+| Step | 2019 to 2026 | Middle half | Deals, 2019 to 2026 | 2026 | Deals, 2026 | Bonds near par |
+|---|---|---|---|---|---|---|
+| Junior AAA over the last senior class | 47 | 33 to 74 | 372 | 40 | 200 | 40 |
+| AA over junior AAA | 67 | 35 to 125 | 225 | 46 | 89 | 44 |
+| Single-A over junior AAA | 177 | 94 to 317 | 248 | 108 | 100 | 90 |
+| Single-A over AA | 123 | 64 to 216 | 260 | 85 | 80 | 67 |
+
+The panel's 2026 runs to July.
 
 ## 3. Is the step paid for?
 
@@ -95,6 +97,18 @@ That comparison asks only whether the pay covers the expected loss. It leaves no
 
 Leaving out the four start years of 2005 to 2008 changes the answer for the AA step. On the seven later windows the AA class defaulted 2.2 points more often than AAA, and 46 basis points a year covers that even if every default takes the whole class. The step is paid for unless the decade includes an episode like the last one.
 
+| | All eleven start years | Start years 2009 to 2015 |
+|---|---|---|
+| AA- classes that defaulted within ten years | 8.4% | 2.5% |
+| Single-A classes | 11.3% | 5.4% |
+| Extra defaults, AA- over AAA | 7.3 points | 2.2 points |
+| Loss on default at which 46 basis points a year is used up | 62% | never |
+| Company rating with the AA- record | BB | BB+ |
+| Class B of BANK 2024-BNK47 against corporate bonds with its expected loss | 228 bp short | 111 bp short |
+| Class C | 149 bp short | 78 bp short |
+
+The last two rows are why the review's calls do not turn on the choice: a loss that reaches either class takes all of it, so each fails the tests on either record.
+
 ## What this did to the review
 
 | Class | Before | Now | Why |
@@ -103,7 +117,7 @@ Leaving out the four start years of 2005 to 2008 changes the answer for the AA s
 | B | Not recommended | Not recommended | Expected loss of 84 basis points a year against a spread of 116. Corporate bonds with that expected loss pay 344 |
 | C | Neutral | Not recommended | Expected loss of 113 basis points a year against a spread of 233. Corporate bonds with that expected loss pay 381 |
 
-Two statements in the first version of the review were withdrawn. It said Class A-S earns at least as much as Class A-5 in every scenario; with appraisal reductions modelled it earns 5.50% against 5.63% when the worst vintage's defaults come early. And it judged Classes B and C against a yardstick of 13% for the chance of a repeat, which was a rough count of bad vintage years; the record replaces it.
+Two statements in the first version of the review were withdrawn. It said Class A-S earns at least as much as Class A-5 in every scenario; with appraisal reductions modelled it earns 5.46% against 5.63% when the worst vintage's defaults come early. And it judged Classes B and C against a yardstick of 13% for the chance of a repeat, which was a rough count of bad vintage years; the record replaces it.
 
 ## Limits
 
@@ -119,5 +133,5 @@ Two statements in the first version of the review were withdrawn. It said Class 
 SEC_USER_AGENT="<name and email>" python run_cmbs_rating_record.py FOLDER       # the record, from eleven filings
 SEC_USER_AGENT="<name and email>" python run_cmbs_market_panel.py --download FOLDER   # the panel, from 28 quarterly data sets
 python run_cmbs_market_panel.py      # the tables in section 2 and 3, from the saved panel
-python run_cmbs_review.py            # the review
+python run_cmbs_review.py bnk47      # the review
 ```

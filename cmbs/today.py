@@ -274,18 +274,24 @@ def losses_from_today(position: Position, pool: CreditCashflows) -> float:
 # ---------------------------------------------------------------------------------------------------------------
 # prices
 
-def treasury_curve(as_of: date, path: str | Path = RATES_FILE) -> tuple[dict[int, float], date]:
-    """Treasury par yields (as fractions) on or just before a date, from the Treasury's daily file, and the date used."""
+def treasury_curve(as_of: date, path: str | Path = RATES_FILE) -> tuple[dict[float, float], date]:
+    """Treasury par yields (as fractions) by maturity in years, bills included, on or just before a date, from the
+    Treasury's daily file, and the date used."""
     curve = pd.read_csv(path)
     curve["Date"] = pd.to_datetime(curve["Date"], format="%m/%d/%Y")
     curve = curve[curve["Date"] <= pd.Timestamp(as_of)].sort_values("Date")
     if curve.empty:
         raise ValueError(f"no Treasury curve on or before {as_of}")
     row = curve.iloc[-1]
-    return {int(c.split()[0]): float(row[c]) / 100.0 for c in curve.columns if c.endswith(" Yr")}, row["Date"].date()
+    out = {}
+    for column in curve.columns:
+        number, _, unit = column.partition(" ")
+        if unit in ("Yr", "Mo", "Month") and row[column] == row[column]:
+            out[float(number) if unit == "Yr" else float(number) / 12.0] = float(row[column]) / 100.0
+    return out, row["Date"].date()
 
 
-def interpolate(curve: dict[int, float], years: float) -> float:
+def interpolate(curve: dict[float, float], years: float) -> float:
     tenors = sorted(curve)
     return float(np.interp(years, tenors, [curve[t] for t in tenors]))
 
@@ -296,7 +302,7 @@ def fund_marks(key: str) -> pd.DataFrame:
     holdings["month"] = holdings["report_date"].dt.strftime("%Y-%m")
     latest = holdings[holdings["month"] == holdings.groupby("class")["month"].transform("max")]
     out = latest.groupby("class").agg(price=("price", "median"), low=("price", "min"), high=("price", "max"), funds=("price", "size"),
-                                      face_held=("balance", "sum"), as_of=("report_date", "max"))
+                                      distinct_prices=("price", lambda s: s.round(3).nunique()), face_held=("balance", "sum"), as_of=("report_date", "max"))
     return out
 
 
@@ -316,6 +322,10 @@ def spreads_at_marks(key: str, marks: pd.DataFrame) -> pd.DataFrame:
         tenor = analytics.pricing_tenor(view, name)
         yield_ = analytics.bond_equivalent_yield(view, name, float(mark["price"]))
         benchmark = interpolate(curve, tenor)
-        rows.append({"class": name, "mark_date": when, "mark_price": float(mark["price"]), "funds": int(mark["funds"]), "tenor_at_mark": tenor,
-                     "yield_at_mark": yield_, "treasury_at_mark": benchmark, "spread_bp": 1e4 * (yield_ - benchmark)})
+        row = {"class": name, "mark_date": when, "mark_price": float(mark["price"]), "funds": int(mark["funds"]), "distinct_prices": int(mark["distinct_prices"]),
+               "face_held": float(mark["face_held"]), "tenor_at_mark": tenor, "yield_at_mark": yield_, "treasury_at_mark": benchmark, "spread_bp": 1e4 * (yield_ - benchmark)}
+        if spec.kind == "notional":
+            _, slow = project(position, settlement=when, as_quoted=True)          # the same price if no loan repays before its maturity
+            row["yield_at_mark_no_prepayment"] = analytics.bond_equivalent_yield(slow, name, float(mark["price"]))
+        rows.append(row)
     return pd.DataFrame(rows).set_index("class")
