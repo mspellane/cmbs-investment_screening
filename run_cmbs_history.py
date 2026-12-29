@@ -4,7 +4,8 @@
     python run_cmbs_history.py bnk9 --from FOLDER
     SEC_USER_AGENT="<name> <email>" python run_cmbs_history.py bnk9 --loan-files 2026-06 2026-12
 
-The statements themselves (about 1.5 MB a month) stay in FOLDER, outside the repository. What is saved in the deal's
+The statements themselves (about 1.5 MB a month) stay in FOLDER, outside the repository, and are read there as pages
+or as zipped pages (cmbs/filings.py). What is saved in the deal's
 data folder is four compact tables, one row per class, per cash line, per loan and per loan with an interest
 shortfall for every month read (history_classes.csv, history_funds.csv, history_loans.csv, history_shortfalls.csv),
 plus history_liquidated.csv from the latest statement.
@@ -17,7 +18,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from cmbs import library, statement
+from cmbs import filings, library, statement
 
 sys.path.insert(0, str(library.SAMPLES))
 
@@ -30,7 +31,7 @@ def download(key: str, folder: Path) -> None:
     monthly = filings[filings["form"] == "10-D"].sort_values("filingDate")
     for row in monthly.itertuples():
         target = folder / f"10-D_{row.reportDate}_EX-99.1.htm"
-        if target.exists():
+        if filings.on_file(target):
             continue
         url = edgar.exhibit_url(cik, row.accessionNumber, "EX-99.1")
         if url is None:
@@ -61,7 +62,7 @@ def loan_files(key: str, months: list[str]) -> None:
 def collect(key: str, folder: Path) -> None:
     out = library.files(key).folder
     classes, funds, loans, shortfalls, unread, last = [], [], [], [], [], None
-    for path in sorted(folder.glob("10-D_*_EX-99.1.htm")):
+    for path in filings.pages(folder, "10-D_*_EX-99.1.htm"):
         try:
             report = statement.read(path)
         except Exception as error:                       # an older layout, or a statement filed as an image

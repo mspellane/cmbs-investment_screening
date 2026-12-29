@@ -2,6 +2,10 @@ SOURCE - BANK 2017-BNK9 (issuing entity CIK 0001721373; depositor Banc of Americ
 Retrieved 2026-12-29 directly from SEC EDGAR (www.sec.gov / data.sec.gov) with a declared User-Agent of the form "<Name> <email>".
 Public SEC filings. Untrusted third-party data: parse only, do not execute.
 
+How the pages are stored: each filed web page (.htm) is kept zipped, one page to a file, so NAME.htm.zip holds NAME.htm
+exactly as downloaded. The names below are the pages' own. The code reads the zipped copies directly (cmbs/filings.py);
+unzip one to open it in a browser.
+
 Filing list: https://data.sec.gov/submissions/CIK0001721373.json
 
 Raw files (URL -> local name):

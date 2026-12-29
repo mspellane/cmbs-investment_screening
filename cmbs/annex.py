@@ -7,11 +7,14 @@ joining the slices on the loan ID.
 """
 from __future__ import annotations
 
+import io
 import re
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
+
+from . import filings
 
 KEY = "Loan ID Number"
 ID_COLS = [
@@ -92,7 +95,7 @@ def _to_number(series: pd.Series) -> pd.Series:
 
 def read_annex_tables(path: str | Path) -> pd.DataFrame:
     """Return every Annex A-1 row (loans and properties) with all columns, as text."""
-    raw_tables = pd.read_html(str(path), header=None)
+    raw_tables = pd.read_html(io.BytesIO(filings.read_bytes(path)), header=None)
     by_header: dict[tuple, list[pd.DataFrame]] = {}
     for table in raw_tables:
         table = table.dropna(how="all").dropna(axis=1, how="all")

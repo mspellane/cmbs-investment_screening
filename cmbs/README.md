@@ -20,6 +20,7 @@ python -m pytest -q
 | `prospectus.py` | Reads the tables a prospectus prints to check against: decrement tables, yield tables, the planned balance schedule |
 | `statement.py` | Reads a trustee statement (Form 10-D): classes, cash collected and paid, loans, delinquencies, liquidations, interest shortfalls |
 | `annex.py` | Parses a prospectus Annex A-1 (HTML from EDGAR) into a loan tape; used for the first deal |
+| `filings.py` | Opens a saved filing that is a web page, which is kept zipped (`NAME.htm.zip` holds `NAME.htm`) |
 | `loans.py` | Projects each loan monthly: Actual/360 interest, amortization, balloons, administrative fees, the interest reserve, voluntary prepayment (CPP, CPY or CPR) |
 | `deal.py` | Loads a deal description (classes, coupons, payment order, planned balance schedule) from JSON |
 | `deals/bank_2024_bnk47.json`, `deals/bank_2017_bnk9.json` | The two deals |

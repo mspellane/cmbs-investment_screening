@@ -93,7 +93,7 @@ The junior classes turn on one loan. Duane Morris Plaza ($105.3m, 15% of the poo
 
 ```bash
 pip install -r requirements.txt
-python -m pytest -q                  # 110 tests, about half a minute, no network needed
+python -m pytest -q                  # 116 tests, about half a minute, no network needed
 python run_cmbs_tieout.py bnk9       # a deal against its prospectus, every trustee statement on file, and its liquidations (bnk47 or bnk9)
 python run_cmbs_market_panel.py      # what the market pays to move down the stack, from the saved panel
 python run_cmbs_review.py bnk9       # a deal today: tables in outputs/cmbs_review/ and the PDF in reports/ (bnk47 or bnk9)
@@ -107,7 +107,7 @@ The PDF steps need Node with Playwright and its Chromium (`npm install playwrigh
 
 The second deal was entered from its public filings with no deal-specific parsing, and a third on the same shelf would go the same way:
 
-1. Describe its classes in `cmbs/deals/<deal>.json`: balances, coupons, the order of payment, any retained share. `cmbs/prospectus.py` reads the planned balance schedule and the tables to check against from the filed prospectus.
+1. Describe its classes in `cmbs/deals/<deal>.json`: balances, coupons, the order of payment, any retained share. `cmbs/prospectus.py` reads the planned balance schedule and the tables to check against from the filed prospectus. A prospectus or statement kept in the repository is zipped first: `python -m cmbs.filings FOLDER`.
 2. Save the loan-level file it filed at its offering (Form ABS-EE, Exhibit 102). `cmbs/absee.py` builds the loan tape from it.
 3. `python run_cmbs_history.py <deal> --download FOLDER --loan-files YYYY-MM ...` collects every monthly trustee statement and the loan files for the months needed.
 4. Register it in `cmbs/library.py`, run `python run_cmbs_tieout.py <deal>`, and write its narrative in `cmbs/narrative_<deal>.py`.
@@ -130,7 +130,7 @@ SEC_USER_AGENT="<your name and email>" python run_cmbs_history.py bnk9 --downloa
 | `cmbs/deals/` | One description per deal |
 | `run_cmbs_*.py` | One script for each step, each with its usage at the top |
 | `tests/` | Tie-outs to the prospectuses, the trustee statements, the loan files and the liquidations, and checks on every rule and saved result |
-| `data/cmbs_public_samples/` | The public filings, rates, rating record and fund valuations the model reads. Each folder has a `SOURCE.txt` saying where and when each file was obtained |
+| `data/cmbs_public_samples/` | The public filings, rates, rating record and fund valuations the model reads. Each folder has a `SOURCE.txt` saying where and when each file was obtained. Filed web pages are kept zipped, one page to a file (`NAME.htm.zip` holds `NAME.htm`); the code reads them as they are, and unzipping one opens it in a browser |
 | `data/cmbs/` | The newer deal's loan tape as parsed from its prospectus |
 | `outputs/` | Saved results of the scripts |
 | `reports/` | The summary, the two reviews and the evidence note |

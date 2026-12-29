@@ -13,6 +13,8 @@ from pathlib import Path
 import pandas as pd
 from lxml import html as lhtml
 
+from . import filings
+
 DISTRIBUTION = ["class", "cusip", "pass_through_rate_pct", "original_balance", "beginning_balance", "principal_distribution", "interest_distribution", "prepayment_penalties",
                 "realized_losses", "total_distribution", "ending_balance", "current_credit_support_pct", "original_credit_support_pct"]
 INTEREST = ["class", "accrual_period", "accrual_days", "prior_interest_shortfalls", "accrued_certificate_interest", "net_aggregate_prepayment_interest_shortfall",
@@ -54,7 +56,7 @@ def _date(text: str):
 
 def _tables(path: str | Path) -> dict[str, list[list[list[str]]]]:
     """Title -> the tables under it, each a list of rows of non-empty cells."""
-    root = lhtml.fromstring(Path(path).read_bytes())
+    root = lhtml.fromstring(filings.read_bytes(path))
     out: dict[str, list] = {}
     for table in root.xpath("//table"):
         rows = []

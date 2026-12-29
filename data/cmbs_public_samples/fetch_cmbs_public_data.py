@@ -20,6 +20,7 @@ import os
 import re
 import sys
 import time
+import zipfile
 
 import pandas as pd
 import requests
@@ -181,8 +182,7 @@ def fetch_deal(cik, out_dir):
         url = exhibit_url(cik, acc, "EX-99.1")
         body = sec_get(url).content
         ext = os.path.splitext(url)[1] or ".htm"
-        with open(os.path.join(out_dir, "latest_10-D_EX-99.1" + ext), "wb") as f:
-            f.write(body)
+        save_filing(os.path.join(out_dir, "latest_10-D_EX-99.1" + ext), body)
         print("10-D %s  %s  (%d bytes)" % (tend.iloc[0].filingDate, url, len(body)))
         if ext.lower().startswith(".htm"):
             bonds = parse_distribution_detail(body)
@@ -190,6 +190,18 @@ def fetch_deal(cik, out_dir):
                 bonds.to_csv(os.path.join(out_dir, "latest_10-D_bonds.csv"), index=False)
                 print("  bond rows: %d  ending balance (ex notional): %.2f" % (
                     len(bonds), bonds.loc[~bonds["class"].str.startswith("X"), "ending_balance"].sum()))
+
+
+def save_filing(path, body):
+    """Write a filed document. A web page is kept zipped, NAME.htm.zip holding NAME.htm, which is how cmbs/filings.py reads it."""
+    if os.path.splitext(path)[1].lower() in (".htm", ".html"):
+        member = zipfile.ZipInfo(os.path.basename(path), date_time=(1980, 1, 1, 0, 0, 0))
+        member.compress_type = zipfile.ZIP_DEFLATED
+        with zipfile.ZipFile(path + ".zip", "w") as archive:
+            archive.writestr(member, body)
+    else:
+        with open(path, "wb") as f:
+            f.write(body)
 
 
 def parse_distribution_detail(html_bytes):

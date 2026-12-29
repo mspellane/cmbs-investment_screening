@@ -12,13 +12,15 @@ from pathlib import Path
 
 import pandas as pd
 
+from . import filings
+
 MONTHS = "January|February|March|April|May|June|July|August|September|October|November|December"
 SPEEDS = (0, 25, 50, 75, 100)
 
 
 def text_of(path: str | Path) -> str:
     """The document's words with tags removed and white space collapsed."""
-    raw = Path(path).read_text(errors="replace")
+    raw = filings.read_text(path)
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", raw)).replace("\xa0", " "))
 
 
