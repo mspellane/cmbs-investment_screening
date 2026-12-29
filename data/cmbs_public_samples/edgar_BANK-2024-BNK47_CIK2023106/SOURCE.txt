@@ -1,0 +1,85 @@
+SOURCE - BANK 2024-BNK47 (issuing entity CIK 0002023106; depositor Wells Fargo Commercial Mortgage Securities, Inc., CIK 0000850779)
+Retrieved 2026-12-19 directly from SEC EDGAR (www.sec.gov / data.sec.gov) with a declared User-Agent of the form "<Name> <email>".
+Public SEC filings. Untrusted third-party data: parse only, do not execute.
+
+Filing list: https://data.sec.gov/submissions/CIK0002023106.json  -> submissions_CIK0002023106.json
+
+Raw files (URL -> local name, bytes):
+  https://www.sec.gov/Archives/edgar/data/2023106/000153949724001224/n4265_x18-424b2.htm
+      -> 424B2_2024-06-13_final_prospectus.htm  (17048345)
+  https://www.sec.gov/Archives/edgar/data/2023106/000153949724001223/exh4-1.htm
+      -> 8-K_2024-06-13_EX-4.1_PSA.htm  (4760357)
+  https://www.sec.gov/Archives/edgar/data/2023106/000153949724001223/n4265_x12-8k.htm
+      -> 8-K_2024-06-13_main.htm  (81893)
+  https://www.sec.gov/Archives/edgar/data/2023106/000153949724001158/exh_102.xml
+      -> ABS-EE_2024-06-05_preliminary_EX-102.xml  (431716)
+  https://www.sec.gov/Archives/edgar/data/2023106/000153949724001158/exh_103.xml
+      -> ABS-EE_2024-06-05_preliminary_EX-103.xml  (28516)
+  https://www.sec.gov/Archives/edgar/data/2023106/000153949724001218/exh_102.xml
+      -> ABS-EE-A_2024-06-13_final_offering_EX-102.xml  (431728)
+  https://www.sec.gov/Archives/edgar/data/2023106/000188852424011484/exh_102.xml
+      -> ABS-EE_2024-08-01_first_periodic_EX-102.xml  (507775)
+  https://www.sec.gov/Archives/edgar/data/2023106/000188852424011484/exh_103.xml
+      -> ABS-EE_2024-08-01_first_periodic_EX-103.xml  (5879)
+  https://www.sec.gov/Archives/edgar/data/2023106/000188852426021838/exh_102.xml
+      -> ABS-EE_2026-12-01_latest_EX-102.xml  (577651)
+  https://www.sec.gov/Archives/edgar/data/2023106/000188852426021838/exh_103.xml
+      -> ABS-EE_2026-12-01_latest_EX-103.xml  (5866)
+  https://www.sec.gov/Archives/edgar/data/2023106/000188852426021838/bak24b47_absee-202611.htm
+      -> ABS-EE_2026-12-01_latest_main.htm  (6830)
+  https://www.sec.gov/Archives/edgar/data/2023106/000188852424011483/bak24b47_10d-202407.htm
+      -> 10-D_2024-08-01_first_main.htm  (42793)
+  https://www.sec.gov/Archives/edgar/data/2023106/000188852424011483/bak24b47_ex991-202407.htm
+      -> 10-D_2024-08-01_first_EX-99.1.htm  (1514527)
+  https://www.sec.gov/Archives/edgar/data/2023106/000188852426021837/bak24b47_10d-202611.htm
+      -> 10-D_2026-12-01_latest_main.htm  (46179)
+  https://www.sec.gov/Archives/edgar/data/2023106/000188852426021837/bak24b47_ex991-202611.htm
+      -> 10-D_2026-12-01_latest_EX-99.1.htm  (1596599)
+  https://www.sec.gov/Archives/edgar/data/2023106/000153949724001164/n4265_x6-annexa1.htm
+      -> FWP_2024-06-05_AnnexA-1.htm  (4776786)
+  https://www.sec.gov/Archives/edgar/data/2023106/000153949724001160/n4265_x7-ts.htm
+      -> FWP_2024-06-05_term_sheet.htm  (3899185)
+
+Notes
+- Offering-period filings (424B2, FWP, ABS-EE of 2024-06-05, ABS-EE/A of 2024-06-13) are co-filed under the depositor; EDGAR serves the same files under /data/2023106/ and /data/850779/.
+- 8-K of 2024-06-13 (accession 0001539497-24-001223) EX-4.1 is the BANK 2024-BNK47 PSA. The 8-K of 2024-08-30 (0001539497-24-001814) also carries an EX-4.1 (exh4-1_c28psa.htm, a PSA 'dated and effective as of A...' per the index); judging by the file name it is another deal's PSA. It was not opened or downloaded.
+- Not downloaded: EX-4.2 to EX-4.6 (outside PSAs for non-serviced loans, 4.9-7.7 MB each), co-lender agreements, MLPAs, 10-K filings (17-22 MB), intermediate monthly 10-D / ABS-EE filings.
+
+Derived files (built 2026-12-19 by scratch scripts; logic reproduced in ../fetch_cmbs_public_data.py where noted)
+  loans_latest.csv                          52 rows, one per prospectus loan, from ABS-EE_2026-12-01_latest_EX-102.xml (note rows summed per loan)
+  asset_rows_latest.csv                     119 rows, one per <assets> element of the same file (81 note rows + 38 property-only rows)
+  bonds_latest.csv                          18 classes from 10-D_2026-12-01_latest_EX-99.1.htm (distribution date 2026-11-18)
+  funds_reconciliation_latest.csv           sources/uses lines from page 6 of the same statement
+  prospectus_certificate_summary.csv        424B2 summary of certificates table
+  prospectus_asb_planned_balance_schedule.csv   424B2 Class A-SB planned principal balance schedule (112 rows)
+  prospectus_decrement_tables.csv           424B2 percent-of-initial-balance tables at 0/25/50/75/100% CPP, 8 classes
+  prospectus_price_yield_tables.csv         424B2 pre-tax yield tables, 10 classes
+  prospectus_structuring_assumptions.txt    424B2 modeling assumptions, verbatim
+
+Added 2026-12-19 (pricing announcements, free writing prospectuses filed by the depositor):
+FWP_2024-06-05_initial_price_talk.htm  https://www.sec.gov/Archives/edgar/data/2023106/000153949724001170/n4265_x10-iptnewissue.htm
+FWP_2024-06-10_io_guidance.htm         https://www.sec.gov/Archives/edgar/data/2023106/000153949724001190/n4265_x13-io.htm
+FWP_2024-06-12_price_guidance.htm      https://www.sec.gov/Archives/edgar/data/2023106/000153949724001203/n4265_x16-priceguidance.htm
+FWP_2024-06-12_launch.htm              https://www.sec.gov/Archives/edgar/data/2023106/000153949724001204/n4265_x15-launch.htm
+FWP_2024-06-12_pricing_details.htm     https://www.sec.gov/Archives/edgar/data/2023106/000153949724001200/n4265_x14-newissue.htm
+pricing_at_issuance.csv: spread, coupon, yield and price from FWP_2024-06-12_pricing_details.htm (priced 2024-06-11);
+  fair values from the "Credit Risk Retention" section of the final prospectus ("based on actual sales prices and final tranche sizes").
+
+Added 2026-12-28
+  fund_holdings_2026q3.csv   Every holding of this trust's certificates (CUSIP prefix 06540G) reported by registered funds, from the SEC's
+                             Form N-PORT data set for the third quarter of 2026:
+                             https://www.sec.gov/files/dera/data/form-n-port-data-sets/2026q3_nport.zip
+                             55 holdings in 53 fund reports, for month-ends from May to July 2026. price = 100 x value_usd / balance.
+                             These are the funds' own valuations (all fair value level 2), not trades.
+
+
+Added 2026-12-29 (python run_cmbs_history.py bnk47 --download FOLDER --loan-files 2026-04 2026-05 2026-06 2026-07 2026-11)
+  loans_2026-04.xml ... loans_2026-11.xml   Exhibit 102 of the ABS-EE for each distribution month. loans_2026-11.xml is the same file as
+                                            ABS-EE_2026-12-01_latest_EX-102.xml. The May 2026 filing holds 13 loans and the July 2026 filing
+                                            carries nine notes that are not this trust's; both are kept as filed and passed over by the code.
+  history_classes.csv, history_funds.csv, history_loans.csv, history_shortfalls.csv, history_liquidated.csv
+                                            tables read from the Exhibit 99.1 of every 10-D since issue (29 statements, July 2024 to November 2026)
+
+Not kept in this repository: FWP_2024-06-10_io_guidance.htm, FWP_2024-06-12_launch.htm, FWP_2024-06-12_price_guidance.htm and
+FWP_2024-06-12_pricing_details.htm. They are the underwriters' pricing announcements, which carry investor call details; the addresses
+above still serve them, and pricing_at_issuance.csv holds the figures taken from them.

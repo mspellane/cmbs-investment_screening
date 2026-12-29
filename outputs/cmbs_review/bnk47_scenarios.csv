@@ -1,0 +1,8 @@
+scenario,defaulted_pct,extended_pct,pool_loss_pct,loans_defaulted,loans_extended
+No further defaults,0.468,0.0,0.0,1,0
+Today's income,2.775,3.251,0.491,2,3
+Income 15% lower,5.481,9.963,1.272,4,5
+Income 30% lower,16.185,28.693,4.225,10,8
+Historical average,17.289,0.0,4.297,52,0
+Worst vintage,33.015,0.0,15.918,52,0
+"Worst vintage, early",33.015,0.0,16.157,52,0

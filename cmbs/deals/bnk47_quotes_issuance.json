@@ -1,0 +1,51 @@
+{
+ "_note": "Issuance prices for BANK 2024-BNK47, percent of balance or notional, excluding accrued interest. Source: the fair value table in the Credit Risk Retention section of the final prospectus (424B2, 2024-06-13), stated to be based on actual sales prices and final tranche sizes. The six -RR classes were bought together by the third-party purchaser at one price (54.3630%), so their individual prices are an allocation, not separate market levels.",
+ "A-1": {
+  "price": 99.9994
+ },
+ "A-2": {
+  "price": 102.9989
+ },
+ "A-3": {
+  "price": 102.997
+ },
+ "A-SB": {
+  "price": 102.9956
+ },
+ "A-5": {
+  "price": 102.9959
+ },
+ "X-A": {
+  "price": 6.1398
+ },
+ "X-B": {
+  "price": 3.325
+ },
+ "A-S": {
+  "price": 102.9954
+ },
+ "B": {
+  "price": 102.995
+ },
+ "C": {
+  "price": 102.3153
+ },
+ "D-RR": {
+  "price": 54.363
+ },
+ "E-RR": {
+  "price": 54.363
+ },
+ "F-RR": {
+  "price": 54.363
+ },
+ "G-RR": {
+  "price": 54.363
+ },
+ "J-RR": {
+  "price": 54.363
+ },
+ "K-RR": {
+  "price": 54.363
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "corporate_spread_bp": {
+  "BBB": {
+   "value": 121,
+   "date": "2026-12-10",
+   "typical_maturity_years": 10,
+   "series": "ICE BofA BBB US Corporate Index option-adjusted spread (FRED BAMLC0A4CBBB)"
+  },
+  "BB": {
+   "value": 229,
+   "date": "2026-11-20",
+   "typical_maturity_years": 5,
+   "series": "ICE BofA BB US High Yield Index option-adjusted spread (FRED BAMLH0A1HYBB)"
+  },
+  "B": {
+   "value": 339,
+   "date": "2026-11-12",
+   "typical_maturity_years": 5,
+   "series": "ICE BofA Single-B US High Yield Index option-adjusted spread (FRED BAMLH0A2HYB)"
+  }
+ },
+ "corporate_loss_given_default_pct": 60,
+ "sofr_pct": {
+  "value": 4.22,
+  "date": "2026-12-24",
+  "source": "Federal Reserve Bank of New York reference rates"
+ },
+ "repo_haircut_pct": {
+  "investment grade": {
+   "median": 7.0,
+   "p10": 5.0,
+   "p90": 10.0
+  },
+  "below investment grade": {
+   "median": 10.0,
+   "p10": 3.0,
+   "p90": 15.0
+  },
+  "date": "2026-12-09",
+  "source": "Federal Reserve Bank of New York, Tri-Party/GCF Repo Statistics, private-label collateralised mortgage obligations"
+ },
+ "repo_spread_over_sofr_bp": {
+  "investment grade": 50,
+  "below investment grade": 100,
+  "assumed": true,
+  "note": "No public series gives the rate paid to finance commercial mortgage-backed securities. These are assumptions, to be replaced with a desk's own terms."
+ },
+ "margin_needed_bp": 10
+}

@@ -1,0 +1,9 @@
+SOURCE - fund valuations of conduit CMBS classes. Built 2026-12-28 by run_cmbs_market_panel.py --download.
+
+conduit_class_months.csv   One row per class per month-end, from the SEC's Form N-PORT quarterly data sets, 2019q4 to 2026q3
+                           (https://www.sec.gov/files/dera/data/form-n-port-data-sets/<year>q<n>_nport.zip). 569,110 fund holdings whose
+                           issuer name or title names a conduit shelf and series were kept; 492,794 could be given a deal and a class.
+                           price: median across funds of 100 x value / balance. coupon: as the funds report it. life: years to the deal's
+                           maturity, from its rated final distribution date less 33 years plus its term. spread_bp: over the Treasury curve
+                           at that life, for the subordinate classes and each deal's last senior class only.
+                           These are the funds' own valuations, mostly from pricing services, not trades.

@@ -1,0 +1,99 @@
+{
+ "deal": "BANK 2024-BNK47",
+ "as_of": "2026-12-28",
+ "settlement": "2026-12-30",
+ "latest_report": "2026-11",
+ "treasury_curve_date": "2026-12-24",
+ "pool_balance": 1079376402.13,
+ "loans": 52,
+ "loans_current": 51,
+ "record_years": 10,
+ "reference_class": "A-5",
+ "recommendations": {
+  "A-1": "Buy",
+  "A-2": "Buy",
+  "A-3": "Review only",
+  "A-SB": "Review only",
+  "A-5": "Neutral",
+  "X-A": "Neutral",
+  "X-B": "Neutral",
+  "A-S": "Buy",
+  "B": "Not recommended",
+  "C": "Not recommended",
+  "D-RR": "Review only",
+  "E-RR": "Review only",
+  "F-RR": "Review only",
+  "G-RR": "Review only",
+  "J-RR": "Review only",
+  "K-RR": "Review only"
+ },
+ "credit_views": {
+  "A-1": "Very strong",
+  "A-2": "Very strong",
+  "A-3": "Very strong",
+  "A-SB": "Very strong",
+  "A-5": "Very strong",
+  "X-A": "Interest only",
+  "X-B": "Interest only",
+  "A-S": "Strong",
+  "B": "Adequate",
+  "C": "Adequate",
+  "D-RR": "Adequate",
+  "E-RR": "Adequate",
+  "F-RR": "Adequate",
+  "G-RR": "Weak",
+  "J-RR": "Weak",
+  "K-RR": "Weak"
+ },
+ "own_steps_bp": {
+  "A-S": 40.50407717079284,
+  "B": 4.950802243591113,
+  "C": 121.34263198137197
+ },
+ "market_steps_bp": {
+  "A-S": 40.3,
+  "B": 45.7,
+  "C": 107.6
+ },
+ "checks": {
+  "life_gap_years": 0.0048028179972496865,
+  "life_values": 40,
+  "decrement_cells": 335,
+  "decrement_matched": 335,
+  "yield_gap_points": 0.0015268171366273897,
+  "yield_values": 350,
+  "statement_month": "2026-11",
+  "statement_interest_gap": 0.06999999983236194,
+  "statement_principal_gap": 0.0,
+  "months_since_cutoff": 29,
+  "loans_on_schedule": 52,
+  "loans_outstanding": 52,
+  "loan_balance_gap_largest": 0.6219983045011759,
+  "loan_balance_gap_pool": 0.816744327545166,
+  "history_months": 29,
+  "history_first": "2024-07",
+  "history_last": "2026-11",
+  "history_gap": {
+   "rate": 5.921565129352047e-07,
+   "interest": 0.0800000000745058,
+   "principal": 0.0,
+   "loss": 0.0,
+   "shortfall": 0.07999999984167516,
+   "end_balance": 9.313225746154785e-10
+  },
+  "history_loss_months": 0,
+  "history_losses": 0.0,
+  "carried_gap": {
+   "interest": 0.06999999983236194,
+   "principal": 0.0,
+   "loss": 0.0,
+   "shortfall": 1.420000001846347,
+   "end_balance": 9.313225746154785e-10
+  }
+ },
+ "class_b_at_usual_step": {
+  "spread_bp": 157.1046295629186,
+  "margin_over_hurdle_bp": -187.34844283537018
+ },
+ "statement_gap": 0.0800000000745058
+}

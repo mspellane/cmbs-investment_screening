@@ -1,0 +1,132 @@
+{
+ "deal": "BANK 2017-BNK9",
+ "as_of": "2026-12-28",
+ "settlement": "2026-12-30",
+ "latest_report": "2026-12",
+ "treasury_curve_date": "2026-12-24",
+ "pool_balance": 711655133.3900001,
+ "loans": 38,
+ "loans_current": 37,
+ "record_years": 3,
+ "reference_class": "A-4",
+ "recommendations": {
+  "A-SB": "Buy",
+  "A-4": "Buy",
+  "X-A": "Neutral",
+  "X-B": "Review only",
+  "A-S": "Buy",
+  "B": "Review only",
+  "C": "Review only",
+  "X-D": "Review only",
+  "X-E": "Review only",
+  "X-F": "Review only",
+  "X-G": "Review only",
+  "D": "Avoid",
+  "E": "Review only",
+  "F": "Review only",
+  "G": "Review only"
+ },
+ "credit_views": {
+  "A-SB": "Very strong",
+  "A-4": "Very strong",
+  "X-A": "Interest only",
+  "X-B": "Interest only",
+  "A-S": "Very strong",
+  "B": "Very strong",
+  "C": "Weak",
+  "X-D": "Interest only",
+  "X-E": "Interest only",
+  "X-F": "Interest only",
+  "X-G": "Interest only",
+  "D": "Weak",
+  "E": "Weak",
+  "F": "Weak",
+  "G": "Weak"
+ },
+ "own_steps_bp": {
+  "A-S": 100.63002970126968
+ },
+ "market_steps_bp": {
+  "A-S": 40.3,
+  "B": 45.7,
+  "C": 107.6
+ },
+ "checks": {
+  "life_gap_years": 0.004936274240296967,
+  "life_values": 40,
+  "decrement_cells": 350,
+  "decrement_matched": 350,
+  "yield_gap_points": 0.0005935420876765907,
+  "yield_values": 550,
+  "statement_month": "2026-12",
+  "statement_interest_gap": 0.0735000025597401,
+  "statement_principal_gap": 0.007500007748603821,
+  "months_since_cutoff": 108,
+  "loans_on_schedule": 37,
+  "loans_outstanding": 38,
+  "loan_balance_gap_largest": 0.6730345664545894,
+  "loan_balance_gap_pool": 1.370363473892212,
+  "history_months": 64,
+  "history_first": "2021-09",
+  "history_last": "2026-12",
+  "history_gap": {
+   "rate": 1.1046690507332535e-06,
+   "interest": 0.9580000006390037,
+   "principal": 0.007500007748603821,
+   "loss": 0.014999985694885252,
+   "shortfall": 0.9580000006826594,
+   "end_balance": 0.014999985694885254
+  },
+  "history_loss_months": 6,
+  "history_losses": 21551967.42,
+  "carried_gap": {
+   "interest": 0.0735000025597401,
+   "principal": 0.003999998909421265,
+   "loss": 0.0025001317262649536,
+   "shortfall": 5.411499976180494,
+   "end_balance": 0.0030000805854797363
+  }
+ },
+ "liquidations": {
+  "7": {
+   "proceeds": 49601882.14,
+   "loss_reported": 15143989.37,
+   "loss_after_adjustments": 15143989.37,
+   "loss_engine": 15742639.025943317,
+   "loss_rule": 22452649.016633585,
+   "withheld_reported": 1215562.14,
+   "withheld_engine": 1498640.3006146732,
+   "costs_reported": 4745871.51,
+   "costs_engine": 5344521.165943317,
+   "name": "Park Square"
+  },
+  "25": {
+   "proceeds": 5971749.16,
+   "loss_reported": 6921080.1,
+   "loss_after_adjustments": 6641578.81,
+   "loss_engine": 5773551.2122818865,
+   "loss_rule": 4845469.441759841,
+   "withheld_reported": 117801.62,
+   "withheld_engine": 807007.9271646589,
+   "costs_reported": 2733205.28,
+   "costs_engine": 1601851.2705570515,
+   "name": "Orland Square"
+  }
+ },
+ "written_off": 21551967.42,
+ "appraisal_reduction_gap": 0.001954302931370222,
+ "appraisal_reduction_months": 94,
+ "office": {
+  "name": "Duane Morris Plaza",
+  "balance": 105300000.0,
+  "appraisal": 70900000.0,
+  "share_pct": 14.796492719500087,
+  "floor": {
+   "C": 14422192.3828125,
+   "D": 66840820.3125,
+   "E": 90466479.4921875,
+   "F": 107485180.6640625
+  }
+ },
+ "class_d_mark": 64.0444
+}

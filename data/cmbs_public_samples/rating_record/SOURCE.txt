@@ -1,0 +1,9 @@
+SOURCE - the record of rated classes and companies. Built 2026-12-28 by run_cmbs_rating_record.py.
+
+sp_default_record.csv   S&P Global Ratings (SEC CIK 1650548), Form NRSRO annual certifications filed each March from 2016 to 2026,
+                        Exhibit 1 ("performance measurement statistics"). For each rating: the number of ratings outstanding at the start
+                        of a one-, three- and ten-year window, and the share that had defaulted or been paid off by its end. Two sectors are
+                        kept: commercial mortgage-backed securities, and corporate issuers. Each row carries the filing date and the SEC
+                        accession number it was read from. Filing index: https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1650548&type=NRSRO-CE
+                        The PDFs are read with pdftotext; columns are found by position. The 2026 filing's figures for ratings outstanding at
+                        the end of 2015 are checked in tests/test_cmbs_record_market.py.

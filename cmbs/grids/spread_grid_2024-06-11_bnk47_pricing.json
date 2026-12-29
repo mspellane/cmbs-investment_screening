@@ -1,0 +1,14 @@
+{
+ "as_of": "2024-06-11",
+ "source": "BANK 2024-BNK47 pricing details, free writing prospectus filed 2024-06-12 (SEC accession 0001539497-24-001200). Spreads are J-spreads, over the interpolated Treasury curve: the benchmark each implies matches the Treasury yield of the day at its tenor. The benchmark points are each class's published yield less its published spread.",
+ "benchmark": {"type": "points", "curve": {"2.75": 0.046492, "4.94": 0.044184, "6.89": 0.044020, "7.34": 0.044009, "9.66": 0.043985, "9.97": 0.043981}},
+ "buckets": {
+  "AAA senior": {"2.75": 85, "4.94": 135, "6.89": 135, "9.66": 95},
+  "AAA A-SB": {"7.34": 85},
+  "AAA junior": {"9.97": 135},
+  "AA-": {"9.97": 160},
+  "A": {"9.97": 200},
+  "IO": {"9.5": 150}
+ },
+ "adjustments_bp": {}
+}

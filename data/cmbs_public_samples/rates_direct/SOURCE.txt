@@ -1,0 +1,22 @@
+SOURCE - market rates, retrieved 2026-12-19 with User-Agent research-script/1.0
+ust_par_yield_curve_2026.csv   https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv
+nyfed_sofr_2018-04-01_2026-12-18.json   https://markets.newyorkfed.org/api/rates/secured/sofr/search.json?startDate=2018-04-01&endDate=2026-12-18
+nyfed_sofr_averages_index_2020-03-02_2026-12-18.json   https://markets.newyorkfed.org/api/rates/secured/sofrai/search.json?startDate=2020-03-02&endDate=2026-12-18
+fred_<ID>.csv   https://fred.stlouisfed.org/graph/fredgraph.csv?id=<ID>   (17 series; full history)
+   fetched with: curl --compressed -H "Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8" -H "Accept-Language: en-US,en;q=0.9"
+   the host intermittently returned HTTP 403 "Access Denied", an HTTP/2 INTERNAL_ERROR or an empty reply; each series needed 1-6 attempts.
+
+Updated 2026-12-28
+ust_par_yield_curve_2026.csv   downloaded again from the same Treasury address; now runs to 2026-12-24.
+treasury_hqm_par_yields.csv    The Treasury High Quality Market corporate bond yield curve: monthly average par yields of corporate
+                               bonds rated A or better at 2, 5, 10 and 30 years, from January 2019.
+                               https://home.treasury.gov/system/files/226/hqm_qh_pars.xls
+treasury_monthly_average_yields.csv   Monthly averages of the Treasury's daily par yield curve at 2, 5 and 10 years, so that the two are
+                               compared on the same basis.
+treasury_month_end_2019_2026.csv   Month-end values of the Treasury's daily par yield curve at 1, 2, 3, 5, 7 and 10 years, 2019 to
+                               December 2026, for the market panel.
+benchmarks.json                Point readings, each with its date: the ICE BofA option-adjusted spreads of the BBB corporate index and the BB
+                               and single-B high-yield indices (as shown on fred.stlouisfed.org); SOFR (Federal Reserve Bank of New York);
+                               the median, 10th and 90th percentile haircuts on private-label collateralised mortgage obligations in
+                               tri-party repo (Federal Reserve Bank of New York, Tri-Party/GCF Repo Statistics, 9 December 2026). The spread
+                               over SOFR at which CMBS are financed is an ASSUMPTION (50 and 100 basis points): no public series gives it.

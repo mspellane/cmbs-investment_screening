@@ -1,0 +1,5 @@
+SOURCE - built 2026-12-19 from https://www.sec.gov/Archives/edgar/full-index/2026/QTR3/form.idx and .../QTR4/form.idx
+Every CIK with an ABS-EE or ABS-EE/A filing in 2026 Q3-Q4 (733 CIKs); for each, the EX-102 of its latest such filing was opened (first 2 KB) and the default XML namespace read.
+cmbs_trust_list.csv                              395 CIKs whose EX-102 namespace is .../absee/cmbs/assetdata (385 trusts + 10 depositors)
+abs_ee_filers_2026Q3Q4_all_asset_classes.csv     all 733 CIKs with the asset class read from the namespace (blank = namespace not read)
+Columns shelf / deal_type_guess_from_name / entity_role are name-based heuristics, not EDGAR fields.

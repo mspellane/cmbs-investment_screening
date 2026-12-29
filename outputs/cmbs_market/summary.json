@@ -1,0 +1,99 @@
+{
+ "class_months": 96084,
+ "classes": 3071,
+ "deals": 602,
+ "first": "2019-09",
+ "last": "2026-07",
+ "gaps": [
+  {
+   "step": "AA over junior AAA",
+   "median": 67.0,
+   "low": 35.0,
+   "high": 125.0,
+   "pairs": 3513,
+   "deals": 225
+  },
+  {
+   "step": "Junior AAA over the last senior class",
+   "median": 47.0,
+   "low": 33.0,
+   "high": 74.0,
+   "pairs": 8623,
+   "deals": 372
+  },
+  {
+   "step": "Single-A over AA",
+   "median": 123.0,
+   "low": 64.0,
+   "high": 216.0,
+   "pairs": 4493,
+   "deals": 260
+  },
+  {
+   "step": "Single-A over junior AAA",
+   "median": 177.0,
+   "low": 94.0,
+   "high": 317.0,
+   "pairs": 4098,
+   "deals": 248
+  }
+ ],
+ "gaps_near_par": {
+  "AA over junior AAA": 44.0,
+  "Junior AAA over the last senior class": 40.0,
+  "Single-A over AA": 67.0,
+  "Single-A over junior AAA": 90.0
+ },
+ "gaps_2025_on": {
+  "AA over junior AAA": 54.0,
+  "Junior AAA over the last senior class": 44.0,
+  "Single-A over AA": 96.0,
+  "Single-A over junior AAA": 113.0
+ },
+ "paid_against_cost": [
+  {
+   "step": "Junior AAA over the last senior class",
+   "paid_bp": 47.0,
+   "defaults_upper_pct": 1.1,
+   "defaults_lower_pct": 1.1,
+   "extra_defaults_pct": 0.0,
+   "loss_on_default_that_uses_up_the_pay_pct": NaN
+  },
+  {
+   "step": "AA over junior AAA",
+   "paid_bp": 67.0,
+   "defaults_upper_pct": 8.4,
+   "defaults_lower_pct": 1.1,
+   "extra_defaults_pct": 7.3,
+   "loss_on_default_that_uses_up_the_pay_pct": 91.4
+  },
+  {
+   "step": "Single-A over junior AAA",
+   "paid_bp": 177.0,
+   "defaults_upper_pct": 11.3,
+   "defaults_lower_pct": 1.1,
+   "extra_defaults_pct": 10.2,
+   "loss_on_default_that_uses_up_the_pay_pct": 173.0
+  },
+  {
+   "step": "Single-A over AA",
+   "paid_bp": 123.0,
+   "defaults_upper_pct": 11.3,
+   "defaults_lower_pct": 8.4,
+   "extra_defaults_pct": 2.9,
+   "loss_on_default_that_uses_up_the_pay_pct": 423.7
+  }
+ ],
+ "corporate_expected_loss_bp": {
+  "A": 1.2860986872141889,
+  "BBB": 6.766852574542165,
+  "BB": 44.182472230087534,
+  "B": 122.68244732937652
+ },
+ "corporate_spread_7y_bp": {
+  "A": 73.098,
+  "BBB": 103.66687763713078,
+  "BB": 257.72812933025415,
+  "B": 381.5276674364897
+ }
+}

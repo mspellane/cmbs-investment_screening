@@ -1,0 +1,396 @@
+cik,entity_name,entity_role,vintage,shelf,deal_type_guess_from_name,n_abs_ee_filings_2026Q3Q4,last_abs_ee_filing_date,last_abs_ee_accession,ex102_file,ex102_namespace
+2158812,AXDB 2026-MULT1 Mortgage Trust,trust,2026,AXDB,multifamily_or_other_pool,2,2026-10-21,0001539497-26-002722,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2138709,BANK 2026-BNK52,trust,2026,BANK,conduit,4,2026-12-02,0001888524-26-022157,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2167004,BANK 2026-BNK53,trust,2026,BANK,conduit,1,2026-12-08,0001539497-26-003249,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2104049,BANK5 2026-5YR20,trust,2026,BANK5,conduit_5yr,5,2026-11-30,0001888524-26-021441,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2116726,BANK5 2026-5YR21,trust,2026,BANK5,conduit_5yr,5,2026-11-27,0001888524-26-021160,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2134743,BANK5 2026-5YR22,trust,2026,BANK5,conduit_5yr,5,2026-12-01,0001888524-26-021989,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2140978,BANK5 2026-5YR23,trust,2026,BANK5,conduit_5yr,4,2026-12-02,0001888524-26-022184,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2148771,BANK5 2026-5YR24,trust,2026,BANK5,conduit_5yr,4,2026-12-02,0001888524-26-022215,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2159643,BANK5 2026-5YR25,trust,2026,BANK5,conduit_5yr,1,2026-11-17,0001539497-26-003025,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2104401,BBCMS Mortgage Trust 2026-5C40,trust,2026,BBCMS,conduit_5yr,5,2026-12-01,0001888524-26-021589,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2130435,BBCMS Mortgage Trust 2026-5C41,trust,2026,BBCMS,conduit_5yr,5,2026-12-01,0001888524-26-021631,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2135998,BBCMS Mortgage Trust 2026-5C42,trust,2026,BBCMS,conduit_5yr,5,2026-12-01,0001888524-26-021579,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2153909,BBCMS Mortgage Trust 2026-5C43,trust,2026,BBCMS,conduit_5yr,2,2026-12-01,0001888524-26-021629,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2168148,BBCMS Mortgage Trust 2026-5C44,trust,2026,BBCMS,conduit_5yr,1,2026-12-08,0001539497-26-003264,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2152423,BBCMS Mortgage Trust 2026-M1,trust,2026,BBCMS,multifamily_or_other_pool,3,2026-12-01,0001888524-26-021603,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2063015,BMO 2026-5C14 Mortgage Trust,trust,2026,BMO,conduit_5yr,6,2026-12-03,0001888524-26-022331,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2128774,BMO 2026-5C15 Mortgage Trust,trust,2026,BMO,conduit_5yr,5,2026-12-03,0001888524-26-022361,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2136643,BMO 2026-5C16 Mortgage Trust,trust,2026,BMO,conduit_5yr,4,2026-12-03,0001888524-26-022389,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2155223,BMO 2026-5C17 Mortgage Trust,trust,2026,BMO,conduit_5yr,1,2026-12-07,0001539497-26-003199,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2061932,BMO 2026-C14 Mortgage Trust,trust,2026,BMO,conduit,6,2026-12-01,0001628297-26-001076,ex102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2063009,BMO 2026-C15 Mortgage Trust,trust,2026,BMO,conduit,6,2026-12-11,0001628297-26-001102,ex102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2110410,Benchmark 2026-B42 Mortgage Trust,trust,2026,Benchmark,conduit,5,2026-12-01,0001888524-26-021983,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2121298,Benchmark 2026-B43 Mortgage Trust,trust,2026,Benchmark,conduit,6,2026-12-01,0001628297-26-001078,ex102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2160315,Benchmark 2026-B44 Mortgage Trust,trust,2026,Benchmark,conduit,1,2026-11-03,0001539497-26-002841,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2106400,Benchmark 2026-V20 Mortgage Trust,trust,2026,Benchmark,conduit_5yr,5,2026-12-01,0001888524-26-021956,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2109998,Benchmark 2026-V21 Mortgage Trust,trust,2026,Benchmark,conduit_5yr,5,2026-11-30,0001888524-26-021263,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2126766,Benchmark 2026-V22 Mortgage Trust,trust,2026,Benchmark,conduit_5yr,6,2026-12-01,0001628297-26-001080,ex102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2148615,Benchmark 2026-V23 Mortgage Trust,trust,2026,Benchmark,conduit_5yr,4,2026-12-01,0001888524-26-021918,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2153060,Benchmark 2026-V24 Mortgage Trust,trust,2026,Benchmark,conduit_5yr,1,2026-10-26,0001539497-26-002757,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2155221,Benchmark 2026-V25 Mortgage Trust,trust,2026,Benchmark,conduit_5yr,2,2026-11-25,0001539497-26-003108,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2143199,Citigroup Commercial Mortgage Trust 2026-MFAM1,trust,2026,Citigroup,multifamily_or_other_pool,5,2026-12-01,0001628297-26-001082,ex102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2161829,Citigroup Commercial Mortgage Trust 2026-MFAM2,trust,2026,Citigroup,multifamily_or_other_pool,1,2026-12-07,0001539497-26-003205,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2145996,D2-Natixis Multifamily Mortgage Trust 2026-M1,trust,2026,D2-Natixis Multifamily,multifamily_or_other_pool,4,2026-11-25,0001888524-26-020984,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2134864,JPMF1 Multifamily Mortgage Trust 2026-FX1,trust,2026,JPMF1 Multifamily,multifamily_or_other_pool,5,2026-11-27,0001888524-26-021131,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2145539,Morgan Stanley Bank of America Merrill Lynch Trust 2026-C36,trust,2026,Morgan Stanley Bank of America Merrill Lynch,conduit,4,2026-11-30,0001888524-26-021425,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2168252,Morgan Stanley Capital I Trust 2026-MLTI1,trust,2026,Morgan Stanley Capital I,multifamily_or_other_pool,1,2026-12-08,0001539497-26-003238,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2136440,Wells Fargo Commercial Mortgage Trust 2026-5C10,trust,2026,Wells Fargo,conduit_5yr,5,2026-12-01,0001888524-26-022009,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2107796,Wells Fargo Commercial Mortgage Trust 2026-5C8,trust,2026,Wells Fargo,conduit_5yr,5,2026-12-01,0001888524-26-021719,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2133003,Wells Fargo Commercial Mortgage Trust 2026-5C9,trust,2026,Wells Fargo,conduit_5yr,5,2026-12-01,0001888524-26-021785,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2109197,Wells Fargo Commercial Mortgage Trust 2026-C66,trust,2026,Wells Fargo,conduit,5,2026-12-01,0001888524-26-021753,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2167696,nmr 2026-nv1 commercial mortgage trust,trust,2026,nmr,multifamily_or_other_pool,1,2026-12-04,0001539497-26-003176,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2058145,BANK 2025-BNK49,trust,2025,BANK,conduit,5,2026-11-30,0001888524-26-021335,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2062966,BANK 2025-BNK50,trust,2025,BANK,conduit,5,2026-11-27,0001888524-26-021071,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2098047,BANK 2025-BNK51,trust,2025,BANK,conduit,5,2026-12-01,0001888524-26-021701,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2047638,BANK5 2025-5YR13,trust,2025,BANK5,conduit_5yr,5,2026-11-27,0001888524-26-021083,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2059498,BANK5 2025-5YR14,trust,2025,BANK5,conduit_5yr,5,2026-12-01,0001888524-26-021914,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2071746,BANK5 2025-5YR15,trust,2025,BANK5,conduit_5yr,5,2026-12-02,0001888524-26-022152,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2078775,BANK5 2025-5YR16,trust,2025,BANK5,conduit_5yr,5,2026-11-30,0001888524-26-021465,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2084969,BANK5 2025-5YR17,trust,2025,BANK5,conduit_5yr,5,2026-11-27,0001888524-26-021115,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2096187,BANK5 2025-5YR18,trust,2025,BANK5,conduit_5yr,5,2026-12-01,0001888524-26-021637,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2098810,BANK5 2025-5YR19,trust,2025,BANK5,conduit_5yr,5,2026-12-02,0001888524-26-022140,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2055003,BBCMS Mortgage Trust 2025-5C33,trust,2025,BBCMS,conduit_5yr,5,2026-12-01,0001888524-26-022069,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2061325,BBCMS Mortgage Trust 2025-5C34,trust,2025,BBCMS,conduit_5yr,5,2026-12-01,0001888524-26-021515,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2076111,BBCMS Mortgage Trust 2025-5C36,trust,2025,BBCMS,conduit_5yr,5,2026-12-01,0001888524-26-021563,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2077702,BBCMS Mortgage Trust 2025-5C37,trust,2025,BBCMS,conduit_5yr,5,2026-12-01,0001888524-26-021592,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2091664,BBCMS Mortgage Trust 2025-5C38,trust,2025,BBCMS,conduit_5yr,5,2026-12-01,0001888524-26-021613,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2049300,BBCMS Mortgage Trust 2025-C32,trust,2025,BBCMS,conduit,5,2026-12-01,0001888524-26-022045,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2074653,BBCMS Mortgage Trust 2025-C35,trust,2025,BBCMS,conduit,5,2026-12-01,0001888524-26-021545,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2097938,BBCMS Mortgage Trust 2025-C39,trust,2025,BBCMS,conduit,5,2026-12-01,0001888524-26-021567,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2057363,BMO 2025-5C10 Mortgage Trust,trust,2025,BMO,conduit_5yr,6,2026-12-01,0001628297-26-001068,ex102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2061936,BMO 2025-5C11 Mortgage Trust,trust,2025,BMO,conduit_5yr,6,2026-12-03,0001888524-26-022317,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2061934,BMO 2025-5C12 Mortgage Trust,trust,2025,BMO,conduit_5yr,6,2026-12-03,0001888524-26-022343,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2061933,BMO 2025-5C13 Mortgage Trust,trust,2025,BMO,conduit_5yr,6,2026-12-03,0001888524-26-022379,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2048804,BMO 2025-5C9 Mortgage Trust,trust,2025,BMO,conduit_5yr,6,2026-12-03,0001888524-26-022397,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2051421,BMO 2025-C11 Mortgage Trust,trust,2025,BMO,conduit,6,2026-12-03,0001888524-26-022377,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2061839,BMO 2025-C12 Mortgage Trust,trust,2025,BMO,conduit,7,2026-12-01,0001628297-26-001070,ex102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2061838,BMO 2025-C13 Mortgage Trust,trust,2025,BMO,conduit,6,2026-12-01,0001628297-26-001074,ex102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2080258,Benchmark 2025-B41 Mortgage Trust,trust,2025,Benchmark,conduit,5,2026-11-30,0001888524-26-021199,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2049534,Benchmark 2025-V13 Mortgage Trust,trust,2025,Benchmark,conduit_5yr,6,2026-12-01,0001628297-26-001066,ex102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2056663,Benchmark 2025-V14 Mortgage Trust,trust,2025,Benchmark,conduit_5yr,5,2026-12-01,0001888524-26-022053,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2060542,Benchmark 2025-V15 Mortgage Trust,trust,2025,Benchmark,conduit_5yr,5,2026-11-30,0001888524-26-021191,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2060845,Benchmark 2025-V16 Mortgage Trust,trust,2025,Benchmark,conduit_5yr,6,2026-12-01,0001628297-26-001072,ex102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2063065,Benchmark 2025-V17 Mortgage Trust,trust,2025,Benchmark,conduit_5yr,5,2026-12-01,0001888524-26-022065,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2089470,Benchmark 2025-V18 Mortgage Trust,trust,2025,Benchmark,conduit_5yr,5,2026-11-30,0001888524-26-021257,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2093117,Benchmark 2025-V19 Mortgage Trust,trust,2025,Benchmark,conduit_5yr,6,2026-12-01,0001628297-26-001084,ex102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2056713,Morgan Stanley Bank of America Merrill Lynch Trust 2025-5C1,trust,2025,Morgan Stanley Bank of America Merrill Lynch,conduit_5yr,5,2026-12-02,0001888524-26-022130,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2091562,Morgan Stanley Bank of America Merrill Lynch Trust 2025-5C2,trust,2025,Morgan Stanley Bank of America Merrill Lynch,conduit_5yr,5,2026-12-02,0001888524-26-022229,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2067195,Morgan Stanley Bank of America Merrill Lynch Trust 2025-C35,trust,2025,Morgan Stanley Bank of America Merrill Lynch,conduit,5,2026-11-30,0001888524-26-021349,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2047317,Wells Fargo Commercial Mortgage Trust 2025-5C3,trust,2025,Wells Fargo,conduit_5yr,5,2026-12-01,0001888524-26-021825,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2063020,Wells Fargo Commercial Mortgage Trust 2025-5C4,trust,2025,Wells Fargo,conduit_5yr,5,2026-12-01,0001888524-26-021601,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2063021,Wells Fargo Commercial Mortgage Trust 2025-5C5,trust,2025,Wells Fargo,conduit_5yr,5,2026-12-01,0001888524-26-021615,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2077898,Wells Fargo Commercial Mortgage Trust 2025-5C6,trust,2025,Wells Fargo,conduit_5yr,5,2026-12-01,0001888524-26-021866,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2093119,Wells Fargo Commercial Mortgage Trust 2025-5C7,trust,2025,Wells Fargo,conduit_5yr,5,2026-12-01,0001888524-26-021685,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2053102,Wells Fargo Commercial Mortgage Trust 2025-C64,trust,2025,Wells Fargo,conduit,5,2026-12-01,0001888524-26-021868,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2086308,Wells Fargo Commercial Mortgage Trust 2025-C65,trust,2025,Wells Fargo,conduit,6,2026-12-01,0001888524-26-022083,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2023106,BANK 2024-BNK47,trust,2024,BANK,conduit,5,2026-12-01,0001888524-26-021838,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2036193,BANK 2024-BNK48,trust,2024,BANK,conduit,5,2026-12-02,0001888524-26-022290,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2037111,BANK5 2024-5YR10,trust,2024,BANK5,conduit_5yr,5,2026-12-01,0001888524-26-021743,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2041680,BANK5 2024-5YR11,trust,2024,BANK5,conduit_5yr,5,2026-12-02,0001888524-26-022107,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2044491,BANK5 2024-5YR12,trust,2024,BANK5,conduit_5yr,5,2026-11-30,0001888524-26-021483,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2006016,BANK5 2024-5YR5,trust,2024,BANK5,conduit_5yr,5,2026-12-02,0001888524-26-022264,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2022503,BANK5 2024-5YR7,trust,2024,BANK5,conduit_5yr,5,2026-12-02,0001888524-26-022278,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2012481,BANK5 2024-5YR8,trust,2024,BANK5,conduit_5yr,5,2026-11-30,0001888524-26-021339,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2032772,BANK5 2024-5YR9,trust,2024,BANK5,conduit_5yr,5,2026-11-27,0001888524-26-021051,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2017898,BANK5 Trust 2024-5YR6,trust,2024,BANK5,conduit_5yr,5,2026-11-27,0001888524-26-021073,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2013825,BBCMS Mortgage Trust 2024-5C25,trust,2024,BBCMS,conduit_5yr,5,2026-12-01,0001888524-26-021737,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2022685,BBCMS Mortgage Trust 2024-5C27,trust,2024,BBCMS,conduit_5yr,5,2026-12-01,0001888524-26-021605,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2034721,BBCMS Mortgage Trust 2024-5C29,trust,2024,BBCMS,conduit_5yr,5,2026-12-01,0001888524-26-021645,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2044180,BBCMS Mortgage Trust 2024-5C31,trust,2024,BBCMS,conduit_5yr,5,2026-12-01,0001888524-26-022029,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2006370,BBCMS Mortgage Trust 2024-C24,trust,2024,BBCMS,conduit,5,2026-12-01,0001888524-26-021761,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2020017,BBCMS Mortgage Trust 2024-C26,trust,2024,BBCMS,conduit,5,2026-12-01,0001888524-26-021585,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2030072,BBCMS Mortgage Trust 2024-C28,trust,2024,BBCMS,conduit,5,2026-12-01,0001888524-26-021627,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2039612,BBCMS Mortgage Trust 2024-C30,trust,2024,BBCMS,conduit,5,2026-12-01,0001888524-26-022013,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2006440,BMO 2024-5C3 Mortgage Trust,trust,2024,BMO,conduit_5yr,6,2026-12-03,0001888524-26-022363,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2016125,BMO 2024-5C4 Mortgage Trust,trust,2024,BMO,conduit_5yr,6,2026-12-03,0001888524-26-022381,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2027304,BMO 2024-5C5 Mortgage Trust,trust,2024,BMO,conduit_5yr,6,2026-12-03,0001888524-26-022319,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2034419,BMO 2024-5C6 Mortgage Trust,trust,2024,BMO,conduit_5yr,6,2026-12-03,0001888524-26-022348,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2038433,BMO 2024-5C7 Mortgage Trust,trust,2024,BMO,conduit_5yr,6,2026-12-03,0001888524-26-022399,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2044614,BMO 2024-5C8 Mortgage Trust,trust,2024,BMO,conduit_5yr,6,2026-12-03,0001888524-26-022337,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2038432,BMO 2024-C10 Mortgage Trust,trust,2024,BMO,conduit,27,2026-12-01,0001628297-26-001064,ex102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2012263,BMO 2024-C8 Mortgage Trust,trust,2024,BMO,conduit,7,2026-12-01,0001628297-26-001060,ex102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2024812,BMO 2024-C9 Mortgage Trust,trust,2024,BMO,conduit,6,2026-12-03,0001888524-26-022393,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2034418,Benchmark 2024-V10 Mortgage Trust,trust,2024,Benchmark,conduit_5yr,6,2026-12-01,0001628297-26-001062,ex102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2039535,Benchmark 2024-V11 Mortgage Trust,trust,2024,Benchmark,conduit_5yr,5,2026-12-01,0001888524-26-022037,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2044630,Benchmark 2024-V12 Mortgage Trust,trust,2024,Benchmark,conduit_5yr,5,2026-11-30,0001888524-26-021203,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2004982,Benchmark 2024-V5 Mortgage Trust,trust,2024,Benchmark,conduit_5yr,5,2026-11-24,0001888524-26-020928,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2012265,Benchmark 2024-V6 Mortgage Trust,trust,2024,Benchmark,conduit_5yr,5,2026-11-30,0001888524-26-021236,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2016841,Benchmark 2024-V7 Mortgage Trust,trust,2024,Benchmark,conduit_5yr,5,2026-11-25,0001888524-26-021035,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2024274,Benchmark 2024-V8 Mortgage Trust,trust,2024,Benchmark,conduit_5yr,5,2026-12-01,0001888524-26-021886,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2030476,Benchmark 2024-V9 Mortgage Trust,trust,2024,Benchmark,conduit_5yr,5,2026-11-30,0001888524-26-021195,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2028411,Wells Fargo Commercial Mortgage Trust 2024-5C1,trust,2024,Wells Fargo,conduit_5yr,5,2026-12-01,0001888524-26-021881,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2039768,Wells Fargo Commercial Mortgage Trust 2024-5C2,trust,2024,Wells Fargo,conduit_5yr,5,2026-12-01,0001888524-26-021773,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2029929,Wells Fargo Commercial Mortgage Trust 2024-C63,trust,2024,Wells Fargo,conduit,5,2026-12-01,0001888524-26-021695,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1958501,BANK 2023-BNK45,trust,2023,BANK,conduit,5,2026-11-30,0001888524-26-021373,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1984262,BANK 2023-BNK46,trust,2023,BANK,conduit,5,2026-12-01,0001888524-26-021691,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1967945,BANK5 2023-5YR1,trust,2023,BANK5,conduit_5yr,5,2026-12-01,0001888524-26-021661,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1979748,BANK5 2023-5YR2,trust,2023,BANK5,conduit_5yr,5,2026-12-02,0001888524-26-022221,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1991524,BANK5 2023-5YR3,trust,2023,BANK5,conduit_5yr,5,2026-11-30,0001888524-26-021481,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1996001,BANK5 2023-5YR4,trust,2023,BANK5,conduit_5yr,5,2026-12-01,0001888524-26-021739,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1981769,BBCMS 2023-C20,trust,2023,BBCMS,conduit,5,2026-12-01,0001888524-26-021521,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1998392,BBCMS Mortgage Trust 2023-5C23,trust,2023,BBCMS,conduit_5yr,5,2026-12-01,0001888524-26-021711,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1966434,BBCMS Mortgage Trust 2023-C19,trust,2023,BBCMS,conduit,5,2026-12-01,0001888524-26-021503,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1985684,BBCMS Mortgage Trust 2023-C21,trust,2023,BBCMS,conduit,5,2026-12-01,0001888524-26-021535,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1994342,BBCMS Mortgage Trust 2023-C22,trust,2023,BBCMS,conduit,5,2026-12-01,0001888524-26-021675,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1984246,BMO 2023-5C1 Mortgage Trust,trust,2023,BMO,conduit_5yr,6,2026-12-03,0001888524-26-022388,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1994754,BMO 2023-5C2 Mortgage Trust,trust,2023,BMO,conduit_5yr,6,2026-12-03,0001888524-26-022353,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1957662,BMO 2023-C4 Mortgage Trust,trust,2023,BMO,conduit,6,2026-12-03,0001888524-26-022323,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1972920,BMO 2023-C5 Mortgage Trust,trust,2023,BMO,conduit,6,2026-12-03,0001888524-26-022357,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1987419,BMO 2023-C6 Mortgage Trust,trust,2023,BMO,conduit,6,2026-12-03,0001888524-26-022311,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1995500,BMO 2023-C7 Mortgage Trust,trust,2023,BMO,conduit,6,2026-12-03,0001888524-26-022335,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1966002,Benchmark 2023-B38 Mortgage Trust,trust,2023,Benchmark,conduit,5,2026-12-01,0001888524-26-021910,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1979859,Benchmark 2023-B39 Mortgage Trust,trust,2023,Benchmark,conduit,5,2026-11-25,0001888524-26-021024,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1991192,Benchmark 2023-B40 Mortgage Trust,trust,2023,Benchmark,conduit,5,2026-11-27,0001888524-26-021171,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1970781,Benchmark 2023-V2 Mortgage Trust,trust,2023,Benchmark,conduit_5yr,5,2026-11-25,0001888524-26-021026,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1982178,Benchmark 2023-V3 Mortgage Trust,trust,2023,Benchmark,conduit_5yr,5,2026-11-30,0001888524-26-021229,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1992084,Benchmark 2023-V4 Mortgage Trust,trust,2023,Benchmark,conduit_5yr,5,2026-11-25,0001888524-26-021033,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1961629,FIVE 2023-V1 Mortgage Trust,trust,2023,FIVE,conduit_5yr,5,2026-11-24,0001888524-26-020938,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1974587,MSWF Commercial Mortgage Trust 2023-1,trust,2023,MSWF,conduit,5,2026-12-02,0001888524-26-022254,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2002215,MSWF Commercial Mortgage Trust 2023-2,trust,2023,MSWF,conduit,5,2026-12-01,0001888524-26-021781,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1948175,3650R 2022-PF2 Commercial Mortgage Trust,trust,2022,3650R,conduit,5,2026-12-01,0001888524-26-022075,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1902565,BANK 2022-BNK39,trust,2022,BANK,conduit,5,2026-11-30,0001888524-26-021443,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1907569,BANK 2022-BNK40,trust,2022,BANK,conduit,5,2026-12-02,0001888524-26-022274,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1920442,BANK 2022-BNK41,trust,2022,BANK,conduit,5,2026-12-02,0001888524-26-022204,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1926900,BANK 2022-BNK42,trust,2022,BANK,conduit,5,2026-11-30,0001888524-26-021423,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1937096,BANK 2022-BNK43,trust,2022,BANK,conduit,5,2026-12-01,0001888524-26-021940,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1950141,BANK 2022-BNK44,trust,2022,BANK,conduit,5,2026-12-02,0001888524-26-022240,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1901814,BBCMS Mortgage Trust 2022-C14,trust,2022,BBCMS,conduit,5,2026-12-01,0001888524-26-021529,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1913593,BBCMS Mortgage Trust 2022-C15,trust,2022,BBCMS,conduit,5,2026-12-01,0001888524-26-021549,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1924780,BBCMS Mortgage Trust 2022-C16,trust,2022,BBCMS,conduit,5,2026-12-01,0001888524-26-021569,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1937985,BBCMS Mortgage Trust 2022-C17,trust,2022,BBCMS,conduit,6,2026-12-01,0001888524-26-021617,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1950140,BBCMS Mortgage Trust 2022-C18,trust,2022,BBCMS,conduit,5,2026-12-01,0001888524-26-021499,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1921064,BENCHMARK 2022-B35 MORTGAGE TRUST,trust,2022,BENCHMARK,conduit,5,2026-11-25,0001888524-26-021014,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1903688,BMO 2022-C1 Mortgage Trust,trust,2022,BMO,conduit,6,2026-12-03,0001888524-26-022321,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1932997,BMO 2022-C2 Mortgage Trust,trust,2022,BMO,conduit,6,2026-12-03,0001888524-26-022351,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1942599,BMO 2022-C3 Mortgage Trust,trust,2022,BMO,conduit,6,2026-12-03,0001888524-26-022375,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1900454,Benchmark 2022-B32 Mortgage Trust,trust,2022,Benchmark,conduit,5,2026-11-27,0001888524-26-021119,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1907059,Benchmark 2022-B33 Mortgage Trust,trust,2022,Benchmark,conduit,5,2026-11-30,0001888524-26-021213,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1912509,Benchmark 2022-B34 Mortgage Trust,trust,2022,Benchmark,conduit,5,2026-12-01,0001888524-26-021999,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1927678,Benchmark 2022-B36 Mortgage Trust,trust,2022,Benchmark,conduit,5,2026-11-27,0001888524-26-021049,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1946375,Benchmark 2022-B37 Mortgage Trust,trust,2022,Benchmark,conduit,5,2026-11-30,0001888524-26-021231,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1924870,Citigroup Commercial Mortgage Trust 2022-GC48,trust,2022,Citigroup,conduit,5,2026-11-25,0001888524-26-021018,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1912724,Morgan Stanley Capital I Trust 2022-L8,trust,2022,Morgan Stanley Capital I,conduit,5,2026-12-02,0001888524-26-022182,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1916018,Wells Fargo Commercial Mortgage Trust 2022-C62,trust,2022,Wells Fargo,conduit,5,2026-12-01,0001888524-26-021898,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1890702,3650R 2021-PF1 Commercial Mortgage Trust,trust,2021,3650R,conduit,5,2026-12-01,0001888524-26-022071,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1840121,BANK 2021-BNK31,trust,2021,BANK,conduit,5,2026-12-01,0001888524-26-021958,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1848411,BANK 2021-BNK32,trust,2021,BANK,conduit,5,2026-12-02,0001888524-26-022270,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1858865,BANK 2021-BNK33,trust,2021,BANK,conduit,5,2026-11-30,0001888524-26-021411,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1863688,BANK 2021-BNK34,trust,2021,BANK,conduit,5,2026-12-01,0001888524-26-021793,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1872347,BANK 2021-BNK35,trust,2021,BANK,conduit,5,2026-12-02,0001888524-26-022105,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1880921,BANK 2021-BNK36,trust,2021,BANK,conduit,5,2026-11-30,0001888524-26-021407,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1889297,BANK 2021-BNK37,trust,2021,BANK,conduit,5,2026-12-01,0001888524-26-021848,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1895567,BANK 2021-BNK38,trust,2021,BANK,conduit,5,2026-12-02,0001888524-26-022176,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1864196,BBCMS Mortgage Trust 2021-C10,trust,2021,BBCMS,conduit,5,2026-12-01,0001888524-26-021559,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1881326,BBCMS Mortgage Trust 2021-C11,trust,2021,BBCMS,conduit,5,2026-12-01,0001888524-26-022027,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1891818,BBCMS Mortgage Trust 2021-C12,trust,2021,BBCMS,conduit,5,2026-12-01,0001888524-26-021513,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1843823,BBCMS Mortgage Trust 2021-C9,trust,2021,BBCMS,conduit,5,2026-12-01,0001888524-26-021537,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1840644,BENCHMARK 2021-B23 MORTGAGE TRUST,trust,2021,BENCHMARK,conduit,6,2026-12-01,0001628297-26-001054,ex102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1862080,BENCHMARK 2021-B27 MORTGAGE TRUST,trust,2021,BENCHMARK,conduit,6,2026-12-01,0001628297-26-001056,ex102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1894714,BENCHMARK 2021-B31 MORTGAGE TRUST,trust,2021,BENCHMARK,conduit,6,2026-12-01,0001628297-26-001058,ex102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1844998,Benchmark 2021-B24 Mortgage Trust,trust,2021,Benchmark,conduit,5,2026-11-27,0001888524-26-021163,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1851115,Benchmark 2021-B25 Mortgage Trust,trust,2021,Benchmark,conduit,5,2026-11-30,0001888524-26-021227,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1858289,Benchmark 2021-B26 Mortgage Trust,trust,2021,Benchmark,conduit,5,2026-12-01,0001888524-26-021834,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1871630,Benchmark 2021-B28 Mortgage Trust,trust,2021,Benchmark,conduit,5,2026-11-27,0001888524-26-021059,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1880187,Benchmark 2021-B29 Mortgage Trust,trust,2021,Benchmark,conduit,5,2026-11-30,0001888524-26-021207,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1885855,Benchmark 2021-B30 Mortgage Trust,trust,2021,Benchmark,conduit,5,2026-12-01,0001888524-26-021980,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1832873,CSAIL 2021-C20 Commercial Mortgage Trust,trust,2021,CSAIL,conduit,5,2026-11-30,0001888524-26-021453,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1895116,GS Mortgage Securities Trust 2021-GSA3,trust,2021,GS Mortgage Securities,conduit,5,2026-11-30,0001888524-26-021215,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1856967,Morgan Stanley Capital I Trust 2021-L5,trust,2021,Morgan Stanley Capital I,conduit,5,2026-12-02,0001888524-26-022284,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1866493,Morgan Stanley Capital I Trust 2021-L6,trust,2021,Morgan Stanley Capital I,conduit,5,2026-12-02,0001888524-26-022093,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1883246,Morgan Stanley Capital I Trust 2021-L7,trust,2021,Morgan Stanley Capital I,conduit,5,2026-12-02,0001888524-26-022116,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1851817,WELLS FARGO COMMERCIAL MORTGAGE TRUST 2021-C59,trust,2021,WELLS FARGO COMMERCIAL MORTGAGE TRUST,conduit,5,2026-12-01,0001888524-26-021582,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1867467,WELLS FARGO COMMERCIAL MORTGAGE TRUST 2021-C60,trust,2021,WELLS FARGO COMMERCIAL MORTGAGE TRUST,conduit,5,2026-12-01,0001888524-26-021811,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1891774,Wells Fargo Commercial Mortgage Trust 2021-C61,trust,2021,Wells Fargo,conduit,5,2026-12-01,0001888524-26-021879,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1797056,BANK 2020-BNK25,trust,2020,BANK,conduit,5,2026-12-01,0001888524-26-021944,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1803308,BANK 2020-BNK26,trust,2020,BANK,conduit,5,2026-12-02,0001888524-26-022211,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1806944,BANK 2020-BNK27,trust,2020,BANK,conduit,5,2026-11-30,0001888524-26-021387,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1822166,BANK 2020-BNK28,trust,2020,BANK,conduit,5,2026-12-01,0001888524-26-021920,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1830315,BANK 2020-BNK29,trust,2020,BANK,conduit,5,2026-12-02,0001888524-26-022258,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1832874,BANK 2020-BNK30,trust,2020,BANK,conduit,5,2026-11-30,0001888524-26-021415,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1797679,BBCMS Mortgage Trust 2020-C6,trust,2020,BBCMS,conduit,5,2026-12-01,0001888524-26-021543,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1812604,BBCMS Mortgage Trust 2020-C7,trust,2020,BBCMS,conduit,5,2026-12-01,0001888524-26-021507,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1823722,BBCMS Mortgage Trust 2020-C8,trust,2020,BBCMS,conduit,5,2026-12-01,0001888524-26-021523,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1821946,BENCHMARK 2020-B19 MORTGAGE TRUST,trust,2020,BENCHMARK,conduit,6,2026-12-01,0001628297-26-001052,ex102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1797288,Benchmark 2020-B16 Mortgage Trust,trust,2020,Benchmark,conduit,5,2026-12-01,0001888524-26-021997,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1802215,Benchmark 2020-B17 Mortgage Trust,trust,2020,Benchmark,conduit,5,2026-11-27,0001888524-26-021103,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1816147,Benchmark 2020-B18 Mortgage Trust,trust,2020,Benchmark,conduit,5,2026-12-01,0001888524-26-022023,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1824482,Benchmark 2020-B20 Mortgage Trust,trust,2020,Benchmark,conduit,5,2026-11-27,0001888524-26-021061,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1827183,Benchmark 2020-B21 Mortgage Trust,trust,2020,Benchmark,conduit,5,2026-11-30,0001888524-26-021219,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1833563,Benchmark 2020-B22 Mortgage Trust,trust,2020,Benchmark,conduit,5,2026-12-01,0001888524-26-021805,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1801338,Benchmark 2020-IG1 Mortgage Trust,trust,2020,Benchmark,multifamily_or_other_pool,5,2026-11-27,0001888524-26-021069,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1800294,CITIGROUP COMMERCIAL MORTGAGE TRUST 2020-GC46,trust,2020,CITIGROUP COMMERCIAL MORTGAGE TRUST,conduit,6,2026-12-01,0001628297-26-001050,ex102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1803702,CSAIL 2020-C19 Commercial Mortgage Trust,trust,2020,CSAIL,conduit,5,2026-11-30,0001888524-26-021427,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1818254,DBJPM 2020-C9 Mortgage Trust,trust,2020,DBJPM,conduit,5,2026-12-01,0001888524-26-022049,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1798388,GS Mortgage Securities Trust 2020-GC45,trust,2020,GS Mortgage Securities,conduit,5,2026-11-23,0001888524-26-020710,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1810050,GS Mortgage Securities Trust 2020-GC47,trust,2020,GS Mortgage Securities,conduit,5,2026-11-23,0001888524-26-020724,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1833522,GS Mortgage Securities Trust 2020-GSA2,trust,2020,GS Mortgage Securities,conduit,5,2026-11-23,0001888524-26-020736,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1814389,JPMDB Commercial Mortgage Securities Trust 2020-COR7,trust,2020,JPMDB Commercial Mortgage Securities,conduit,5,2026-11-23,0001888524-26-020845,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1816861,Morgan Stanley Capital I Trust 2020-HR8,trust,2020,Morgan Stanley Capital I,conduit,5,2026-12-02,0001888524-26-022244,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1799463,Morgan Stanley Capital I Trust 2020-L4,trust,2020,Morgan Stanley Capital I,conduit,5,2026-12-02,0001888524-26-022192,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1799385,Wells Fargo Commercial Mortgage Trust 2020-C55,trust,2020,Wells Fargo,conduit,5,2026-12-01,0001888524-26-021817,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1803858,Wells Fargo Commercial Mortgage Trust 2020-C56,trust,2020,Wells Fargo,conduit,5,2026-12-01,0001888524-26-021876,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1818654,Wells Fargo Commercial Mortgage Trust 2020-C57,trust,2020,Wells Fargo,conduit,5,2026-12-01,0001888524-26-021896,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1827054,Wells Fargo Commercial Mortgage Trust 2020-C58,trust,2020,Wells Fargo,conduit,5,2026-12-01,0001888524-26-021942,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1763333,BANK 2019-BNK16,trust,2019,BANK,conduit,5,2026-12-01,0001888524-26-021647,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1769961,BANK 2019-BNK17,trust,2019,BANK,conduit,5,2026-12-02,0001888524-26-022246,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1774962,BANK 2019-BNK18,trust,2019,BANK,conduit,5,2026-11-30,0001888524-26-021383,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1780859,BANK 2019-BNK19,trust,2019,BANK,conduit,5,2026-12-01,0001888524-26-021797,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1784958,BANK 2019-BNK20,trust,2019,BANK,conduit,5,2026-12-02,0001888524-26-022138,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1787490,BANK 2019-BNK21,trust,2019,BANK,conduit,5,2026-11-30,0001888524-26-021357,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1789307,BANK 2019-BNK22,trust,2019,BANK,conduit,5,2026-12-02,0001888524-26-022301,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1792414,BANK 2019-BNK23,trust,2019,BANK,conduit,5,2026-12-02,0001888524-26-022180,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1793165,BANK 2019-BNK24,trust,2019,BANK,conduit,5,2026-11-30,0001888524-26-021474,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1772527,BBCMS Mortgage Trust 2019-C3,trust,2019,BBCMS,conduit,5,2026-12-01,0001888524-26-021655,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1780131,BBCMS Mortgage Trust 2019-C4,trust,2019,BBCMS,conduit,5,2026-12-01,0001888524-26-021671,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1790441,BBCMS Mortgage Trust 2019-C5,trust,2019,BBCMS,conduit,5,2026-12-01,0001888524-26-021697,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1781089,BENCHMARK 2019-B12 MORTGAGE TRUST,trust,2019,BENCHMARK,conduit,6,2026-12-01,0001628297-26-001042,ex102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1793651,BENCHMARK 2019-B15 MORTGAGE TRUST,trust,2019,BENCHMARK,conduit,6,2026-12-01,0001628297-26-001046,ex102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1764759,BENCHMARK 2019-B9 MORTGAGE TRUST,trust,2019,BENCHMARK,conduit,6,2026-12-01,0001628297-26-001038,ex102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1766367,Benchmark 2019-B10 Mortgage Trust,trust,2019,Benchmark,conduit,5,2026-12-01,0001888524-26-021946,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1775756,Benchmark 2019-B11 Mortgage Trust,trust,2019,Benchmark,conduit,5,2026-11-27,0001888524-26-021152,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1785881,Benchmark 2019-B13 Mortgage Trust,trust,2019,Benchmark,conduit,5,2026-12-01,0001888524-26-022015,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1790013,Benchmark 2019-B14 Mortgage Trust,trust,2019,Benchmark,conduit,5,2026-11-27,0001888524-26-021123,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1782003,CD 2019-CD8 Mortgage Trust,trust,2019,CD,conduit,5,2026-12-01,0001888524-26-021978,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1771200,CF 2019-CF1 Mortgage Trust,trust,2019,CF,conduit,5,2026-12-01,0001628297-26-001040,ex102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1787001,CF 2019-CF2 Mortgage Trust,trust,2019,CF,conduit,5,2026-12-01,0001628297-26-001044,ex102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1793744,CF 2019-CF3 Mortgage Trust,trust,2019,CF,conduit,5,2026-12-01,0001888524-26-022087,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1794303,CITIGROUP COMMERCIAL MORTGAGE TRUST 2019-C7,trust,2019,CITIGROUP COMMERCIAL MORTGAGE TRUST,conduit,6,2026-12-01,0001628297-26-001048,ex102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1783287,CITIGROUP COMMERCIAL MORTGAGE TRUST 2019-GC41,trust,2019,CITIGROUP COMMERCIAL MORTGAGE TRUST,conduit,5,2026-11-25,0001628297-26-001024,ex102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1791183,CITIGROUP COMMERCIAL MORTGAGE TRUST 2019-GC43,trust,2019,CITIGROUP COMMERCIAL MORTGAGE TRUST,conduit,5,2026-11-25,0001628297-26-001026,ex102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1792157,COMM 2019-GC44 Mortgage Trust,trust,2019,COMM,conduit,5,2026-12-01,0001888524-26-021963,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1763502,CSAIL 2019-C15 Commercial Mortgage Trust,trust,2019,CSAIL,conduit,5,2026-11-30,0001888524-26-021343,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1776086,CSAIL 2019-C16 Commercial Mortgage Trust,trust,2019,CSAIL,conduit,5,2026-11-30,0001888524-26-021431,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1786008,CSAIL 2019-C17 Commercial Mortgage Trust,trust,2019,CSAIL,conduit,5,2026-11-30,0001888524-26-021457,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1792905,CSAIL 2019-C18 Commercial Mortgage Trust,trust,2019,CSAIL,conduit,5,2026-11-30,0001888524-26-021405,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1763207,GS Mortgage Securities Trust 2019-GC38,trust,2019,GS Mortgage Securities,conduit,5,2026-11-23,0001888524-26-020694,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1771501,GS Mortgage Securities Trust 2019-GC39,trust,2019,GS Mortgage Securities,conduit,5,2026-11-23,0001888524-26-020727,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1778232,GS Mortgage Securities Trust 2019-GC40,trust,2019,GS Mortgage Securities,conduit,6,2026-11-23,0001888524-26-020690,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1787000,GS Mortgage Securities Trust 2019-GC42,trust,2019,GS Mortgage Securities,conduit,5,2026-11-23,0001888524-26-020699,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1789954,GS Mortgage Securities Trust 2019-GSA1,trust,2019,GS Mortgage Securities,conduit,5,2026-11-23,0001888524-26-020714,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1763501,JPMCC Commercial Mortgage Securities Trust 2019-COR4,trust,2019,JPMCC Commercial Mortgage Securities,conduit,5,2026-11-23,0001888524-26-020775,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1774801,JPMCC Commercial Mortgage Securities Trust 2019-COR5,trust,2019,JPMCC Commercial Mortgage Securities,conduit,5,2026-11-23,0001888524-26-020781,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1792158,JPMDB Commercial Mortgage Securities Trust 2019-COR6,trust,2019,JPMDB Commercial Mortgage Securities,conduit,5,2026-11-23,0001888524-26-020814,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1773339,Morgan Stanley Capital I Trust 2019-H6,trust,2019,Morgan Stanley Capital I,conduit,5,2026-12-02,0001888524-26-022266,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1778749,Morgan Stanley Capital I Trust 2019-H7,trust,2019,Morgan Stanley Capital I,conduit,5,2026-12-02,0001888524-26-022128,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1766660,Morgan Stanley Capital I Trust 2019-L2,trust,2019,Morgan Stanley Capital I,conduit,5,2026-12-02,0001888524-26-022208,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1791295,Morgan Stanley Capital I Trust 2019-L3,trust,2019,Morgan Stanley Capital I,conduit,5,2026-12-02,0001888524-26-022155,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1769322,UBS Commercial Mortgage Trust 2019-C16,trust,2019,UBS,conduit,5,2026-11-30,0001888524-26-021273,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1785812,UBS Commercial Mortgage Trust 2019-C17,trust,2019,UBS,conduit,5,2026-11-30,0001888524-26-021297,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1793856,UBS Commercial Mortgage Trust 2019-C18,trust,2019,UBS,conduit,5,2026-11-30,0001888524-26-021309,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1763001,Wells Fargo Commercial Mortgage Trust 2019-C49,trust,2019,Wells Fargo,conduit,5,2026-12-01,0001888524-26-021555,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1770572,Wells Fargo Commercial Mortgage Trust 2019-C50,trust,2019,Wells Fargo,conduit,5,2026-12-01,0001888524-26-021733,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1776721,Wells Fargo Commercial Mortgage Trust 2019-C51,trust,2019,Wells Fargo,conduit,5,2026-12-01,0001888524-26-021759,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1780678,Wells Fargo Commercial Mortgage Trust 2019-C52,trust,2019,Wells Fargo,conduit,5,2026-12-01,0001888524-26-021840,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1789356,Wells Fargo Commercial Mortgage Trust 2019-C53,trust,2019,Wells Fargo,conduit,5,2026-12-01,0001888524-26-021874,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1791239,Wells Fargo Commercial Mortgage Trust 2019-C54,trust,2019,Wells Fargo,conduit,5,2026-12-01,0001888524-26-021908,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1728085,BANK 2018-BNK10,trust,2018,BANK,conduit,5,2026-12-01,0001888524-26-021900,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1731627,BANK 2018-BNK11,trust,2018,BANK,conduit,5,2026-12-02,0001888524-26-022223,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1739423,BANK 2018-BNK12,trust,2018,BANK,conduit,5,2026-11-30,0001888524-26-021435,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1744707,BANK 2018-BNK13,trust,2018,BANK,conduit,5,2026-12-01,0001888524-26-021622,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1749973,BANK 2018-BNK14,trust,2018,BANK,conduit,5,2026-12-02,0001888524-26-022252,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1756271,BANK 2018-BNK15,trust,2018,BANK,conduit,5,2026-11-30,0001888524-26-021459,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1754913,BBCMS Mortgage Trust 2018-C2,trust,2018,BBCMS,conduit,5,2026-12-01,0001888524-26-021639,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1728339,BENCHMARK 2018-B2 Mortgage Trust,trust,2018,BENCHMARK,conduit,5,2026-11-27,0001888524-26-021121,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1734103,BENCHMARK 2018-B3 COMMERCIAL MORTGAGE TRUST,trust,2018,BENCHMARK,conduit,7,2026-12-11,0001628297-26-001098,ex102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1751874,BENCHMARK 2018-B6 MORTGAGE TRUST,trust,2018,BENCHMARK,conduit,5,2026-11-25,0001628297-26-001020,ex102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1722194,Benchmark 2018-B1 Mortgage Trust,trust,2018,Benchmark,conduit,5,2026-12-01,0001888524-26-022007,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1740849,Benchmark 2018-B4 Mortgage Trust,trust,2018,Benchmark,conduit,5,2026-12-01,0001888524-26-022033,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1745529,Benchmark 2018-B5 Mortgage Trust,trust,2018,Benchmark,conduit,5,2026-11-27,0001888524-26-021055,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1757018,Benchmark 2018-B7 Mortgage Trust,trust,2018,Benchmark,conduit,5,2026-12-01,0001888524-26-022047,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1758901,Benchmark 2018-B8 Mortgage Trust,trust,2018,Benchmark,conduit,5,2026-11-27,0001888524-26-021144,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1746406,CD 2018-CD7 Mortgage Trust,trust,2018,CD,conduit,5,2026-12-01,0001888524-26-021926,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1731044,CITIGROUP COMMERCIAL MORTGAGE TRUST 2018-B2,trust,2018,CITIGROUP COMMERCIAL MORTGAGE TRUST,conduit,5,2026-11-25,0001628297-26-001016,ex102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1740450,CITIGROUP COMMERCIAL MORTGAGE TRUST 2018-C5,trust,2018,CITIGROUP COMMERCIAL MORTGAGE TRUST,conduit,5,2026-11-25,0001628297-26-001018,ex102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1757925,CITIGROUP COMMERCIAL MORTGAGE TRUST 2018-C6,trust,2018,CITIGROUP COMMERCIAL MORTGAGE TRUST,conduit,5,2026-11-25,0001628297-26-001022,ex102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1735733,COMM 2018-COR3 Mortgage Trust,trust,2018,COMM,conduit,5,2026-11-24,0001888524-26-020945,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1752594,CSAIL 2018-C14 Commercial Mortgage Trust,trust,2018,CSAIL,conduit,5,2026-11-30,0001888524-26-021364,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1732963,CSAIL 2018-CX11 Commercial Mortgage Trust,trust,2018,CSAIL,conduit,5,2026-11-30,0001888524-26-021333,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1745511,CSAIL 2018-CX12 Commercial Mortgage Trust,trust,2018,CSAIL,conduit,5,2026-11-30,0001888524-26-021378,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1752363,DBGS 2018-C1 Mortgage Trust,trust,2018,DBGS,conduit,5,2026-12-01,0001888524-26-021858,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1742373,GS Mortgage Securities Trust 2018-GS10,trust,2018,GS Mortgage Securities,conduit,5,2026-11-23,0001888524-26-020754,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1731056,GS Mortgage Securities Trust 2018-GS9,trust,2018,GS Mortgage Securities,conduit,5,2026-11-23,0001888524-26-020722,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1735646,JPMDB Commercial Mortgage Securities Trust 2018-C8,trust,2018,JPMDB Commercial Mortgage Securities,conduit,5,2026-11-27,0001888524-26-021125,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1742383,Morgan Stanley Capital I Trust 2018-H3,trust,2018,Morgan Stanley Capital I,conduit,5,2026-12-02,0001888524-26-022242,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1758882,Morgan Stanley Capital I Trust 2018-H4,trust,2018,Morgan Stanley Capital I,conduit,5,2026-12-02,0001888524-26-022174,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1751743,Morgan Stanley Capital I Trust 2018-L1,trust,2018,Morgan Stanley Capital I,conduit,5,2026-12-02,0001888524-26-022144,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1736862,UBS Commercial Mortgage Trust 2018-C10,trust,2018,UBS,conduit,5,2026-11-30,0001888524-26-021319,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1740040,UBS Commercial Mortgage Trust 2018-C11,trust,2018,UBS,conduit,5,2026-11-30,0001888524-26-021323,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1744982,UBS Commercial Mortgage Trust 2018-C12,trust,2018,UBS,conduit,5,2026-11-30,0001888524-26-021247,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1749360,UBS Commercial Mortgage Trust 2018-C13,trust,2018,UBS,conduit,5,2026-11-30,0001888524-26-021291,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1758292,UBS Commercial Mortgage Trust 2018-C14,trust,2018,UBS,conduit,5,2026-11-30,0001888524-26-021287,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1760337,UBS Commercial Mortgage Trust 2018-C15,trust,2018,UBS,conduit,5,2026-11-30,0001888524-26-021299,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1727836,UBS Commercial Mortgage Trust 2018-C8,trust,2018,UBS,conduit,5,2026-11-30,0001888524-26-021255,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1731058,UBS Commercial Mortgage Trust 2018-C9,trust,2018,UBS,conduit,5,2026-11-30,0001888524-26-021279,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1729832,Wells Fargo Commercial Mortgage Trust 2018-C43,trust,2018,Wells Fargo,conduit,5,2026-12-01,0001888524-26-021717,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1736659,Wells Fargo Commercial Mortgage Trust 2018-C44,trust,2018,Wells Fargo,conduit,5,2026-12-01,0001888524-26-021741,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1741690,Wells Fargo Commercial Mortgage Trust 2018-C45,trust,2018,Wells Fargo,conduit,5,2026-12-01,0001888524-26-021763,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1748940,Wells Fargo Commercial Mortgage Trust 2018-C46,trust,2018,Wells Fargo,conduit,5,2026-12-01,0001888524-26-021791,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1753233,Wells Fargo Commercial Mortgage Trust 2018-C47,trust,2018,Wells Fargo,conduit,5,2026-12-01,0001888524-26-021813,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1757928,Wells Fargo Commercial Mortgage Trust 2018-C48,trust,2018,Wells Fargo,conduit,5,2026-12-01,0001888524-26-021844,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1698685,BANK 2017-BNK4,trust,2017,BANK,conduit,5,2026-12-01,0001888524-26-021842,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1706303,BANK 2017-BNK5,trust,2017,BANK,conduit,5,2026-12-02,0001888524-26-022112,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1710261,BANK 2017-BNK6,trust,2017,BANK,conduit,5,2026-11-30,0001888524-26-021361,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1714679,BANK 2017-BNK7,trust,2017,BANK,conduit,5,2026-12-01,0001888524-26-021864,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1718322,BANK 2017-BNK8,trust,2017,BANK,conduit,5,2026-12-02,0001888524-26-022099,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1721373,BANK 2017-BNK9,trust,2017,BANK,conduit,5,2026-11-30,0001888524-26-021446,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1696707,BBCMS Mortgage Trust 2017-C1,trust,2017,BBCMS,conduit,5,2026-12-01,0001888524-26-021653,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1694649,Bank of America Merrill Lynch Commercial Mortgage Trust 2017,trust,2017,Bank of America Merrill Lynch,conduit,5,2026-11-30,0001888524-26-021385,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1720748,CCUBS Commercial Mortgage Trust 2017-C1,trust,2017,CCUBS,conduit,5,2026-11-30,0001888524-26-021303,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1693368,CD 2017-CD3 Mortgage Trust,trust,2017,CD,conduit,6,2026-12-18,0001888524-26-022507,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1702745,CD 2017-CD4 Mortgage Trust,trust,2017,CD,conduit,5,2026-11-24,0001888524-26-020951,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1710360,CD 2017-CD5 MORTGAGE TRUST,trust,2017,CD,conduit,6,2026-12-01,0001628297-26-001036,ex102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1719959,CD 2017-CD6 Mortgage Trust,trust,2017,CD,conduit,5,2026-11-27,0001888524-26-021041,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1703075,CFCRE 2017-C8 Mortgage Trust,trust,2017,CFCRE,conduit,5,2026-12-01,0001888524-26-022079,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1713393,CITIGROUP COMMERCIAL MORTGAGE TRUST 2017-B1,trust,2017,CITIGROUP COMMERCIAL MORTGAGE TRUST,conduit,6,2026-12-01,0001628297-26-001030,ex102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1718304,CITIGROUP COMMERCIAL MORTGAGE TRUST 2017-C4,trust,2017,CITIGROUP COMMERCIAL MORTGAGE TRUST,conduit,5,2026-11-25,0001628297-26-001012,ex102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1700668,CITIGROUP COMMERCIAL MORTGAGE TRUST 2017-P7,trust,2017,CITIGROUP COMMERCIAL MORTGAGE TRUST,conduit,5,2026-12-01,0001628297-26-001034,ex102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1715824,CITIGROUP COMMERCIAL MORTGAGE TRUST 2017-P8,trust,2017,CITIGROUP COMMERCIAL MORTGAGE TRUST,conduit,6,2026-12-01,0001628297-26-001032,ex102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1714154,COMM 2017-COR2 Mortgage Trust,trust,2017,COMM,conduit,5,2026-11-24,0001888524-26-020936,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1708131,CSAIL 2017-C8 Commercial Mortgage Trust,trust,2017,CSAIL,conduit,5,2026-11-30,0001888524-26-021493,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1720474,CSAIL 2017-CX10 Commercial Mortgage Trust,trust,2017,CSAIL,conduit,5,2026-11-30,0001888524-26-021352,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1716602,CSAIL 2017-CX9 Commercial Mortgage Trust,trust,2017,CSAIL,conduit,5,2026-11-30,0001888524-26-021327,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1706403,DBJPM 2017-C6 Mortgage Trust,trust,2017,DBJPM,conduit,5,2026-11-24,0001888524-26-020953,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1693737,GS Mortgage Securities Trust 2017-GS5,trust,2017,GS Mortgage Securities,conduit,5,2026-11-23,0001888524-26-020763,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1704459,GS Mortgage Securities Trust 2017-GS6,trust,2017,GS Mortgage Securities,conduit,5,2026-11-23,0001888524-26-020767,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1710765,GS Mortgage Securities Trust 2017-GS7,trust,2017,GS Mortgage Securities,conduit,5,2026-11-23,0001888524-26-020734,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1718483,GS Mortgage Securities Trust 2017-GS8,trust,2017,GS Mortgage Securities,conduit,5,2026-11-23,0001888524-26-020771,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1695154,JPMCC Commercial Mortgage Securities Trust 2017-JP5,trust,2017,JPMCC Commercial Mortgage Securities,conduit,5,2026-11-27,0001888524-26-021081,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1701638,JPMCC Commercial Mortgage Securities Trust 2017-JP6,trust,2017,JPMCC Commercial Mortgage Securities,conduit,5,2026-12-01,0001888524-26-022061,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1709967,JPMCC Commercial Mortgage Securities Trust 2017-JP7,trust,2017,JPMCC Commercial Mortgage Securities,conduit,5,2026-11-27,0001888524-26-021099,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1699099,JPMDB Commercial Mortgage Securities Trust 2017-C5,trust,2017,JPMDB Commercial Mortgage Securities,conduit,5,2026-11-27,0001888524-26-021085,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1716186,JPMDB Commercial Mortgage Securities Trust 2017-C7,trust,2017,JPMDB Commercial Mortgage Securities,conduit,5,2026-11-27,0001888524-26-021141,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1702746,Morgan Stanley Bank of America Merrill Lynch Trust 2017-C33,trust,2017,Morgan Stanley Bank of America Merrill Lynch,conduit,5,2026-12-02,0001888524-26-022095,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1715846,Morgan Stanley Bank of America Merrill Lynch Trust 2017-C34,trust,2017,Morgan Stanley Bank of America Merrill Lynch,conduit,5,2026-11-30,0001888524-26-021401,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1705163,Morgan Stanley Capital I Trust 2017-H1,trust,2017,Morgan Stanley Capital I,conduit,5,2026-12-02,0001888524-26-022120,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1723306,Morgan Stanley Capital I Trust 2017-HR2,trust,2017,Morgan Stanley Capital I,conduit,5,2026-12-02,0001888524-26-022200,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1706060,UBS Commercial Mortgage Trust 2017-C1,trust,2017,UBS,conduit,5,2026-11-30,0001888524-26-021242,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1711142,UBS Commercial Mortgage Trust 2017-C2,trust,2017,UBS,conduit,5,2026-11-30,0001888524-26-021259,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1713226,UBS Commercial Mortgage Trust 2017-C3,trust,2017,UBS,conduit,5,2026-11-30,0001888524-26-021269,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1716263,UBS Commercial Mortgage Trust 2017-C4,trust,2017,UBS,conduit,5,2026-11-30,0001888524-26-021285,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1719195,UBS Commercial Mortgage Trust 2017-C5,trust,2017,UBS,conduit,5,2026-11-30,0001888524-26-021315,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1721905,UBS Commercial Mortgage Trust 2017-C6,trust,2017,UBS,conduit,5,2026-11-30,0001888524-26-021283,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1724177,UBS Commercial Mortgage Trust 2017-C7,trust,2017,UBS,conduit,5,2026-11-30,0001888524-26-021311,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1707817,Wells Fargo Commercial Mortgage Trust 2017-C38,trust,2017,Wells Fargo,conduit,5,2026-12-01,0001888524-26-021667,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1710798,Wells Fargo Commercial Mortgage Trust 2017-C39,trust,2017,Wells Fargo,conduit,5,2026-12-01,0001888524-26-021704,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1716187,Wells Fargo Commercial Mortgage Trust 2017-C40,trust,2017,Wells Fargo,conduit,5,2026-12-01,0001888524-26-021735,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1719199,Wells Fargo Commercial Mortgage Trust 2017-C41,trust,2017,Wells Fargo,conduit,5,2026-12-01,0001888524-26-021777,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1723291,Wells Fargo Commercial Mortgage Trust 2017-C42,trust,2017,Wells Fargo,conduit,5,2026-12-01,0001888524-26-021830,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1699462,Wells Fargo Commercial Mortgage Trust 2017-RB1,trust,2017,Wells Fargo,conduit,5,2026-12-01,0001888524-26-021779,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1695924,Wells Fargo Commercial Mortgage Trust 2017-RC1,trust,2017,Wells Fargo,conduit,5,2026-12-01,0001888524-26-021799,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1690110,CFCRE 2016-C7 Mortgage Trust,trust,2016,CFCRE,conduit,5,2026-11-19,0001888524-26-020572,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1690255,CITIGROUP COMMERCIAL MORTGAGE TRUST 2016-P6,trust,2016,CITIGROUP COMMERCIAL MORTGAGE TRUST,conduit,5,2026-11-25,0001628297-26-001010,ex102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1691198,CSMC 2016-NXSR Commercial Mortgage Trust,trust,2016,CSMC,conduit,5,2026-11-30,0001888524-26-021489,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1689111,JPMCC Commercial Mortgage Securities Trust 2016-JP4,trust,2016,JPMCC Commercial Mortgage Securities,conduit,5,2026-11-27,0001888524-26-021093,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1690577,Morgan Stanley Bank of America Merrill Lynch Trust 2016-C32,trust,2016,Morgan Stanley Bank of America Merrill Lynch,conduit,5,2026-11-30,0001888524-26-021403,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1688957,Wells Fargo Commercial Mortgage Trust 2016-C37,trust,2016,Wells Fargo,conduit,5,2026-12-01,0001888524-26-021755,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1861132,BMO Commercial Mortgage Securities LLC,depositor_or_other,,BMO Commercial Mortgage Securities LLC,conduit,4,2026-12-07,0001539497-26-003199,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1005007,Banc of America Merrill Lynch Commercial Mortgage Inc.,depositor_or_other,,Banc of America Merrill Lynch Commercial Mortgage Inc.,conduit,2,2026-12-08,0001539497-26-003249,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1541480,Barclays Commercial Mortgage Securities LLC,depositor_or_other,,Barclays Commercial Mortgage Securities LLC,conduit,3,2026-12-08,0001539497-26-003264,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1258361,CITIGROUP COMMERCIAL MORTGAGE SECURITIES INC,depositor_or_other,,CITIGROUP COMMERCIAL MORTGAGE SECURITIES INC,conduit,4,2026-12-07,0001539497-26-003205,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1013454,DEUTSCHE MORTGAGE & ASSET RECEIVING CORP,depositor_or_other,,DEUTSCHE MORTGAGE & ASSET RECEIVING CORP,conduit,3,2026-10-21,0001539497-26-002722,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1004158,GS MORTGAGE SECURITIES CORP II,depositor_or_other,,GS MORTGAGE SECURITIES CORP II,conduit,2,2026-11-03,0001539497-26-002841,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1013611,JP MORGAN CHASE COMMERCIAL MORTGAGE SECURITIES CORP,depositor_or_other,,JP MORGAN CHASE COMMERCIAL MORTGAGE SECURITIES CORP,conduit,1,2026-11-17,0001539497-26-003025,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1547361,Morgan Stanley Capital I Inc.,depositor_or_other,,Morgan Stanley Capital I Inc.,conduit,2,2026-12-08,0001539497-26-003238,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1693143,Natixis Commercial Mortgage Securities LLC,depositor_or_other,,Natixis Commercial Mortgage Securities LLC,conduit,1,2026-08-03,0001539497-26-002063,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2108968,Nomura Commercial Asset Depositor Co LLC,depositor_or_other,,Nomura Commercial Asset Depositor Co LLC,conduit,1,2026-12-04,0001539497-26-003176,exh_102.xml,http://www.sec.gov/edgar/document/absee/cmbs/assetdata

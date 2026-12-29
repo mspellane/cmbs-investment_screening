@@ -1,0 +1,19 @@
+The tables have been prepared on the basis of the following assumptions (the “Structuring Assumptions”), among others: 
+- except as otherwise set forth below, the Mortgage Loans have the characteristics set forth on Annex A-1 and the aggregate Cut-off Date Balance of the Mortgage Loans is as described in this prospectus; 
+- the initial aggregate certificate balance, notional amount, as the case may be, of each interest-bearing class of certificates is as described in this prospectus; 
+- the pass-through rate for each interest-bearing class of certificates is as described in this prospectus; 
+- no delinquencies, defaults or losses occur with respect to any of the Mortgage Loans; 
+- no additional trust fund expenses (including Operating Advisor Expenses) arise, no Servicing Advances are made under the PSA and the only expenses of the issuing entity consist of the Certificate Administrator/Trustee Fees, the Servicing Fees, the CREFC® Intellectual Property Royalty License Fees, the Asset Representations Reviewer Fees and the Operating Advisor fees, each as set forth on Annex A-1; 
+- there are no modifications, extensions, waivers or amendments affecting the monthly debt service payments by borrowers on the Mortgage Loans; 
+- each of the Mortgage Loans provides for monthly debt service payments to be due on the first day of each month, regardless of the actual day of the month on which those payments are otherwise due and regardless of whether the subject date is a business day or not; 
+- all monthly debt service or balloon payments on the Mortgage Loans are timely received by the applicable master servicer on behalf of the issuing entity on the day on which they are assumed to be due or paid as described in the immediately preceding bullet; 
+- the ARD Loan in the trust fund is paid in full on its Anticipated Repayment Date; 
+- no involuntary prepayments are received as to any Mortgage Loan at any time (including, without limitation, as a result of any application of escrows, reserve or holdback amounts if performance criteria are not satisfied); 
+- except as described in the next two succeeding bullet points, no voluntary prepayments are received as to any Mortgage Loan during that Mortgage Loan’s prepayment lockout period, any period when defeasance is permitted, or during any period when principal prepayments on that Mortgage Loan are required to be accompanied by a Prepayment Premium or Yield Maintenance Charge; 
+- except as otherwise assumed in the immediately preceding two bullet points, voluntary prepayments are made on each of the Mortgage Loans at the indicated CPPs set forth in the subject tables or other relevant part of this prospectus, without regard to any limitations in those Mortgage Loans on partial voluntary principal prepayments; 
+- all prepayments on the Mortgage Loans are assumed to be accompanied by a full month’s interest and no Prepayment Interest Shortfalls occur; 
+- no Yield Maintenance Charges or Prepayment Premiums are collected; 
+- no person or entity entitled thereto exercises its right of optional termination as described in this prospectus; 
+- no Mortgage Loan is required to be repurchased, and none of the holders of the Controlling Class (or any other Certificateholder), any special servicer, any master servicer or the holders of the Class R certificates will exercise its option to purchase all the Mortgage Loans and thereby cause an early termination of the issuing entity and no holder of any mezzanine debt or other indebtedness will exercise its option to purchase the related Mortgage Loan; 
+- distributions on the Offered Certificates are made on the 15th day of each month, commencing in July 2024; and 
+- the Offered Certificates are settled with investors on June 26, 2024. 

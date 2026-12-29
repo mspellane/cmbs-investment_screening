@@ -1,0 +1,19 @@
+offered_group,class,initial_balance_or_notional_raw,approx_initial_credit_support,approx_initial_pass_through_rate,pass_through_rate_description,assumed_final_distribution_date,wal_years,expected_principal_window,initial_balance_or_notional,is_notional
+Offered Certificates,A-1,"6,684,000",30.000%,5.5230%,Fixed,May 2029,2.75,07/24 – 05/29,6684000.0,False
+Offered Certificates,A-2,"65,786,000",30.000%,6.4570%,Fixed,June 2029,4.94,05/29 – 06/29,65786000.0,False
+Offered Certificates,A-3,"7,500,000",30.000%,6.2540%,Fixed,May 2031,6.89,05/31 – 05/31,7500000.0,False
+Offered Certificates,A-SB,"14,226,000",30.000%,5.7250%,Fixed,October 2033,7.34,06/29 – 10/33,14226000.0,False
+Offered Certificates,A-5,"663,203,000",30.000%,5.7160%,Fixed,May 2034,9.66,10/33 – 05/34,663203000.0,False
+Offered Certificates,X-A,"757,399,000(6)",NAP,0.8221%,Variable,NAP,NAP,NAP,757399000.0,True
+Offered Certificates,X-B,"220,695,000(8)",NAP,0.4047%,Variable,NAP,NAP,NAP,220695000.0,True
+Offered Certificates,A-S,"154,185,000",15.750%,6.1060%,WAC Cap,June 2034,9.97,05/34 – 06/34,154185000.0,False
+Offered Certificates,B,"48,690,000",11.250%,6.3560%,WAC Cap,June 2034,9.97,06/34 – 06/34,48690000.0,False
+Offered Certificates,C,"17,820,000",9.603%,6.6063%,WAC,June 2034,9.97,06/34 – 06/34,17820000.0,False
+Non-Offered Certificates,D-RR,"14,640,000",8.250%,6.6063%,WAC,June 2034,9.97,06/34 – 06/34,14640000.0,False
+Non-Offered Certificates,E-RR,"12,172,000",7.125%,6.6063%,WAC,June 2034,9.97,06/34 – 06/34,12172000.0,False
+Non-Offered Certificates,F-RR,"14,878,000",5.750%,6.6063%,WAC,June 2034,9.97,06/34 – 06/34,14878000.0,False
+Non-Offered Certificates,G-RR,"18,935,000",4.000%,6.6063%,WAC,June 2034,9.97,06/34 – 06/34,18935000.0,False
+Non-Offered Certificates,J-RR,"10,820,000",3.000%,6.6063%,WAC,June 2034,9.97,06/34 – 06/34,10820000.0,False
+Non-Offered Certificates,K-RR,"32,460,008",0.000%,6.6063%,WAC,June 2034,9.97,06/34 – 06/34,32460008.0,False
+Non-Offered Certificates,V,NAP,NAP,NAP,NAP,NAP,NAP,NAP,,False
+Non-Offered Certificates,R,NAP,NAP,NAP,NAP,NAP,NAP,NAP,,False

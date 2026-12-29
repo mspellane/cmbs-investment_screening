@@ -1,0 +1,4 @@
+pros_id,distribution_date,beginning_balance,appraised_value,gross_proceeds,fees_advances_expenses,net_proceeds,net_proceeds_for_distribution,realized_loss,current_adjustment,cumulative_adjustment,loss_with_adjustment
+3,2025-11-18,85000000.0,224000000.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+7,2026-12-17,60000000.0,125000000.0,49601882.14,4745871.51,49601882.14,44856010.63,15143989.37,0.0,0.0,15143989.37
+25,2023-08-17,10159623.98,7830000.0,5971749.16,2733205.28,5971749.16,3238543.88,6921080.1,0.0,279501.29,6641578.81

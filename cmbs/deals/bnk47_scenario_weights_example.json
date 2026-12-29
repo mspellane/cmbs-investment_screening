@@ -1,0 +1,11 @@
+{
+ "_note": "An example of the format only, not a forecast and not used by default. Put in your own probabilities: they must sum to 1 and name scenarios defined in run_cmbs_relative_value.py.",
+ "Base (no defaults)": 0.45,
+ "Historical average": 0.20,
+ "Historical average, year-3 defaults": 0.10,
+ "Refi stress: income -20%": 0.10,
+ "Refi stress: income -30%": 0.07,
+ "2008-vintage": 0.04,
+ "2008-vintage, year-3 defaults": 0.02,
+ "Refi stress: income -40%": 0.02
+}

@@ -1,0 +1,3 @@
+SOURCE - EDGAR ABS XML Technical Specification, retrieved 2026-12-19
+https://www.sec.gov/files/absxml-31.zip  (linked from https://www.sec.gov/submit-filings/technical-specifications)
+Contains: 'EDGAR ABS XML Technical Specification.pdf' (cover reads Version 3.2, March 2025; 98 pages), XSD schemas incl. eis_ABS_CMBSAssetData.xsd, sample XML files.

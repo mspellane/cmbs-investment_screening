@@ -1,0 +1,734 @@
+cik,entity_name,asset_class,n_abs_ee_filings_2026Q3Q4,last_abs_ee_filing_date,ex102_namespace
+1004158,GS MORTGAGE SECURITIES CORP II,cmbs,2,2026-11-03,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1005007,Banc of America Merrill Lynch Commercial Mortgage Inc.,cmbs,2,2026-12-08,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1013454,DEUTSCHE MORTGAGE & ASSET RECEIVING CORP,cmbs,3,2026-10-21,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1013611,JP MORGAN CHASE COMMERCIAL MORTGAGE SECURITIES CORP,cmbs,1,2026-11-17,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1083199,WORLD OMNI AUTO RECEIVABLES LLC,autoloan,100,2026-11-27,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1114926,HARLEY-DAVIDSON CUSTOMER FUNDING CORP.,autoloan,25,2026-11-24,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1126530,BMW AUTO LEASING LLC,autolease,2,2026-09-30,http://www.sec.gov/edgar/document/absee/autolease/assetdata
+1129068,NISSAN AUTO RECEIVABLES Co II LLC,autoloan,44,2026-11-19,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1129987,FORD CREDIT AUTO RECEIVABLES TWO LLC,,2,2026-09-16,
+1131131,TOYOTA AUTO FINANCE RECEIVABLES LLC,autoloan,6,2026-10-02,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1133438,Capital One Auto Receivables LLC,autoloan,31,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1136586,BMW FS SECURITIES LLC,autoloan,2,2026-08-04,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1182534,"VOLKSWAGEN AUTO LEASE/LOAN UNDERWRITTEN FUNDING, LLC",autoloan,49,2026-11-20,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1244832,NISSAN AUTO LEASING LLC II,autolease,29,2026-11-19,http://www.sec.gov/edgar/document/absee/autolease/assetdata
+1258361,CITIGROUP COMMERCIAL MORTGAGE SECURITIES INC,cmbs,4,2026-12-07,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1259380,CARMAX AUTO FUNDING LLC,autoloan,5,2026-10-06,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1260125,HYUNDAI ABS FUNDING LLC,autoloan,95,2026-12-17,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1347185,AFS SENSUB CORP.,autoloan,2,2026-09-29,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1383094,SANTANDER DRIVE AUTO RECEIVABLES LLC,autoloan,150,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1405332,"Fifth Third Holdings Funding, LLC",autoloan,5,2026-11-23,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1439697,World Omni Auto Leasing LLC,autolease,15,2026-11-27,http://www.sec.gov/edgar/document/absee/autolease/assetdata
+1463814,Mercedes-Benz Retail Receivables LLC,autoloan,30,2026-11-20,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1477336,Ally Auto Assets LLC,autoloan,33,2026-12-17,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1519881,Ford Credit Auto Lease Two LLC,,4,2026-11-10,
+1537805,Mercedes-Benz Trust Leasing LLC,autolease,29,2026-11-20,http://www.sec.gov/edgar/document/absee/autolease/assetdata
+1541480,Barclays Commercial Mortgage Securities LLC,cmbs,3,2026-12-08,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1541507,Porsche Auto Funding LLC,autoloan,7,2026-12-03,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1547361,Morgan Stanley Capital I Inc.,cmbs,2,2026-12-08,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1631055,GMF Leasing LLC,autolease,1,2026-07-27,http://www.sec.gov/edgar/document/absee/autolease/assetdata
+1654238,"EFCAR, LLC",autoloan,3,2026-12-02,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1688957,Wells Fargo Commercial Mortgage Trust 2016-C37,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1689111,JPMCC Commercial Mortgage Securities Trust 2016-JP4,cmbs,5,2026-11-27,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1690110,CFCRE 2016-C7 Mortgage Trust,cmbs,5,2026-11-19,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1690255,CITIGROUP COMMERCIAL MORTGAGE TRUST 2016-P6,cmbs,5,2026-11-25,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1690577,Morgan Stanley Bank of America Merrill Lynch Trust 2016-C32,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1691198,CSMC 2016-NXSR Commercial Mortgage Trust,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1693143,Natixis Commercial Mortgage Securities LLC,cmbs,1,2026-08-03,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1693368,CD 2017-CD3 Mortgage Trust,cmbs,6,2026-12-18,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1693737,GS Mortgage Securities Trust 2017-GS5,cmbs,5,2026-11-23,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1694649,Bank of America Merrill Lynch Commercial Mortgage Trust 2017,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1695154,JPMCC Commercial Mortgage Securities Trust 2017-JP5,cmbs,5,2026-11-27,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1695924,Wells Fargo Commercial Mortgage Trust 2017-RC1,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1696707,BBCMS Mortgage Trust 2017-C1,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1698685,BANK 2017-BNK4,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1699099,JPMDB Commercial Mortgage Securities Trust 2017-C5,cmbs,5,2026-11-27,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1699462,Wells Fargo Commercial Mortgage Trust 2017-RB1,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1700668,CITIGROUP COMMERCIAL MORTGAGE TRUST 2017-P7,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1701638,JPMCC Commercial Mortgage Securities Trust 2017-JP6,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1702745,CD 2017-CD4 Mortgage Trust,cmbs,5,2026-11-24,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1702746,Morgan Stanley Bank of America Merrill Lynch Trust 2017-C33,cmbs,5,2026-12-02,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1703075,CFCRE 2017-C8 Mortgage Trust,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1704459,GS Mortgage Securities Trust 2017-GS6,cmbs,5,2026-11-23,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1705163,Morgan Stanley Capital I Trust 2017-H1,cmbs,5,2026-12-02,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1706060,UBS Commercial Mortgage Trust 2017-C1,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1706303,BANK 2017-BNK5,cmbs,5,2026-12-02,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1706403,DBJPM 2017-C6 Mortgage Trust,cmbs,5,2026-11-24,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1707817,Wells Fargo Commercial Mortgage Trust 2017-C38,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1708131,CSAIL 2017-C8 Commercial Mortgage Trust,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1709967,JPMCC Commercial Mortgage Securities Trust 2017-JP7,cmbs,5,2026-11-27,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1710261,BANK 2017-BNK6,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1710360,CD 2017-CD5 MORTGAGE TRUST,cmbs,6,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1710765,GS Mortgage Securities Trust 2017-GS7,cmbs,5,2026-11-23,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1710798,Wells Fargo Commercial Mortgage Trust 2017-C39,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1711142,UBS Commercial Mortgage Trust 2017-C2,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1713226,UBS Commercial Mortgage Trust 2017-C3,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1713393,CITIGROUP COMMERCIAL MORTGAGE TRUST 2017-B1,cmbs,6,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1714154,COMM 2017-COR2 Mortgage Trust,cmbs,5,2026-11-24,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1714679,BANK 2017-BNK7,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1715824,CITIGROUP COMMERCIAL MORTGAGE TRUST 2017-P8,cmbs,6,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1715846,Morgan Stanley Bank of America Merrill Lynch Trust 2017-C34,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1716186,JPMDB Commercial Mortgage Securities Trust 2017-C7,cmbs,5,2026-11-27,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1716187,Wells Fargo Commercial Mortgage Trust 2017-C40,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1716263,UBS Commercial Mortgage Trust 2017-C4,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1716602,CSAIL 2017-CX9 Commercial Mortgage Trust,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1718304,CITIGROUP COMMERCIAL MORTGAGE TRUST 2017-C4,cmbs,5,2026-11-25,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1718322,BANK 2017-BNK8,cmbs,5,2026-12-02,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1718483,GS Mortgage Securities Trust 2017-GS8,cmbs,5,2026-11-23,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1719195,UBS Commercial Mortgage Trust 2017-C5,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1719199,Wells Fargo Commercial Mortgage Trust 2017-C41,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1719959,CD 2017-CD6 Mortgage Trust,cmbs,5,2026-11-27,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1720474,CSAIL 2017-CX10 Commercial Mortgage Trust,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1720748,CCUBS Commercial Mortgage Trust 2017-C1,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1721373,BANK 2017-BNK9,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1721905,UBS Commercial Mortgage Trust 2017-C6,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1722194,Benchmark 2018-B1 Mortgage Trust,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1723291,Wells Fargo Commercial Mortgage Trust 2017-C42,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1723306,Morgan Stanley Capital I Trust 2017-HR2,cmbs,5,2026-12-02,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1724177,UBS Commercial Mortgage Trust 2017-C7,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1727836,UBS Commercial Mortgage Trust 2018-C8,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1728085,BANK 2018-BNK10,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1728339,BENCHMARK 2018-B2 Mortgage Trust,cmbs,5,2026-11-27,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1729832,Wells Fargo Commercial Mortgage Trust 2018-C43,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1731044,CITIGROUP COMMERCIAL MORTGAGE TRUST 2018-B2,cmbs,5,2026-11-25,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1731056,GS Mortgage Securities Trust 2018-GS9,cmbs,5,2026-11-23,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1731058,UBS Commercial Mortgage Trust 2018-C9,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1731627,BANK 2018-BNK11,cmbs,5,2026-12-02,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1732963,CSAIL 2018-CX11 Commercial Mortgage Trust,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1734103,BENCHMARK 2018-B3 COMMERCIAL MORTGAGE TRUST,cmbs,7,2026-12-11,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1735646,JPMDB Commercial Mortgage Securities Trust 2018-C8,cmbs,5,2026-11-27,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1735733,COMM 2018-COR3 Mortgage Trust,cmbs,5,2026-11-24,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1736659,Wells Fargo Commercial Mortgage Trust 2018-C44,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1736862,UBS Commercial Mortgage Trust 2018-C10,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1739423,BANK 2018-BNK12,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1740040,UBS Commercial Mortgage Trust 2018-C11,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1740450,CITIGROUP COMMERCIAL MORTGAGE TRUST 2018-C5,cmbs,5,2026-11-25,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1740849,Benchmark 2018-B4 Mortgage Trust,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1741690,Wells Fargo Commercial Mortgage Trust 2018-C45,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1742373,GS Mortgage Securities Trust 2018-GS10,cmbs,5,2026-11-23,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1742383,Morgan Stanley Capital I Trust 2018-H3,cmbs,5,2026-12-02,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1744707,BANK 2018-BNK13,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1744982,UBS Commercial Mortgage Trust 2018-C12,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1745511,CSAIL 2018-CX12 Commercial Mortgage Trust,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1745529,Benchmark 2018-B5 Mortgage Trust,cmbs,5,2026-11-27,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1746406,CD 2018-CD7 Mortgage Trust,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1748940,Wells Fargo Commercial Mortgage Trust 2018-C46,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1749360,UBS Commercial Mortgage Trust 2018-C13,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1749973,BANK 2018-BNK14,cmbs,5,2026-12-02,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1751743,Morgan Stanley Capital I Trust 2018-L1,cmbs,5,2026-12-02,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1751874,BENCHMARK 2018-B6 MORTGAGE TRUST,cmbs,5,2026-11-25,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1752363,DBGS 2018-C1 Mortgage Trust,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1752594,CSAIL 2018-C14 Commercial Mortgage Trust,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1753233,Wells Fargo Commercial Mortgage Trust 2018-C47,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1754913,BBCMS Mortgage Trust 2018-C2,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1756271,BANK 2018-BNK15,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1757018,Benchmark 2018-B7 Mortgage Trust,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1757925,CITIGROUP COMMERCIAL MORTGAGE TRUST 2018-C6,cmbs,5,2026-11-25,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1757928,Wells Fargo Commercial Mortgage Trust 2018-C48,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1758292,UBS Commercial Mortgage Trust 2018-C14,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1758882,Morgan Stanley Capital I Trust 2018-H4,cmbs,5,2026-12-02,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1758901,Benchmark 2018-B8 Mortgage Trust,cmbs,5,2026-11-27,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1760337,UBS Commercial Mortgage Trust 2018-C15,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1763001,Wells Fargo Commercial Mortgage Trust 2019-C49,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1763207,GS Mortgage Securities Trust 2019-GC38,cmbs,5,2026-11-23,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1763333,BANK 2019-BNK16,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1763501,JPMCC Commercial Mortgage Securities Trust 2019-COR4,cmbs,5,2026-11-23,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1763502,CSAIL 2019-C15 Commercial Mortgage Trust,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1764759,BENCHMARK 2019-B9 MORTGAGE TRUST,cmbs,6,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1766367,Benchmark 2019-B10 Mortgage Trust,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1766660,Morgan Stanley Capital I Trust 2019-L2,cmbs,5,2026-12-02,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1769322,UBS Commercial Mortgage Trust 2019-C16,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1769961,BANK 2019-BNK17,cmbs,5,2026-12-02,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1770373,Carvana Receivables Depositor LLC,autoloan,8,2026-11-17,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1770572,Wells Fargo Commercial Mortgage Trust 2019-C50,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1771200,CF 2019-CF1 Mortgage Trust,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1771501,GS Mortgage Securities Trust 2019-GC39,cmbs,5,2026-11-23,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1772527,BBCMS Mortgage Trust 2019-C3,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1773339,Morgan Stanley Capital I Trust 2019-H6,cmbs,5,2026-12-02,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1774801,JPMCC Commercial Mortgage Securities Trust 2019-COR5,cmbs,5,2026-11-23,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1774962,BANK 2019-BNK18,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1775756,Benchmark 2019-B11 Mortgage Trust,cmbs,5,2026-11-27,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1776086,CSAIL 2019-C16 Commercial Mortgage Trust,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1776721,Wells Fargo Commercial Mortgage Trust 2019-C51,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1778232,GS Mortgage Securities Trust 2019-GC40,cmbs,6,2026-11-23,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1778749,Morgan Stanley Capital I Trust 2019-H7,cmbs,5,2026-12-02,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1780131,BBCMS Mortgage Trust 2019-C4,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1780678,Wells Fargo Commercial Mortgage Trust 2019-C52,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1780859,BANK 2019-BNK19,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1781089,BENCHMARK 2019-B12 MORTGAGE TRUST,cmbs,6,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1782003,CD 2019-CD8 Mortgage Trust,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1783287,CITIGROUP COMMERCIAL MORTGAGE TRUST 2019-GC41,cmbs,5,2026-11-25,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1784958,BANK 2019-BNK20,cmbs,5,2026-12-02,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1785812,UBS Commercial Mortgage Trust 2019-C17,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1785881,Benchmark 2019-B13 Mortgage Trust,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1786008,CSAIL 2019-C17 Commercial Mortgage Trust,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1787000,GS Mortgage Securities Trust 2019-GC42,cmbs,5,2026-11-23,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1787001,CF 2019-CF2 Mortgage Trust,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1787490,BANK 2019-BNK21,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1789307,BANK 2019-BNK22,cmbs,5,2026-12-02,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1789356,Wells Fargo Commercial Mortgage Trust 2019-C53,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1789954,GS Mortgage Securities Trust 2019-GSA1,cmbs,5,2026-11-23,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1790013,Benchmark 2019-B14 Mortgage Trust,cmbs,5,2026-11-27,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1790441,BBCMS Mortgage Trust 2019-C5,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1791183,CITIGROUP COMMERCIAL MORTGAGE TRUST 2019-GC43,cmbs,5,2026-11-25,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1791239,Wells Fargo Commercial Mortgage Trust 2019-C54,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1791295,Morgan Stanley Capital I Trust 2019-L3,cmbs,5,2026-12-02,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1792157,COMM 2019-GC44 Mortgage Trust,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1792158,JPMDB Commercial Mortgage Securities Trust 2019-COR6,cmbs,5,2026-11-23,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1792414,BANK 2019-BNK23,cmbs,5,2026-12-02,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1792905,CSAIL 2019-C18 Commercial Mortgage Trust,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1793165,BANK 2019-BNK24,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1793651,BENCHMARK 2019-B15 MORTGAGE TRUST,cmbs,6,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1793744,CF 2019-CF3 Mortgage Trust,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1793856,UBS Commercial Mortgage Trust 2019-C18,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1794303,CITIGROUP COMMERCIAL MORTGAGE TRUST 2019-C7,cmbs,6,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1797056,BANK 2020-BNK25,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1797288,Benchmark 2020-B16 Mortgage Trust,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1797679,BBCMS Mortgage Trust 2020-C6,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1798388,GS Mortgage Securities Trust 2020-GC45,cmbs,5,2026-11-23,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1799385,Wells Fargo Commercial Mortgage Trust 2020-C55,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1799463,Morgan Stanley Capital I Trust 2020-L4,cmbs,5,2026-12-02,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1800294,CITIGROUP COMMERCIAL MORTGAGE TRUST 2020-GC46,cmbs,6,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1801338,Benchmark 2020-IG1 Mortgage Trust,cmbs,5,2026-11-27,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1802215,Benchmark 2020-B17 Mortgage Trust,cmbs,5,2026-11-27,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1803308,BANK 2020-BNK26,cmbs,5,2026-12-02,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1803702,CSAIL 2020-C19 Commercial Mortgage Trust,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1803858,Wells Fargo Commercial Mortgage Trust 2020-C56,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1806944,BANK 2020-BNK27,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1810050,GS Mortgage Securities Trust 2020-GC47,cmbs,5,2026-11-23,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1812604,BBCMS Mortgage Trust 2020-C7,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1814389,JPMDB Commercial Mortgage Securities Trust 2020-COR7,cmbs,5,2026-11-23,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1816147,Benchmark 2020-B18 Mortgage Trust,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1816861,Morgan Stanley Capital I Trust 2020-HR8,cmbs,5,2026-12-02,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1818254,DBJPM 2020-C9 Mortgage Trust,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1818654,Wells Fargo Commercial Mortgage Trust 2020-C57,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1821946,BENCHMARK 2020-B19 MORTGAGE TRUST,cmbs,6,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1822166,BANK 2020-BNK28,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1823722,BBCMS Mortgage Trust 2020-C8,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1824482,Benchmark 2020-B20 Mortgage Trust,cmbs,5,2026-11-27,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1827054,Wells Fargo Commercial Mortgage Trust 2020-C58,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1827183,Benchmark 2020-B21 Mortgage Trust,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1830315,BANK 2020-BNK29,cmbs,5,2026-12-02,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1832873,CSAIL 2021-C20 Commercial Mortgage Trust,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1832874,BANK 2020-BNK30,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1833522,GS Mortgage Securities Trust 2020-GSA2,cmbs,5,2026-11-23,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1833563,Benchmark 2020-B22 Mortgage Trust,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1840121,BANK 2021-BNK31,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1840644,BENCHMARK 2021-B23 MORTGAGE TRUST,cmbs,6,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1842012,Carvana Auto Receivables Trust 2021-N1,autoloan,2,2026-08-14,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1843627,Carvana Auto Receivables Trust 2021-P3,autoloan,5,2026-11-13,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1843643,Carvana Auto Receivables Trust 2021-N2,autoloan,5,2026-11-13,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1843653,Carvana Auto Receivables Trust 2021-N3,autoloan,5,2026-11-13,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1843657,Carvana Auto Receivables Trust 2021-P2,autoloan,5,2026-11-13,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1843823,BBCMS Mortgage Trust 2021-C9,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1844998,Benchmark 2021-B24 Mortgage Trust,cmbs,5,2026-11-27,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1845211,Carvana Auto Receivables Trust 2021-N4,autoloan,5,2026-11-13,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1845213,Carvana Auto Receivables Trust 2021-P4,autoloan,5,2026-11-13,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1848411,BANK 2021-BNK32,cmbs,5,2026-12-02,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1851115,Benchmark 2021-B25 Mortgage Trust,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1851817,WELLS FARGO COMMERCIAL MORTGAGE TRUST 2021-C59,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1856967,Morgan Stanley Capital I Trust 2021-L5,cmbs,5,2026-12-02,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1858289,Benchmark 2021-B26 Mortgage Trust,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1858865,BANK 2021-BNK33,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1861132,BMO Commercial Mortgage Securities LLC,cmbs,4,2026-12-07,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1862080,BENCHMARK 2021-B27 MORTGAGE TRUST,cmbs,6,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1863688,BANK 2021-BNK34,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1864196,BBCMS Mortgage Trust 2021-C10,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1866493,Morgan Stanley Capital I Trust 2021-L6,cmbs,5,2026-12-02,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1867467,WELLS FARGO COMMERCIAL MORTGAGE TRUST 2021-C60,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1871630,Benchmark 2021-B28 Mortgage Trust,cmbs,5,2026-11-27,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1872347,BANK 2021-BNK35,cmbs,5,2026-12-02,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1880187,Benchmark 2021-B29 Mortgage Trust,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1880921,BANK 2021-BNK36,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1881326,BBCMS Mortgage Trust 2021-C11,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1883246,Morgan Stanley Capital I Trust 2021-L7,cmbs,5,2026-12-02,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1885855,Benchmark 2021-B30 Mortgage Trust,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1889297,BANK 2021-BNK37,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1890433,Drive Auto Receivables Trust 2021-3,autoloan,6,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1890702,3650R 2021-PF1 Commercial Mortgage Trust,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1891774,Wells Fargo Commercial Mortgage Trust 2021-C61,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1891818,BBCMS Mortgage Trust 2021-C12,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1894714,BENCHMARK 2021-B31 MORTGAGE TRUST,cmbs,6,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1895116,GS Mortgage Securities Trust 2021-GSA3,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1895567,BANK 2021-BNK38,cmbs,5,2026-12-02,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1900454,Benchmark 2022-B32 Mortgage Trust,cmbs,5,2026-11-27,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1901814,BBCMS Mortgage Trust 2022-C14,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1902565,BANK 2022-BNK39,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1903688,BMO 2022-C1 Mortgage Trust,cmbs,6,2026-12-03,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1903753,Carvana Auto Receivables Trust 2022-P2,autoloan,5,2026-11-13,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1903756,Carvana Auto Receivables Trust 2022-P3,autoloan,5,2026-11-13,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1903763,Carvana Auto Receivables Trust 2022-P1,autoloan,5,2026-11-13,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1907059,Benchmark 2022-B33 Mortgage Trust,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1907569,BANK 2022-BNK40,cmbs,5,2026-12-02,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1907570,Exeter Automobile Receivables Trust 2022-1,autoloan,5,2026-12-01,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1910595,AmeriCredit Automobile Receivables Trust 2022-1,autoloan,4,2026-10-23,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1912509,Benchmark 2022-B34 Mortgage Trust,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1912724,Morgan Stanley Capital I Trust 2022-L8,cmbs,5,2026-12-02,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1913593,BBCMS Mortgage Trust 2022-C15,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1914281,Toyota Auto Receivables 2022-B Owner Trust,autoloan,1,2026-07-29,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1916018,Wells Fargo Commercial Mortgage Trust 2022-C62,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1920442,BANK 2022-BNK41,cmbs,5,2026-12-02,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1920761,Exeter Automobile Receivables Trust 2022-2,autoloan,5,2026-12-01,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1921064,BENCHMARK 2022-B35 MORTGAGE TRUST,cmbs,5,2026-11-25,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1924780,BBCMS Mortgage Trust 2022-C16,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1924870,Citigroup Commercial Mortgage Trust 2022-GC48,cmbs,5,2026-11-25,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1924957,Santander Drive Auto Receivables Trust 2022-3,autoloan,1,2026-07-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1926900,BANK 2022-BNK42,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1927678,Benchmark 2022-B36 Mortgage Trust,cmbs,5,2026-11-27,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1929381,AmeriCredit Automobile Receivables Trust 2022-2,autoloan,6,2026-12-18,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1931330,Exeter Automobile Receivables Trust 2022-3,autoloan,5,2026-12-01,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1932377,GM Financial Consumer Automobile Receivables Trust 2022-3,autoloan,1,2026-07-23,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1932485,Hyundai Auto Receivables Trust 2022-B,autoloan,1,2026-07-22,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1932997,BMO 2022-C2 Mortgage Trust,cmbs,6,2026-12-03,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1933877,Toyota Auto Receivables 2022-C Owner Trust,autoloan,5,2026-11-24,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1934479,CarMax Auto Owner Trust 2022-3,autoloan,2,2026-08-17,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1934902,Santander Drive Auto Receivables Trust 2022-4,autoloan,5,2026-11-16,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1935951,World Omni Auto Receivables Trust 2022-C,autoloan,4,2026-10-29,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1937096,BANK 2022-BNK43,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1937985,BBCMS Mortgage Trust 2022-C17,cmbs,6,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1938750,Exeter Automobile Receivables Trust 2022-4,autoloan,5,2026-12-01,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1941255,Santander Drive Auto Receivables Trust 2022-5,autoloan,6,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1941405,Nissan Auto Receivables 2022-B Owner Trust,autoloan,5,2026-11-19,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1942599,BMO 2022-C3 Mortgage Trust,cmbs,6,2026-12-03,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1943670,Santander Drive Auto Receivables Trust 2022-6,autoloan,6,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1944019,GM Financial Consumer Automobile Receivables Trust 2022-4,autoloan,3,2026-09-21,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1946318,Exeter Automobile Receivables Trust 2022-5,autoloan,5,2026-12-01,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1946375,Benchmark 2022-B37 Mortgage Trust,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1946472,ALLY AUTO RECEIVABLES TRUST 2022-2,autoloan,2,2026-08-20,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1946521,CarMax Auto Owner Trust 2022-4,autoloan,6,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1946790,Toyota Auto Receivables 2022-D Owner Trust,autoloan,5,2026-11-24,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1947426,Santander Drive Auto Receivables Trust 2022-7,autoloan,6,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1948175,3650R 2022-PF2 Commercial Mortgage Trust,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1949662,Hyundai Auto Receivables Trust 2022-C,autoloan,6,2026-12-17,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1950140,BBCMS Mortgage Trust 2022-C18,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1950141,BANK 2022-BNK44,cmbs,5,2026-12-02,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1950786,World Omni Auto Receivables Trust 2022-D,autoloan,5,2026-11-27,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1951118,Mercedes-Benz Auto Receivables Trust 2022-1,autoloan,5,2026-11-20,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1951264,Capital One Prime Auto Receivables Trust 2023-1,autoloan,6,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1951752,Ford Credit Auto Owner Trust 2022-D,,3,2026-09-16,
+1954336,ALLY AUTO RECEIVABLES TRUST 2022-3,autoloan,1,2026-07-22,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1954436,Exeter Automobile Receivables Trust 2022-6,autoloan,5,2026-12-01,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1955778,Toyota Auto Receivables 2023-A Owner Trust,autoloan,5,2026-11-24,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1957424,Mercedes-Benz Auto Receivables Trust 2023-1,autoloan,5,2026-11-20,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1957662,BMO 2023-C4 Mortgage Trust,cmbs,6,2026-12-03,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1957685,GM Financial Consumer Automobile Receivables Trust 2023-1,autoloan,6,2026-12-16,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1958501,BANK 2023-BNK45,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1959426,CarMax Auto Owner Trust 2023-1,autoloan,6,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2027304,BMO 2024-5C5 Mortgage Trust,cmbs,6,2026-12-03,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2082708,World Omni Select Auto Trust 2025-A,autoloan,5,2026-11-27,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2082903,Ford Credit Auto Owner Trust 2025-B,,6,2026-12-16,
+2027363,Hyundai Auto Receivables Trust 2024-B,autoloan,6,2026-12-17,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2082991,Volkswagen Auto Lease Trust 2025-B,autolease,5,2026-11-20,http://www.sec.gov/edgar/document/absee/autolease/assetdata
+2028411,Wells Fargo Commercial Mortgage Trust 2024-5C1,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2083722,CarMax Select Receivables Trust 2025-B,autoloan,6,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2084404,GM Financial Consumer Automobile Receivables Trust 2025-4,autoloan,6,2026-12-16,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1959508,World Omni Auto Receivables Trust 2023-A,autoloan,5,2026-11-27,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2084969,BANK5 2025-5YR17,cmbs,5,2026-11-27,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1959826,Santander Drive Auto Receivables Trust 2023-1,autoloan,6,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2085172,BMW Vehicle Lease Trust 2025-2,autolease,6,2026-12-09,http://www.sec.gov/edgar/document/absee/autolease/assetdata
+2086308,Wells Fargo Commercial Mortgage Trust 2025-C65,cmbs,6,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1961629,FIVE 2023-V1 Mortgage Trust,cmbs,5,2026-11-24,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2086449,Exeter Select Automobile Receivables Trust 2025-3,autoloan,5,2026-12-01,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1962487,Honda Auto Receivables 2023-1 Owner Trust,autoloan,1,2026-07-16,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2086742,Bridgecrest Lending Auto Securitization Trust 2025-4,autoloan,5,2026-11-16,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1963240,AmeriCredit Automobile Receivables Trust 2023-1,autoloan,6,2026-12-18,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2087069,World Omni Auto Receivables Trust 2025-D,autoloan,5,2026-11-27,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1963533,Harley-Davidson Motorcycle Trust 2023-A,autoloan,5,2026-11-24,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2087070,ALLY AUTO RECEIVABLES TRUST 2025- 1,autoloan,6,2026-12-17,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1964220,Santander Drive Auto Receivables Trust 2023-2,autoloan,6,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2089171,Honda Auto Receivables 2025-4 Owner Trust,autoloan,7,2026-12-16,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1964225,Exeter Automobile Receivables Trust 2023-1,,5,2026-12-01,
+2089470,Benchmark 2025-V18 Mortgage Trust,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1966002,Benchmark 2023-B38 Mortgage Trust,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2089663,Capital One Prime Auto Receivables Trust 2025-1,autoloan,6,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1966071,World Omni Select Auto Trust 2023-A,autoloan,5,2026-11-27,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2089777,CarMax Auto Owner Trust 2025-4,autoloan,6,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1966434,BBCMS Mortgage Trust 2023-C19,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2091562,Morgan Stanley Bank of America Merrill Lynch Trust 2025-5C2,cmbs,5,2026-12-02,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1967111,Ford Credit Auto Owner Trust 2023-A,,6,2026-12-16,
+2091664,BBCMS Mortgage Trust 2025-5C38,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1967945,BANK5 2023-5YR1,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2091679,Hyundai Auto Receivables Trust 2025-D,autoloan,6,2026-12-17,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2091790,Nissan Auto Receivables 2025-B Owner Trust,autoloan,5,2026-11-19,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2092528,Exeter Automobile Receivables Trust 2025-5,autoloan,5,2026-12-01,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2092555,Ford Credit Auto Owner Trust 2025-C,,6,2026-12-16,
+2093117,Benchmark 2025-V19 Mortgage Trust,cmbs,6,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2093119,Wells Fargo Commercial Mortgage Trust 2025-5C7,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2094373,Santander Drive Auto Receivables Trust 2025-4,autoloan,6,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2094950,CarMax Auto Owner Trust 2026-1,autoloan,6,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1968204,GM Financial Consumer Automobile Receivables Trust 2023-2,autoloan,6,2026-12-16,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1968583,Hyundai Auto Receivables Trust 2023-A,autoloan,6,2026-12-17,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1969339,CarMax Auto Owner Trust 2023-2,autoloan,6,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1969590,World Omni Auto Receivables Trust 2023-B,autoloan,5,2026-11-27,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1970781,Benchmark 2023-V2 Mortgage Trust,cmbs,5,2026-11-25,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1971902,Nissan Auto Receivables 2023-A Owner Trust,autoloan,5,2026-11-19,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2029255,CarMax Auto Owner Trust 2024-3,autoloan,6,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1972920,BMO 2023-C5 Mortgage Trust,cmbs,6,2026-12-03,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2029406,Nissan Auto Lease Trust 2024-B,autolease,5,2026-11-19,http://www.sec.gov/edgar/document/absee/autolease/assetdata
+1973043,Toyota Auto Receivables 2023-B Owner Trust,autoloan,5,2026-11-24,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2095374,Volkswagen Auto Loan Enhanced Trust 2025-2,autoloan,5,2026-11-20,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1974587,MSWF Commercial Mortgage Trust 2023-1,cmbs,5,2026-12-02,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2096187,BANK5 2025-5YR18,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1974820,Bridgecrest Auto Funding LLC,autoloan,63,2026-11-16,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1975195,Exeter Automobile Receivables Trust 2023-2,autoloan,5,2026-12-01,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1976111,Carvana Auto Receivables Trust 2026-P1,autoloan,5,2026-11-13,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1976562,Honda Auto Receivables 2023-2 Owner Trust,autoloan,7,2026-12-16,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1976946,Volkswagen Auto Loan Enhanced Trust 2023-1,autoloan,5,2026-11-20,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1977224,Ford Credit Auto Owner Trust 2023-B,,6,2026-12-16,
+1979069,GM Financial Consumer Automobile Receivables Trust 2023-3,autoloan,6,2026-12-16,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2029465,Bridgecrest Lending Auto Securitization Trust 2024-3,autoloan,5,2026-11-16,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1979451,Exeter Automobile Receivables Trust 2023-3,autoloan,5,2026-12-01,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2029490,World Omni Auto Receivables Trust 2024-C,autoloan,5,2026-11-27,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1979748,BANK5 2023-5YR2,cmbs,5,2026-12-02,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2029555,Honda Auto Receivables 2024-3 Owner Trust,autoloan,7,2026-12-16,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1979859,Benchmark 2023-B39 Mortgage Trust,cmbs,5,2026-11-25,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2029654,Ford Credit Auto Lease Trust 2024-B,,6,2026-12-16,
+1979860,BMW Vehicle Owner Trust 2023-A,autoloan,6,2026-12-09,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2029929,Wells Fargo Commercial Mortgage Trust 2024-C63,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1980330,Hyundai Auto Receivables Trust 2023-B,autoloan,6,2026-12-17,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2030072,BBCMS Mortgage Trust 2024-C28,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2030476,Benchmark 2024-V9 Mortgage Trust,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1980826,ALLY AUTO RECEIVABLES TRUST 2023-1,autoloan,6,2026-12-17,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2031161,Santander Drive Auto Receivables Trust 2024-4,autoloan,6,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1980857,CarMax Auto Owner Trust 2023-3,autoloan,6,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2032772,BANK5 2024-5YR9,cmbs,5,2026-11-27,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1981769,BBCMS 2023-C20,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2033250,Mercedes-Benz Auto Lease Trust 2024-B,autolease,5,2026-11-20,http://www.sec.gov/edgar/document/absee/autolease/assetdata
+2096965,Mercedes-Benz Auto Lease Trust 2026-A,,5,2026-11-20,
+1982178,Benchmark 2023-V3 Mortgage Trust,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2033494,BMW Vehicle Lease Trust 2024-2,autolease,6,2026-12-09,http://www.sec.gov/edgar/document/absee/autolease/assetdata
+2097938,BBCMS Mortgage Trust 2025-C39,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1982819,Santander Drive Auto Receivables Trust 2023-3,autoloan,6,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2098047,BANK 2025-BNK51,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2033569,GM Financial Automobile Leasing Trust 2024-3,autolease,6,2026-12-18,http://www.sec.gov/edgar/document/absee/autolease/assetdata
+1984199,Toyota Auto Receivables 2023-C Owner Trust,autoloan,5,2026-11-24,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2098810,BANK5 2025-5YR19,cmbs,5,2026-12-02,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2033921,Ford Credit Auto Owner Trust 2024-C,,6,2026-12-16,
+1984246,BMO 2023-5C1 Mortgage Trust,cmbs,6,2026-12-03,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2099048,GM Financial Consumer Automobile Receivables Trust 2026-1,autoloan,6,2026-12-16,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2034418,Benchmark 2024-V10 Mortgage Trust,cmbs,6,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1984262,BANK 2023-BNK46,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2099539,Toyota Auto Receivables 2026-A Owner Trust,autoloan,5,2026-11-24,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2034419,BMO 2024-5C6 Mortgage Trust,cmbs,6,2026-12-03,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2099540,Toyota Auto Receivables 2026-B Owner Trust,autoloan,5,2026-11-24,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1985449,Honda Auto Receivables 2023-3 Owner Trust,autoloan,7,2026-12-16,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2099541,Toyota Auto Receivables 2026-C Owner Trust,autoloan,7,2026-11-24,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1985684,BBCMS Mortgage Trust 2023-C21,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2099542,Toyota Auto Receivables 2026-D Owner Trust,autoloan,4,2026-11-24,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1986299,World Omni Auto Receivables Trust 2023-C,autoloan,5,2026-11-27,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2100562,GM Financial Automobile Leasing Trust 2026-1,autolease,6,2026-12-18,http://www.sec.gov/edgar/document/absee/autolease/assetdata
+1986424,Fifth Third Auto Trust 2023-1,autoloan,5,2026-11-23,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2100629,Ford Credit Auto Lease Trust 2026-A,,6,2026-12-16,
+1987418,Exeter Automobile Receivables Trust 2023-4,autoloan,5,2026-12-01,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2100818,Honda Auto Receivables 2026-1 Owner Trust,autoloan,7,2026-12-16,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1987419,BMO 2023-C6 Mortgage Trust,cmbs,6,2026-12-03,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2101434,Bridgecrest Lending Auto Securitization Trust 2026-1,autoloan,5,2026-11-16,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1987641,Santander Drive Auto Receivables Trust 2023-4,autoloan,6,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2101848,Exeter Automobile Receivables Trust 2026-1,autoloan,5,2026-12-01,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1987878,AmeriCredit Automobile Receivables Trust 2023-2,autoloan,6,2026-12-18,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2104049,BANK5 2026-5YR20,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2104134,Hyundai Auto Receivables Trust 2026-A,autoloan,6,2026-12-17,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1989332,Harley-Davidson Motorcycle Trust 2023-B,autoloan,5,2026-11-24,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2034427,Harley-Davidson Motorcycle Trust 2024-B,autoloan,5,2026-11-24,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2104367,World Omni Auto Receivables Trust 2026-A,autoloan,5,2026-11-27,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1991088,GM Financial Consumer Automobile Receivables Trust 2023-4,autoloan,6,2026-12-16,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2104401,BBCMS Mortgage Trust 2026-5C40,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2034721,BBCMS Mortgage Trust 2024-5C29,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1991192,Benchmark 2023-B40 Mortgage Trust,cmbs,5,2026-11-27,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2104651,CarMax Select Receivables Trust 2026-A,autoloan,6,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2035124,Ally Auto Receivables Trust 2024-2,autoloan,6,2026-12-17,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2105816,Nissan Auto Lease Trust 2026-A,autolease,5,2026-11-19,http://www.sec.gov/edgar/document/absee/autolease/assetdata
+1991524,BANK5 2023-5YR3,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2105961,Santander Drive Auto Receivables Trust 2026-1,autoloan,6,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1992084,Benchmark 2023-V4 Mortgage Trust,cmbs,5,2026-11-25,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2106400,Benchmark 2026-V20 Mortgage Trust,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1992483,Capital One Prime Auto Receivables Trust 2023-2,autoloan,6,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2107796,Wells Fargo Commercial Mortgage Trust 2026-5C8,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2108968,Nomura Commercial Asset Depositor Co LLC,cmbs,1,2026-12-04,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1993328,Bridgecrest Lending Auto Securitization Trust 2023-1,autoloan,5,2026-11-16,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2109197,Wells Fargo Commercial Mortgage Trust 2026-C66,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1993879,Santander Drive Auto Receivables Trust 2023-5,autoloan,6,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2109998,Benchmark 2026-V21 Mortgage Trust,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1993977,Mercedes-Benz Auto Receivables Trust 2023-2,autoloan,5,2026-11-20,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2110410,Benchmark 2026-B42 Mortgage Trust,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1994222,Toyota Auto Receivables 2023-D Owner Trust,autoloan,5,2026-11-24,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1994342,BBCMS Mortgage Trust 2023-C22,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2111093,World Omni Automobile Lease Securitization Trust 2026-A,autolease,5,2026-11-27,http://www.sec.gov/edgar/document/absee/autolease/assetdata
+1994754,BMO 2023-5C2 Mortgage Trust,cmbs,6,2026-12-03,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1994845,World Omni Auto Receivables Trust 2023-D,autoloan,5,2026-11-27,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2111835,Ally Auto Receivables Trust 2026-1,autoloan,6,2026-12-17,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1995403,Nissan Auto Receivables 2023-B Owner Trust,autoloan,5,2026-11-19,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2113024,Ford Credit Auto Owner Trust 2026-A,,6,2026-12-16,
+1995430,CarMax Auto Owner Trust 2023-4,autoloan,6,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1995500,BMO 2023-C7 Mortgage Trust,cmbs,6,2026-12-03,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2114382,Exeter Automobile Receivables Trust 2026-2,autoloan,5,2026-12-01,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1996001,BANK5 2023-5YR4,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2115349,Volkswagen Auto Lease Trust 2026-A,autolease,5,2026-11-20,http://www.sec.gov/edgar/document/absee/autolease/assetdata
+1996308,Honda Auto Receivables 2023-4 Owner Trust,autoloan,7,2026-12-16,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1996670,Exeter Automobile Receivables Trust 2023-5,autoloan,5,2026-12-01,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2115657,Mercedes-Benz Auto Receivables Trust 2026-1,autoloan,5,2026-11-20,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1996910,Hyundai Auto Receivables Trust 2023-C,autoloan,6,2026-12-17,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2116462,GM Financial Consumer Automobile Receivables Trust 2026-2,autoloan,6,2026-12-16,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1998124,Volkswagen Auto Loan Enhanced Trust 2023-2,autoloan,5,2026-11-20,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2116726,BANK5 2026-5YR21,cmbs,5,2026-11-27,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1998392,BBCMS Mortgage Trust 2023-5C23,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1998559,Ford Credit Auto Owner Trust 2023-C,,6,2026-12-16,
+2117307,CarMax Auto Owner Trust 2026-2,autoloan,6,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1998822,Mercedes-Benz Auto Receivables Trust 2024-1,autoloan,5,2026-11-20,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1999133,Santander Drive Auto Receivables Trust 2023-6,autoloan,6,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2119372,BMW Vehicle Lease Trust 2026-1,autolease,6,2026-12-09,http://www.sec.gov/edgar/document/absee/autolease/assetdata
+1999511,Carvana Auto Receivables Trust 2026-P3,autoloan,7,2026-11-13,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2120825,GM Financial Automobile Leasing Trust 2026-2,autolease,6,2026-12-18,http://www.sec.gov/edgar/document/absee/autolease/assetdata
+1999550,Carvana Auto Receivables Trust 2026-P4,autoloan,4,2026-11-17,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2121064,Bridgecrest Lending Auto Securitization Trust 2026-2,autoloan,5,2026-11-16,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1999583,Nissan Auto Lease Trust 2024-A,autolease,1,2026-07-22,http://www.sec.gov/edgar/document/absee/autolease/assetdata
+1999671,Carvana Auto Receivables Trust 2024-P2,autoloan,5,2026-11-13,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2121298,Benchmark 2026-B43 Mortgage Trust,cmbs,6,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+1999854,Carvana Auto Receivables Trust 2024-P4,autoloan,5,2026-11-13,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2123682,Honda Auto Receivables 2026-2 Owner Trust,autoloan,7,2026-12-16,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+1999855,Carvana Auto Receivables Trust 2026-P2,autoloan,5,2026-11-13,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2126256,Porsche Innovative Lease Owner Trust 2026-1,autolease,5,2026-11-24,http://www.sec.gov/edgar/document/absee/autolease/assetdata
+1999856,Carvana Auto Receivables Trust 2024-P3,autoloan,5,2026-11-13,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2126766,Benchmark 2026-V22 Mortgage Trust,cmbs,6,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2002215,MSWF Commercial Mortgage Trust 2023-2,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2128465,World Omni Auto Receivables Trust 2026-B,autoloan,5,2026-11-27,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2002262,Toyota Auto Receivables 2024-A Owner Trust,autoloan,5,2026-11-24,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2128772,Exeter Select Automobile Receivables Trust 2026-1,autoloan,5,2026-12-01,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2003007,GM Financial Consumer Automobile Receivables Trust 2024-1,autoloan,6,2026-12-16,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2128774,BMO 2026-5C15 Mortgage Trust,cmbs,5,2026-12-03,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2003263,CarMax Auto Owner Trust 2024-1,autoloan,6,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2130293,Nissan Auto Receivables 2026-A Owner Trust,autoloan,5,2026-11-19,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2004812,Santander Drive Auto Receivables Trust 2024-1,autoloan,6,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2130435,BBCMS Mortgage Trust 2026-5C41,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2004982,Benchmark 2024-V5 Mortgage Trust,cmbs,5,2026-11-24,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2005087,Exeter Automobile Receivables Trust 2024-1,autoloan,5,2026-12-01,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2132838,Exeter Automobile Receivables Trust 2026-3,autoloan,5,2026-12-01,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2133003,Wells Fargo Commercial Mortgage Trust 2026-5C9,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2006016,BANK5 2024-5YR5,cmbs,5,2026-12-02,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2134743,BANK5 2026-5YR22,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2006370,BBCMS Mortgage Trust 2024-C24,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2134864,JPMF1 Multifamily Mortgage Trust 2026-FX1,cmbs,5,2026-11-27,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2006440,BMO 2024-5C3 Mortgage Trust,cmbs,6,2026-12-03,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2135188,Hyundai Auto Receivables Trust 2026-B,,8,2026-12-17,
+2006652,GM Financial Automobile Leasing Trust 2024-1,autolease,1,2026-07-24,http://www.sec.gov/edgar/document/absee/autolease/assetdata
+2135998,BBCMS Mortgage Trust 2026-5C42,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2035264,Nissan Auto Receivables 2024-B Owner Trust,autoloan,5,2026-11-19,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2136440,Wells Fargo Commercial Mortgage Trust 2026-5C10,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2006654,BMW Vehicle Lease Trust 2024-1,autolease,1,2026-07-07,http://www.sec.gov/edgar/document/absee/autolease/assetdata
+2136643,BMO 2026-5C16 Mortgage Trust,cmbs,4,2026-12-03,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2006743,Bridgecrest Lending Auto Securitization Trust 2024-1,autoloan,5,2026-11-16,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2137261,CarMax Select Receivables Trust 2026-B,autoloan,6,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2006933,Ford Credit Auto Lease Trust 2024-A,,2,2026-08-18,
+2137917,Ford Credit Auto Owner Trust 2026-B,,6,2026-12-16,
+2007987,World Omni Auto Receivables Trust 2024-A,autoloan,5,2026-11-27,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2138709,BANK 2026-BNK52,cmbs,4,2026-12-02,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2138743,GM Financial Consumer Automobile Receivables Trust 2026-3,autoloan,7,2026-12-16,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2008953,Honda Auto Receivables 2024-1 Owner Trust,autoloan,7,2026-12-16,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2009921,Drive Auto Receivables Trust 2024-1,autoloan,6,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2010413,ALLY AUTO RECEIVABLES TRUST 2024-1,autoloan,6,2026-12-17,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2010414,Volkswagen Auto Lease Trust 2024-A,autolease,4,2026-10-20,http://www.sec.gov/edgar/document/absee/autolease/assetdata
+2035303,Exeter Automobile Receivables Trust 2024-5,autoloan,5,2026-12-01,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2010834,Hyundai Auto Receivables Trust 2024-A,autoloan,6,2026-12-17,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2036081,Drive Auto Receivables Trust 2024-2,autoloan,6,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2012263,BMO 2024-C8 Mortgage Trust,cmbs,7,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2138886,Bridgecrest Lending Auto Securitization Trust 2026-3,autoloan,6,2026-11-16,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2036193,BANK 2024-BNK48,cmbs,5,2026-12-02,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2012265,Benchmark 2024-V6 Mortgage Trust,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2140699,World Omni Select Auto Trust 2026-A,autoloan,5,2026-11-27,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2036780,GM Financial Consumer Automobile Receivables Trust 2024-4,autoloan,6,2026-12-16,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2012481,BANK5 2024-5YR8,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2140978,BANK5 2026-5YR23,cmbs,4,2026-12-02,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2141529,Nissan Auto Lease Trust 2026-B,autolease,6,2026-11-19,http://www.sec.gov/edgar/document/absee/autolease/assetdata
+2012786,Toyota Auto Receivables 2024-B Owner Trust,autoloan,5,2026-11-24,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2036936,Toyota Auto Receivables 2024-D Owner Trust,autoloan,5,2026-11-24,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2142044,CarMax Auto Owner Trust 2026-3,autoloan,7,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2013062,Exeter Automobile Receivables Trust 2024-2,autoloan,5,2026-12-01,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2036955,Bridgecrest Lending Auto Securitization Trust 2024-4,autoloan,5,2026-11-16,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2142914,GM Financial Automobile Leasing Trust 2026-3,autolease,6,2026-12-18,http://www.sec.gov/edgar/document/absee/autolease/assetdata
+2013825,BBCMS Mortgage Trust 2024-5C25,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2143199,Citigroup Commercial Mortgage Trust 2026-MFAM1,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2037111,BANK5 2024-5YR10,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2013919,GM Financial Consumer Automobile Receivables Trust 2024-2,autoloan,6,2026-12-16,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2143474,BMW Vehicle Owner Trust 2026-A,autoloan,5,2026-12-09,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2037227,Hyundai Auto Receivables Trust 2024-C,autoloan,6,2026-12-17,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2014176,Ford Credit Auto Owner Trust 2024-A,,6,2026-12-16,
+2143476,Honda Auto Receivables 2026-3 Owner Trust,autoloan,7,2026-12-16,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2037519,CarMax Auto Owner Trust 2024-4,autoloan,6,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2144097,Ford Credit Auto Lease Trust 2026-B,,7,2026-12-16,
+2015719,World Omni Automobile Lease Securitization Trust 2024-A,autolease,5,2026-11-27,http://www.sec.gov/edgar/document/absee/autolease/assetdata
+2037549,Honda Auto Receivables 2024-4 Owner Trust,autoloan,7,2026-12-16,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2145539,Morgan Stanley Bank of America Merrill Lynch Trust 2026-C36,cmbs,4,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2016125,BMO 2024-5C4 Mortgage Trust,cmbs,6,2026-12-03,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2145996,D2-Natixis Multifamily Mortgage Trust 2026-M1,cmbs,4,2026-11-25,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2037952,Carvana Auto Receivables Trust 2025-P4,autoloan,5,2026-11-13,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2146760,World Omni Auto Receivables Trust 2026-C,autoloan,4,2026-11-27,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2016841,Benchmark 2024-V7 Mortgage Trust,cmbs,5,2026-11-25,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2147611,GM Financial Consumer Automobile Receivables Trust 2026-4,autoloan,4,2026-12-16,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2016902,GM Financial Automobile Leasing Trust 2024-2,autolease,4,2026-10-23,http://www.sec.gov/edgar/document/absee/autolease/assetdata
+2148615,Benchmark 2026-V23 Mortgage Trust,cmbs,4,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2037953,Carvana Auto Receivables Trust 2025-P3,autoloan,5,2026-11-13,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2037955,Carvana Auto Receivables Trust 2025-P2,autoloan,5,2026-11-13,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2016948,CarMax Auto Owner Trust 2024-2,autoloan,6,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2148771,BANK5 2026-5YR24,cmbs,4,2026-12-02,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2016973,Mercedes-Benz Auto Lease Trust 2024-A,autolease,6,2026-11-20,http://www.sec.gov/edgar/document/absee/autolease/assetdata
+2037956,Carvana Auto Receivables Trust 2025-P1,autoloan,5,2026-11-13,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2017611,Harley-Davidson Motorcycle Trust 2024-A,autoloan,5,2026-11-24,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2149768,Porsche Financial Auto Securitization Trust 2026-1,autoloan,2,2026-12-03,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2038432,BMO 2024-C10 Mortgage Trust,cmbs,27,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2017898,BANK5 Trust 2024-5YR6,cmbs,5,2026-11-27,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2017943,Nissan Auto Receivables 2024-A Owner Trust,autoloan,5,2026-11-19,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2038433,BMO 2024-5C7 Mortgage Trust,cmbs,6,2026-12-03,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2018148,Bridgecrest Lending Auto Securitization Trust 2024-2,autoloan,5,2026-11-16,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2039227,Santander Drive Auto Receivables Trust 2024-5,autoloan,6,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2018245,Santander Drive Auto Receivables Trust 2024-2,autoloan,6,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2039534,Capital One Prime Auto Receivables Trust 2024-1,autoloan,6,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2019551,Honda Auto Receivables 2024-2 Owner Trust,autoloan,7,2026-12-16,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2039535,Benchmark 2024-V11 Mortgage Trust,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2020017,BBCMS Mortgage Trust 2024-C26,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2039612,BBCMS Mortgage Trust 2024-C30,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2020251,AmeriCredit Automobile Receivables Trust 2024-1,autoloan,6,2026-12-18,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2039768,Wells Fargo Commercial Mortgage Trust 2024-5C2,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2021010,Exeter Automobile Receivables Trust 2024-3,autoloan,5,2026-12-01,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2041680,BANK5 2024-5YR11,cmbs,5,2026-12-02,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2021535,World Omni Auto Receivables Trust 2024-B,autoloan,5,2026-11-27,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2042453,Ford Credit Auto Owner Trust 2024-D,,6,2026-12-16,
+2021594,BMW Vehicle Owner Trust 2024-A,autoloan,6,2026-12-09,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2043149,Volkswagen Auto Loan Enhanced Trust 2024-1,autoloan,5,2026-11-20,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2022503,BANK5 2024-5YR7,cmbs,5,2026-12-02,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2044180,BBCMS Mortgage Trust 2024-5C31,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2022685,BBCMS Mortgage Trust 2024-5C27,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2044491,BANK5 2024-5YR12,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2023106,BANK 2024-BNK47,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2044492,Mercedes-Benz Auto Receivables Trust 2025-1,autoloan,5,2026-11-20,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2023756,Ford Credit Auto Owner Trust 2024-B,,6,2026-12-16,
+2044614,BMO 2024-5C8 Mortgage Trust,cmbs,6,2026-12-03,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2024274,Benchmark 2024-V8 Mortgage Trust,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2024522,Santander Drive Auto Receivables Trust 2024-3,autoloan,6,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2044630,Benchmark 2024-V12 Mortgage Trust,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2024812,BMO 2024-C9 Mortgage Trust,cmbs,6,2026-12-03,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2046523,World Omni Auto Receivables Trust 2025-A,autoloan,5,2026-11-27,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2025329,CarMax Select Receivables Trust 2024-A,autoloan,6,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2026197,GM Financial Consumer Automobile Receivables Trust 2024-3,autoloan,6,2026-12-16,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2047316,GM Financial Consumer Automobile Receivables Trust 2025-1,autoloan,6,2026-12-16,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2026417,Exeter Automobile Receivables Trust 2024-4,autoloan,5,2026-12-01,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2047317,Wells Fargo Commercial Mortgage Trust 2025-5C3,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2026491,World Omni Select Auto Trust 2024-A,autoloan,5,2026-11-27,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2047571,Toyota Auto Receivables 2025-A Owner Trust,autoloan,5,2026-11-24,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2026605,Toyota Auto Receivables 2024-C Owner Trust,autoloan,5,2026-11-24,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2149906,Capital One Prime Auto Receivables Trust 2026-1,autoloan,7,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2047638,BANK5 2025-5YR13,cmbs,5,2026-11-27,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2149941,Volkswagen Auto Lease Trust 2026-B,autolease,4,2026-11-20,http://www.sec.gov/edgar/document/absee/autolease/assetdata
+2048804,BMO 2025-5C9 Mortgage Trust,cmbs,6,2026-12-03,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2150254,Exeter Automobile Receivables Trust 2026-4,autoloan,4,2026-12-01,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2048913,Ford Credit Auto Lease Trust 2025-A,,6,2026-12-16,
+2150706,CarMax Auto Owner Trust 2026-4,autoloan,4,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2049300,BBCMS Mortgage Trust 2025-C32,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2150707,CarMax Select Receivables Trust 2026-C,autoloan,4,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2151096,Hyundai Auto Receivables Trust 2026-C,autoloan,9,2026-12-17,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2049336,BMW Vehicle Owner Trust 2025-A,autoloan,7,2026-12-09,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2151184,Bridgecrest Lending Auto Securitization Trust 2026-4,autoloan,2,2026-11-16,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2049366,GM Financial Automobile Leasing Trust 2025-1,autolease,6,2026-12-18,http://www.sec.gov/edgar/document/absee/autolease/assetdata
+2151670,Mercedes-Benz Auto Lease Trust 2026-B,autolease,3,2026-11-20,http://www.sec.gov/edgar/document/absee/autolease/assetdata
+2049379,Exeter Automobile Receivables Trust 2025-1,autoloan,5,2026-12-01,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2152109,Ford Credit Auto Owner Trust 2026-C,,5,2026-12-16,
+2049534,Benchmark 2025-V13 Mortgage Trust,cmbs,6,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2152423,BBCMS Mortgage Trust 2026-M1,cmbs,3,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2049715,CarMax Auto Owner Trust 2025-1,autoloan,6,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2153060,Benchmark 2026-V24 Mortgage Trust,cmbs,1,2026-10-26,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2049903,Santander Drive Auto Receivables Trust 2025-1,autoloan,6,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2050168,Bridgecrest Lending Auto Securitization Trust 2025-1,autoloan,5,2026-11-16,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2050756,Nissan Auto Lease Trust 2025-A,autolease,5,2026-11-19,http://www.sec.gov/edgar/document/absee/autolease/assetdata
+2051421,BMO 2025-C11 Mortgage Trust,cmbs,6,2026-12-03,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2052479,Honda Auto Receivables 2025-1 Owner Trust,autoloan,7,2026-12-16,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2053102,Wells Fargo Commercial Mortgage Trust 2025-C64,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2054483,Volkswagen Auto Loan Enhanced Trust 2025-1,autoloan,5,2026-11-20,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2055003,BBCMS Mortgage Trust 2025-5C33,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2055936,Santander Drive Auto Receivables Trust 2025-2,autoloan,6,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2056104,Hyundai Auto Receivables Trust 2025-A,autoloan,6,2026-12-17,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2056235,World Omni Automobile Lease Securitization Trust 2025-A,autolease,5,2026-11-27,http://www.sec.gov/edgar/document/absee/autolease/assetdata
+2056663,Benchmark 2025-V14 Mortgage Trust,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2056713,Morgan Stanley Bank of America Merrill Lynch Trust 2025-5C1,cmbs,5,2026-12-02,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2153094,Nissan Auto Receivables 2026-B Owner Trust,autoloan,4,2026-11-19,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2153325,BMW Vehicle Lease Trust 2026-2,autolease,3,2026-12-09,http://www.sec.gov/edgar/document/absee/autolease/assetdata
+2056803,Exeter Automobile Receivables Trust 2025-2,autoloan,5,2026-12-01,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2057342,Ford Credit Auto Owner Trust 2025-A,,6,2026-12-16,
+2057363,BMO 2025-5C10 Mortgage Trust,cmbs,6,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2153522,Exeter Select Automobile Receivables Trust 2026-2,autoloan,3,2026-12-01,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2057719,CarMax Select Receivables Trust 2025-A,autoloan,6,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2153909,BBCMS Mortgage Trust 2026-5C43,cmbs,2,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2155221,Benchmark 2026-V25 Mortgage Trust,cmbs,2,2026-11-25,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2058145,BANK 2025-BNK49,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2058316,Toyota Auto Receivables 2025-B Owner Trust,autoloan,5,2026-11-24,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2155223,BMO 2026-5C17 Mortgage Trust,cmbs,1,2026-12-07,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2158812,AXDB 2026-MULT1 Mortgage Trust,cmbs,2,2026-10-21,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2059166,Bridgecrest Lending Auto Securitization Trust 2025-2,autoloan,5,2026-11-16,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2159090,World Omni Auto Receivables Trust 2026-D,autoloan,2,2026-11-02,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2159643,BANK5 2026-5YR25,cmbs,1,2026-11-17,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2059498,BANK5 2025-5YR14,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2160077,Hyundai Auto Receivables Trust 2026-D,autoloan,5,2026-12-17,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2060535,GM Financial Consumer Automobile Receivables Trust 2025-2,autoloan,6,2026-12-16,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2160315,Benchmark 2026-B44 Mortgage Trust,cmbs,1,2026-11-03,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2160547,Nissan Auto Lease Trust 2026-C,autolease,2,2026-11-06,http://www.sec.gov/edgar/document/absee/autolease/assetdata
+2060542,Benchmark 2025-V15 Mortgage Trust,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2161311,VOLKSWAGEN AUTO LEASE TRUST 2026-C,autolease,1,2026-11-04,http://www.sec.gov/edgar/document/absee/autolease/assetdata
+2060845,Benchmark 2025-V16 Mortgage Trust,cmbs,6,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2161415,Honda Auto Receivables 2026-4 Owner Trust,autoloan,4,2026-12-16,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2061324,Exeter Select Automobile Receivables Trust 2025-1,autoloan,5,2026-12-01,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2161829,Citigroup Commercial Mortgage Trust 2026-MFAM2,cmbs,1,2026-12-07,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2061325,BBCMS Mortgage Trust 2025-5C34,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2162931,Exeter Automobile Receivables Trust 2026-5,autoloan,1,2026-12-02,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2163490,Ford Credit Auto Lease Trust 2026-C,,3,2026-12-16,
+2061777,GM Financial Automobile Leasing Trust 2025-2,autolease,6,2026-12-18,http://www.sec.gov/edgar/document/absee/autolease/assetdata
+2167004,BANK 2026-BNK53,cmbs,1,2026-12-08,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2061838,BMO 2025-C13 Mortgage Trust,cmbs,6,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2167696,nmr 2026-nv1 commercial mortgage trust,cmbs,1,2026-12-04,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2061839,BMO 2025-C12 Mortgage Trust,cmbs,7,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2168148,BBCMS Mortgage Trust 2026-5C44,cmbs,1,2026-12-08,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2061932,BMO 2026-C14 Mortgage Trust,cmbs,6,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2168252,Morgan Stanley Capital I Trust 2026-MLTI1,cmbs,1,2026-12-08,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+890975,AMERICAN HONDA RECEIVABLES LLC,autoloan,103,2026-12-16,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2061933,BMO 2025-5C13 Mortgage Trust,cmbs,6,2026-12-03,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2061934,BMO 2025-5C12 Mortgage Trust,cmbs,6,2026-12-03,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2061936,BMO 2025-5C11 Mortgage Trust,cmbs,6,2026-12-03,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2062789,Honda Auto Receivables 2025-2 Owner Trust,autoloan,7,2026-12-16,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2062966,BANK 2025-BNK50,cmbs,5,2026-11-27,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2063009,BMO 2026-C15 Mortgage Trust,cmbs,6,2026-12-11,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2063015,BMO 2026-5C14 Mortgage Trust,cmbs,6,2026-12-03,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2063020,Wells Fargo Commercial Mortgage Trust 2025-5C4,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2063021,Wells Fargo Commercial Mortgage Trust 2025-5C5,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2063065,Benchmark 2025-V17 Mortgage Trust,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2063141,Toyota Auto Receivables 2025-D Owner Trust,autoloan,5,2026-11-24,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2063142,Toyota Auto Receivables 2025-C Owner Trust,autoloan,5,2026-11-24,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2063629,Nissan Auto Receivables 2025-A Owner Trust,autoloan,5,2026-11-19,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2063979,CarMax Auto Owner Trust 2025-2,autoloan,6,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2064615,Mercedes-Benz Auto Lease Trust 2025-A,autolease,5,2026-11-20,http://www.sec.gov/edgar/document/absee/autolease/assetdata
+2065415,World Omni Auto Receivables Trust 2025-B,autoloan,5,2026-11-27,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2066712,Harley Davidson Motorcycle Trust 2025-A,autoloan,5,2026-11-24,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2067124,Exeter Automobile Receivables Trust 2025-3,autoloan,5,2026-12-01,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2067195,Morgan Stanley Bank of America Merrill Lynch Trust 2025-C35,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2067387,DRIVE AUTO RECEIVABLES TRUST 2025-1,autoloan,6,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2069400,BMW Vehicle Lease Trust 2025-1,autolease,6,2026-12-09,http://www.sec.gov/edgar/document/absee/autolease/assetdata
+2069716,Hyundai Auto Receivables Trust 2025-B,autoloan,6,2026-12-17,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2070161,Volkswagen Auto Lease Trust 2025-A,autolease,5,2026-11-20,http://www.sec.gov/edgar/document/absee/autolease/assetdata
+2071240,GM Financial Consumer Automobile Receivables Trust 2025-3,autoloan,6,2026-12-16,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2071585,Nissan Auto Lease Trust 2025-B,autolease,5,2026-11-19,http://www.sec.gov/edgar/document/absee/autolease/assetdata
+2071746,BANK5 2025-5YR15,cmbs,5,2026-12-02,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2073963,Exeter Select Automobile Receivables Trust 2025-2,autoloan,5,2026-12-01,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2074129,GM Financial Automobile Leasing Trust 2025-3,autolease,6,2026-12-18,http://www.sec.gov/edgar/document/absee/autolease/assetdata
+2074530,CarMax Auto Owner Trust 2025-3,autoloan,6,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2074653,BBCMS Mortgage Trust 2025-C35,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2074794,World Omni Auto Receivables Trust 2025-C,autoloan,5,2026-11-27,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2075635,Santander Drive Auto Receivables Trust 2025-3,autoloan,6,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2075766,Bridgecrest Lending Auto Securitization Trust 2025-3,autoloan,5,2026-11-16,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2076111,BBCMS Mortgage Trust 2025-5C36,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2076811,Ford Credit Auto Lease Trust 2025-B,,6,2026-12-16,
+2077602,Honda Auto Receivables 2025-3 Owner Trust,autoloan,7,2026-12-16,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2077702,BBCMS Mortgage Trust 2025-5C37,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2077898,Wells Fargo Commercial Mortgage Trust 2025-5C6,cmbs,5,2026-12-01,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2078220,Exeter Automobile Receivables Trust 2025-4,autoloan,5,2026-12-01,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2078775,BANK5 2025-5YR16,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2079358,Mercedes-Benz Auto Lease Trust 2025-B,autolease,5,2026-11-20,http://www.sec.gov/edgar/document/absee/autolease/assetdata
+2080258,Benchmark 2025-B41 Mortgage Trust,cmbs,5,2026-11-30,http://www.sec.gov/edgar/document/absee/cmbs/assetdata
+2082136,DRIVE AUTO RECEIVABLES TRUST 2025-2,autoloan,6,2026-12-15,http://www.sec.gov/edgar/document/absee/autoloan/assetdata
+2082419,Hyundai Auto Receivables Trust 2025-C,autoloan,6,2026-12-17,http://www.sec.gov/edgar/document/absee/autoloan/assetdata

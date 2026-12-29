@@ -1,0 +1,50 @@
+side,line_item,amount
+collected,Interest Paid or Advanced,6158695.38
+distributed,Master Servicing Fee,8662.37
+collected,Interest Reductions due to Nonrecoverability Determination,0.0
+distributed,Certificate Administrator Fee,7622.28
+collected,Interest Adjustments,0.0
+distributed,Trustee Fee,0.0
+collected,Deferred Interest,0.0
+distributed,CREFC® Intellectual Property Royalty License Fee,464.77
+collected,ARD Interest,0.0
+distributed,Operating Advisor Fee,1106.16
+collected,Net Prepayment Interest Excess / (Shortfall),0.0
+distributed,Asset Representations Reviewer Fee,213.8
+collected,Extension Interest,0.0
+collected,Interest Reserve Withdrawal,0.0
+collected,Total Interest Collected,6158695.38
+distributed,Total Fees,18069.39
+collected,Scheduled Principal,97407.09
+distributed,Reimbursement for Interest on Advances,19.23
+distributed,ASER Amount,0.0
+collected,Principal Prepayments,0.0
+distributed,Special Servicing Fees (Monthly),5000.0
+collected,Collection of Principal after Maturity Date,0.0
+distributed,Special Servicing Fees (Liquidation),0.0
+collected,Recoveries From Liquidations and Insurance Proceeds,0.0
+distributed,Special Servicing Fees (Work Out),0.0
+collected,Excess of Prior Principal Amounts Paid,0.0
+distributed,Legal Fees,0.0
+collected,Curtailments,0.0
+distributed,Rating Agency Expenses,0.0
+collected,Principal Adjustments,0.0
+distributed,Taxes Imposed on Trust Fund,0.0
+collected,Non-Recoverable Advances,0.0
+collected,Workout Delayed Reimbursement Amounts,0.0
+collected,Other Expenses,0.0
+collected,Total Principal Collected,97407.09
+distributed,Total Expenses/Reimbursements,5019.23
+collected,Interest Reserve Deposit,0.0
+collected,Prepayment Penalties / Yield Maintenance,0.0
+distributed,Interest Distribution,6135606.79
+collected,Gain on Sale / Excess Liquidation Proceeds,0.0
+distributed,Principal Distribution,97407.09
+collected,Borrower Option Extension Fees,0.0
+distributed,Prepayment Penalties / Yield Maintenance,0.0
+collected,Initial Interest Deposit Amount,0.0
+distributed,Borrower Option Extension Fees,0.0
+collected,Total Other Collected,0.0
+distributed,Total Payments to Certificateholders and Others,6233013.88
+collected,Total Funds Collected,6256102.47
+distributed,Total Funds Distributed,6256102.5

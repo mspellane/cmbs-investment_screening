@@ -1,0 +1,31 @@
+SOURCE - BANK 2017-BNK9 (issuing entity CIK 0001721373; depositor Banc of America Merrill Lynch Commercial Mortgage Inc.)
+Retrieved 2026-12-29 directly from SEC EDGAR (www.sec.gov / data.sec.gov) with a declared User-Agent of the form "<Name> <email>".
+Public SEC filings. Untrusted third-party data: parse only, do not execute.
+
+Filing list: https://data.sec.gov/submissions/CIK0001721373.json
+
+Raw files (URL -> local name):
+  https://www.sec.gov/Archives/edgar/data/1721373/000153949717002150/  (ABS-EE filed 2017-11-29, Exhibit 102)
+      -> ABS-EE_2017-11-29_offering_EX-102.xml     the loans at the offering; the engine's loan tape is built from this
+  ABS-EE filed 2026-05-27, 2026-06-26, 2026-07-27, 2026-11-30 and 2026-12-28, Exhibit 102 of each
+      -> loans_2026-05.xml, loans_2026-06.xml, loans_2026-07.xml, loans_2026-11.xml, loans_2026-12.xml  (by distribution month)
+  10-D filed 2026-12-28, Exhibit 99.1 (distribution of 2026-12-17)
+      -> 10-D_2026-12-28_latest_EX-99.1.htm
+
+Read but not kept (python run_cmbs_history.py bnk9 --download FOLDER fetches them again):
+  424B2 filed 2017-12-20  https://www.sec.gov/Archives/edgar/data/1721373/000153949717002343/n1117_424b2-x12.htm  (14 MB)
+  FWP filed 2017-11-29, term sheet (ratings at issue)
+  10-D Exhibit 99.1 for every month from January 2018 to December 2026 (108 files, about 150 MB). The 64 from September 2021
+  are in the layout cmbs/statement.py reads; the 44 before are in an older one.
+
+Derived files
+  prospectus_decrement_tables.csv      424B2 percent-of-initial-balance tables at 0/25/50/75/100% CPP, 8 classes   (cmbs/prospectus.py)
+  prospectus_price_yield_tables.csv    424B2 pre-tax yield tables, 10 classes                                       (cmbs/prospectus.py)
+  history_classes.csv                  one row per class per monthly statement, September 2021 to December 2026     (run_cmbs_history.py)
+  history_funds.csv                    the statement's cash collected and paid out, one row per line per month
+  history_loans.csv                    one row per loan per month: scheduled interest and principal, balances, appraisal reduction, withheld interest, advances
+  history_shortfalls.csv               one row per loan per month in which the trust's interest went short, and why
+  history_liquidated.csv               every loan liquidated to date, from the latest statement
+  fund_holdings_2026q3.csv             registered funds' holdings of the deal's classes, from the SEC's Form N-PORT data set for 2026 Q3
+
+The class terms are in cmbs/deals/bank_2017_bnk9.json, entered from the prospectus.

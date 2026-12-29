@@ -1,0 +1,915 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<comments>
+  <commentData>
+    <itemNumber>Item 2(a)(1)</itemNumber>
+    <fieldName>   Asset Number Type</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(a)(2)</itemNumber>
+    <fieldName>    Asset Number</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(a)(3)</itemNumber>
+    <fieldName>     Group ID</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(b)(1)</itemNumber>
+    <fieldName>  Reporting Period Begin Date</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(b)(2)</itemNumber>
+    <fieldName>  Reporting Period End Date</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(c)(1)</itemNumber>
+    <fieldName>    Originator</fieldName>
+    <comment>With respect to the Originators, Wells Fargo Bank, National Association (&quot;WFB&quot;), Bank of America, National Association (&quot;BANA&quot;), Goldman Sachs Mortgage Company (&quot;GSMC&quot;), Goldman Sachs Bank USA (&quot;GSBI&quot;), Morgan Stanley Mortgage Capital Holdings LLC (&quot;MSMCH&quot;), Morgan Stanley Bank, N.A. (&quot;MSBNA&quot;), Citi Real Estate Funding Inc. (&quot;CREFI&quot;), JPMorgan Chase Bank, National Association (&quot;JPMCB&quot;), National Consumer Cooperative Bank (&quot;NCCB&quot;)  and National Cooperative Bank, N.A. (&quot;NCB&quot;) </comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(c)(2)</itemNumber>
+    <fieldName>    Origination Date</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(c)(3)</itemNumber>
+    <fieldName>   Original Loan Amount</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(c)(4)</itemNumber>
+    <fieldName>  Original Loan Term</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(c)(5)</itemNumber>
+    <fieldName>    Maturity Date</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(c)(6)</itemNumber>
+    <fieldName>  Original Amortization Term</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(c)(7)</itemNumber>
+    <fieldName>  Original Interest Rate </fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(c)(8)</itemNumber>
+    <fieldName>  Interest Rate at Securitization</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(c)(9)</itemNumber>
+    <fieldName>  Interest Accrual Method</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(c)(10)</itemNumber>
+    <fieldName> Original Interest Rate Type</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(c)(11)</itemNumber>
+    <fieldName> Original Interest-Only Term </fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(c)(12)</itemNumber>
+    <fieldName> First Loan Payment Due Date</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(c)(13)</itemNumber>
+    <fieldName>    Underwriting Indicator</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(c)(14)</itemNumber>
+    <fieldName>  Lien Position at Securitization</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(c)(15)</itemNumber>
+    <fieldName>   Loan Structure</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(c)(16)</itemNumber>
+    <fieldName>   Payment Type</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(c)(17)</itemNumber>
+    <fieldName>Periodic Principal and Interest Payment at Securitization</fieldName>
+    <comment>With respect to each mortgage loan, the payment shown reflects the periodic principal and interest payment as of the Cut-off Date (or in case of any mortgage loan that has its first due date in May 2024, the periodic principal and interest payment due in May).</comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(c)(18)</itemNumber>
+    <fieldName> Scheduled Principal Balance at Securitization </fieldName>
+    <comment>With respect to each mortgage loan, the principal balance shown reflects the principal balance as of the Cut-off Date, assuming that any payment due on the Cut-off Date is made, and that no voluntary principal prepayments or casualty or condemnation proceeds are received.</comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(c)(19)</itemNumber>
+    <fieldName>   Payment Frequency</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(c)(20)</itemNumber>
+    <fieldName>   Number of Properties at Securitization</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(c)(21)</itemNumber>
+    <fieldName>    Number of Properties</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(c)(22)</itemNumber>
+    <fieldName>  Grace Days Allowed </fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(c)(23)</itemNumber>
+    <fieldName>   Interest Only Indicator</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(c)(24)</itemNumber>
+    <fieldName>    Balloon Indicator</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(c)(25)</itemNumber>
+    <fieldName>   Prepayment Premium Indicator</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(c)(26)</itemNumber>
+    <fieldName>   Negative Amortization Indicator</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(c)(27)</itemNumber>
+    <fieldName>Modification Indicator</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(c)(28)(i)</itemNumber>
+    <fieldName>   ARM Index</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(c)(28)(ii)</itemNumber>
+    <fieldName>  First Rate Adjustment Date</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(c)(28)(iii)</itemNumber>
+    <fieldName>  First Payment Adjustment Date</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(c)(28)(iv)</itemNumber>
+    <fieldName>   ARM Margin</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(c)(28)(v)</itemNumber>
+    <fieldName>  Lifetime Rate Cap </fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(c)(28)(vi)</itemNumber>
+    <fieldName>  Lifetime Rate Floor </fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(c)(28)(vii)</itemNumber>
+    <fieldName> Periodic Rate Increase Limit</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(c)(28)(viii)</itemNumber>
+    <fieldName> Periodic Rate Decrease Limit</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(c)(28)(ix)</itemNumber>
+    <fieldName> Periodic Pay Adjustment Maximum Amount</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(c)(28)(x)</itemNumber>
+    <fieldName> Periodic Pay Adjustment Maximum Percentage</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(c)(28)(xi)</itemNumber>
+    <fieldName>  Rate Reset Frequency</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(c)(28)(xii)</itemNumber>
+    <fieldName>  Pay Reset Frequency</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(c)(28)(xiii)</itemNumber>
+    <fieldName>  Index Look back in Days</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(c)(29)(i)</itemNumber>
+    <fieldName> Prepayment Lock-Out End Date</fieldName>
+    <comment>With respect to each mortgage loan, the Prepayment Lock-Out End Date reflects the calendar day prior to the first payment date where yield maintenance or prepayment penalty is permitted. </comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(c)(29)(ii)</itemNumber>
+    <fieldName>  Yield Maintenance End Date</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(c)(29)(iii)</itemNumber>
+    <fieldName>  Prepayment Premium End Date</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(c)(30)(i)</itemNumber>
+    <fieldName> Maximum Negative Amortization Allowed (% of original balance)</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(c)(30)(ii)</itemNumber>
+    <fieldName> Maximum Negative Amortization Allowed</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(c)(30)(iii)</itemNumber>
+    <fieldName>Negative Amortization/ Deferred Interest Capitalized Amount</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(c)(30)(iv)</itemNumber>
+    <fieldName>  Deferred Interest--Cumulative</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(c)(30)(v)</itemNumber>
+    <fieldName>  Deferred Interest Collected</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(1)</itemNumber>
+    <fieldName>    Property Name</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(2)</itemNumber>
+    <fieldName>    Property Address</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(3)</itemNumber>
+    <fieldName>    Property City</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(4)</itemNumber>
+    <fieldName>    Property State</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(5)</itemNumber>
+    <fieldName>    Property Zip Code</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(6)</itemNumber>
+    <fieldName>    Property County</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(7)</itemNumber>
+    <fieldName>   Property Type</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(8)</itemNumber>
+    <fieldName> Net Rentable Square Feet</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(9)</itemNumber>
+    <fieldName>Net Rentable Square Feet at Securitization </fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(10)</itemNumber>
+    <fieldName> Number of Units/Beds/Rooms</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(11)</itemNumber>
+    <fieldName>Number of Units/Beds/Rooms at Securitization</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(12)</itemNumber>
+    <fieldName>   Year Built</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(13)</itemNumber>
+    <fieldName>   Year Last Renovated</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(14)</itemNumber>
+    <fieldName>   Valuation Amount at Securitization</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(15)</itemNumber>
+    <fieldName>  Valuation Source at Securitization</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(16)</itemNumber>
+    <fieldName>   Valuation Date at Securitization</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(17)</itemNumber>
+    <fieldName>  Most Recent Value</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(18)</itemNumber>
+    <fieldName>  Most Recent Valuation Date</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(19)</itemNumber>
+    <fieldName> Most Recent Valuation Source</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(20)</itemNumber>
+    <fieldName>  Physical Occupancy at Securitization</fieldName>
+    <comment>With respect to each mortgage loan, the occupancy percent shown is indicative of the physical occupancy information available as of securitization. </comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(21)</itemNumber>
+    <fieldName> Most Recent Physical Occupancy</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(22)</itemNumber>
+    <fieldName>   Property Status Code</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(23)</itemNumber>
+    <fieldName>  Defeasance Option Start Date</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(24)</itemNumber>
+    <fieldName>   Defeasance Status</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(25)(i)</itemNumber>
+    <fieldName>    Largest Tenant</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(25)(ii)</itemNumber>
+    <fieldName> Square Feet of Largest Tenant</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(25)(iii)</itemNumber>
+    <fieldName> Date of Lease Expiration of Largest Tenant</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(26)(i)</itemNumber>
+    <fieldName>   Second Largest Tenant</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(26)(ii)</itemNumber>
+    <fieldName>Square Feet of Second Largest Tenant</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(26)(iii)</itemNumber>
+    <fieldName>Date of Lease Expiration of Second Largest Tenant</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(27)(i)</itemNumber>
+    <fieldName>   Third Largest Tenant</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(27)(ii)</itemNumber>
+    <fieldName>Square Feet of Third Largest Tenant</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(27)(iii)</itemNumber>
+    <fieldName>Date of Lease Expiration of Third Largest Tenant</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(28)(i)</itemNumber>
+    <fieldName>   Date of Financials as of Securitization</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(28)(ii)</itemNumber>
+    <fieldName> Most Recent Financial as of Start Date</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(28)(iii)</itemNumber>
+    <fieldName> Most Recent Financial as of End Date</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(28)(iv)</itemNumber>
+    <fieldName>   Revenue at Securitization</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(28)(v)</itemNumber>
+    <fieldName>  Most Recent Revenue </fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(28)(vi)</itemNumber>
+    <fieldName>  Operating Expenses at Securitization</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(28)(vii)</itemNumber>
+    <fieldName>   Operating Expenses </fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(28)(viii)</itemNumber>
+    <fieldName> Net Operating Income at Securitization</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(28)(ix)</itemNumber>
+    <fieldName>Most Recent Net Operating Income </fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(28)(x)</itemNumber>
+    <fieldName>Net Cash Flow at Securitization</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(28)(xi)</itemNumber>
+    <fieldName>Most Recent Net Cash Flow</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(28)(xii)</itemNumber>
+    <fieldName>Net Operating Income or Net Cash Flow Indicator at Securitization</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(28)(xiii)</itemNumber>
+    <fieldName> Net Operating Income or Net Cash Flow Indicator</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(28)(xiv)</itemNumber>
+    <fieldName> Most Recent Debt Service Amount</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(28)(xv)</itemNumber>
+    <fieldName>Debt Service Coverage Ratio (Net Operating Income) at Securitization</fieldName>
+    <comment>With respect to any mortgage loan that is part of a mortgage loan structure evidenced by multiple pari passu notes (including notes outside the trust), the value shown is inclusive of debt service related to the entirety of the mortgage loan structure (or, if the mortgage loan is part of the senior portion of a mortgage loan structure that also includes one or more subordinate companion loans, the entirety of the senior portion of such mortgage loan structure). </comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(28)(xvi)</itemNumber>
+    <fieldName>Most Recent Debt Service Coverage Ratio (Net Operating Income)</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(28)(xvii)</itemNumber>
+    <fieldName> Debt Service Coverage Ratio (Net Cash Flow) at Securitization</fieldName>
+    <comment>With respect to any mortgage loan that is part of a mortgage loan structure evidenced by multiple pari passu notes (including notes outside the trust), the value shown is inclusive of debt service related to the entirety of the mortgage loan structure (or, if the mortgage loan is part of the senior portion of a mortgage loan structure that also includes one or more subordinate companion loans, the entirety of the senior portion of such mortgage loan structure).</comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(28)(xviii)</itemNumber>
+    <fieldName>Most Recent Debt Service Coverage Ratio (Net Cash Flow) </fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(28)(xix)</itemNumber>
+    <fieldName> Debt Service Coverage Ratio Indicator at Securitization</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(28)(xx)</itemNumber>
+    <fieldName>Most Recent Debt Service Coverage Ratio Indicator</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(d)(28)(xxi)</itemNumber>
+    <fieldName> Date of the Most Recent Annual Lease Rollover Review</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(e)(1)</itemNumber>
+    <fieldName>   Asset Added Indicator</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(e)(2)</itemNumber>
+    <fieldName>  Modification Indicator - Reporting Period</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(e)(3)</itemNumber>
+    <fieldName>Reporting Period Beginning Scheduled Loan Balance</fieldName>
+    <comment>With respect to each mortgage loan, the principal balance shown reflects the principal balance as of the mortgage loan payment due date in May 2024 (or for loans originated after such date, as of the loan origination date).</comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(e)(4)</itemNumber>
+    <fieldName>Total Scheduled Principal and Interest Due</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(e)(5)</itemNumber>
+    <fieldName> Reporting Period Interest Rate</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(e)(6)</itemNumber>
+    <fieldName> Servicer and Trustee Fee Rate</fieldName>
+    <comment>With respect to each mortgage loan, this percentage reflects the Operating Advisor Fee Rate, the Certificate Administrator Fee Rate, the Servicing Fee Rate, the CREFC (C) Intellectual Property Royalty License Fee Rate and the Asset Representations Reviewer Fee Rate. </comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(e)(7)</itemNumber>
+    <fieldName>   Scheduled Interest Amount</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(e)(8)</itemNumber>
+    <fieldName>  Other Interest Adjustment</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(e)(9)</itemNumber>
+    <fieldName>   Scheduled Principal Amount</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(e)(10)</itemNumber>
+    <fieldName>  Unscheduled Principal Collections</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(e)(11)</itemNumber>
+    <fieldName>  Other Principal Adjustments</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(e)(12)</itemNumber>
+    <fieldName>Reporting Period Ending Actual Balance</fieldName>
+    <comment>With respect to each mortgage loan, the principal balance shown reflects the principal balance as of the Cut-off Date, assuming that any payment due on the Cut-off Date is made, and that no voluntary principal prepayments or casualty or condemnation proceeds are received. </comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(e)(13)</itemNumber>
+    <fieldName>Reporting Period Ending Scheduled Balance</fieldName>
+    <comment>With respect to each mortgage loan, the principal balance shown reflects the principal balance as of the Cut-off Date, assuming that any payment due on the Cut-off Date is made, and that no voluntary principal prepayments or casualty or condemnation proceeds are received.</comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(e)(14)</itemNumber>
+    <fieldName>   Paid Through Date</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(e)(15)</itemNumber>
+    <fieldName>   Hyper-Amortizing Date</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(e)(16)(i)</itemNumber>
+    <fieldName>  Servicing Advance Methodology</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(e)(16)(ii)</itemNumber>
+    <fieldName>   Non-Recoverability Determined</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(e)(16)(iii)</itemNumber>
+    <fieldName>Total Principal and Interest Advance Outstanding</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(e)(16)(iv)</itemNumber>
+    <fieldName>Total Taxes and Insurance Advances Outstanding</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(e)(16)(v)</itemNumber>
+    <fieldName> Other Expenses Advances Outstanding</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(e)(17)</itemNumber>
+    <fieldName>  Payment Status of Loan</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(e)(18)(i)</itemNumber>
+    <fieldName>  ARM Index Rate</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(e)(18)(ii)</itemNumber>
+    <fieldName>  Next Interest Rate</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(e)(18)(iii)</itemNumber>
+    <fieldName>Next Interest Rate Change Adjustment Date</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(e)(18)(iv)</itemNumber>
+    <fieldName>  Next Payment Adjustment Date</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(f)(1)</itemNumber>
+    <fieldName>   Primary Servicer</fieldName>
+    <comment>Due to SEC system limitations, the Primary Servicer names over 30 characters have been abbreviated. With respect to the Primary Servicers, &quot;Berkadia&quot; represents Berkadia Commercial Mortgage LLC, &quot;JLL&quot; represents JLL Real Estate Capital, LLC, &quot;Midland&quot; represents &quot;Midland Loan Services, a Division of PNC Bank, National Association&quot;, &quot;NCB&quot; represents &quot;National Cooperative Bank, N.A.&quot; and &quot;WFB&quot; represents &quot;Wells Fargo Bank, National Association&quot;.</comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(f)(2)</itemNumber>
+    <fieldName>Most Recent Special Servicer Transfer Date</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(f)(3)</itemNumber>
+    <fieldName>Most Recent Master Servicer Return Date</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(g)</itemNumber>
+    <fieldName>  Asset Subject to Demand</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(g)(1)</itemNumber>
+    <fieldName> Status of Asset Subject to Demand</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(g)(2)</itemNumber>
+    <fieldName>    Repurchase Amount</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(g)(3)</itemNumber>
+    <fieldName>   Demand Resolution Date</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(g)(4)</itemNumber>
+    <fieldName>    Repurchaser</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(g)(5)</itemNumber>
+    <fieldName>  Repurchase or Replacement Reason</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(h)</itemNumber>
+    <fieldName> Realized Loss To Trust</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(i)(1)</itemNumber>
+    <fieldName>   Liquidation/Prepayment Code</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(i)(2)</itemNumber>
+    <fieldName>   Liquidation/Prepayment Date</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(i)(3)</itemNumber>
+    <fieldName>Prepayment Premium/Yield Maintenance Received</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(j)</itemNumber>
+    <fieldName>   Workout Strategy</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(k)(1)</itemNumber>
+    <fieldName>   Date of Last Modification</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(k)(2)</itemNumber>
+    <fieldName>    Modification Code</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(k)(3)</itemNumber>
+    <fieldName>  Post-Modification Interest Rate</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(k)(4)</itemNumber>
+    <fieldName>  Post-Modification Payment Amount</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(k)(5)</itemNumber>
+    <fieldName>  Post-Modification Maturity Date</fieldName>
+    <comment></comment>
+
+  </commentData>
+  <commentData>
+    <itemNumber>Item 2(k)(6)</itemNumber>
+    <fieldName> Post-Modification Amortization Period </fieldName>
+    <comment></comment>
+
+  </commentData>
+</comments>
